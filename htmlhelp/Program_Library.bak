@@ -1,0 +1,100 @@
+<html>
+
+<head>
+<title>Program Library</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Program Library</b></font></p>
+ The PPS Program Library is a modifiable
+collection of default wordings for  training
+programs (complete with progress steps).  You
+may modify this  library to fit the needs of your
+consumers by editing the existing objectives and
+programs, adding new ones, and deleting those
+objectives which you do not want in your library.
+The purpose of  the library is to provide you with
+default wording for  objectives, programs and
+progress steps at the time you assign
+objectives to your consumers.  Any changes
+you make as you assign objectives will not  be
+made in your Program Library.  However, any
+progress steps, task  analyses or performance
+levels created during the assignment of an
+objective will cause the new set of steps, etc. to
+be added to the list.
+ The default Program Library is organized into
+domains, categories, items, programs, and
+progress steps.  Use the mouse or the
+&lt;ENTER&gt; key to  move between domains,
+categories, library items, and programs.
+ Clicking on the [INSERT] button allows you to
+create a new selection, which will be
+immediately above the selection which is
+currently highlighted. To add after the last item
+on the list,  click on the [Down Arrow] past the
+last item  and answer &quot;Yes&quot; to the
+&quot;Add New Record?&quot; question.
+ Clicking on the [DELETE] button allows you to
+delete any selection.  You  may choose to
+delete a Domain, Category, Library Item, or
+Program.  When  you choose delete, you must
+confirm your decision by answering
+&quot;Yes&quot; to  the &quot;Delete this
+Record?&quot; question.  Deleting removes the
+selection and all  levels below.
+ To modify the title of any level of the Program
+Library, press <Ctrl-Enter> and type the desired
+name.  Press the &lt;ENTER&gt; key when
+typing is  completed.
+ To create a new program, you must first select
+a domain, then a category,  and then an item.
+You are now at the level where you can insert a
+new  program.  Click on the [INSERT] button and
+type in the name of your new  program, and
+press the &lt;ENTER&gt; key.  Finally, you will
+be placed into a  screen where you can fill in the
+details of your new program.
+ The program strategy section can contain any
+words of your choice.  Click on [DONE] when
+you are finished typing.  After leaving the
+Program Defaults section of your objectives
+library you will find yourself in the Steps
+Section.  By clicking on the [Options] button,
+you may assign, modify, create, or  remove
+current steps for this program.
+ Click on &quot;Assign&quot; and then on
+&quot;Progress Steps&quot;.  Then click [OK] to
+assign  an existing set of steps.  You will then
+see a list of all available sets of  Progress
+Steps, listed by name.
+ Click on &quot;Modify&quot; and then on
+&quot;Progress Steps&quot; to modify an
+existing set of  steps.  Then click on [OK].  A
+box will appear with the name of the currently
+assigned steps.  You may want to change this
+name now or you can accept  it as it is by
+clicking on the [Continue] button.  These steps
+will be added to  the steps inventory and can be
+selected for use by other programs at any  time
+in the future.
+ If there are no steps that suit your needs for
+this program, you can create a new set of steps
+by selecting &quot;Create&quot; and then
+&quot;Progress Steps&quot; and  clicking [OK].
+When the Title box appears enter the title and
+click on the [Continue] button.  Next, a box for
+entering the steps will appear.  Click on
+[Insert] and enter a long and a short version of
+each step.  Press the Down  Arrow key to
+continue to add steps.
+ Please note:  Total Task Model programs
+require Task Analyses and Performance Levels.
+These may be created, assigned or modified as
+you  did with steps.
+ After completing this section, you may return to
+the library tree.  The  program just completed is
+now available to be assigned to clients.
+</body>
+</html>

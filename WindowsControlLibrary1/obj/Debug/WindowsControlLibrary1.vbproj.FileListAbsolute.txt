@@ -1,0 +1,3 @@
+C:\Users\Lenovo\source\repos\PPSDotNet\WindowsControlLibrary1\obj\Debug\WindowsControlLibrary1.dll
+C:\Users\Lenovo\source\repos\PPSDotNet\WindowsControlLibrary1\obj\Debug\WindowsControlLibrary1.xml
+C:\Users\Lenovo\source\repos\PPSDotNet\WindowsControlLibrary1\obj\Debug\WindowsControlLibrary1.pdb

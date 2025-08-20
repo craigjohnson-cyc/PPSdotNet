@@ -1,0 +1,31 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+PPSDotNet
+</name>
+</assembly>
+<members>
+<member name="P:PPSmain.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:PPSmain.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:PPSmain.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:PPSmain.mPPSFUNC.ResizeFont(System.Object@,System.Object@,System.Int32,System.Int32,System.Int32)">
+    'If sender.GetType.Name = "PictureBox" Then
+    '    sender.Height = Myself.Height
+    '    sender.Width = Myself.Width
+    'End If
+End Sub
+
+</member>
+</members>
+</doc>

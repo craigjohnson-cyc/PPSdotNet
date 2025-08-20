@@ -1,0 +1,21 @@
+                'Determine the type of each column in the dataset
+                'and set it to the proper initial value
+                '------------------------------------------------
+                Dim NewRowDex As Integer = .BindingContext(.dsBtarget.Tables(0)).Position
+                Dim z As Integer
+                For z = 0 To .dsBtarget.Tables(0).Columns.Count - 1
+                    If .dsBtarget.Tables(0).Columns(z).DataType.Name = "String" Then
+                        .dsBtarget.Tables(0).Rows(NewRowDex)(z) = ""
+                    ElseIf .dsBtarget.Tables(0).Columns(z).DataType.Name = "Int32" Or _
+                           .dsBtarget.Tables(0).Columns(z).DataType.Name = "Double" Or _
+                           .dsBtarget.Tables(0).Columns(z).DataType.Name = "Single" Then
+                        .dsBtarget.Tables(0).Rows(NewRowDex)(z) = 0
+                    ElseIf .dsBtarget.Tables(0).Columns(z).DataType.Name = "Boolean" Then
+                        .dsBtarget.Tables(0).Rows(NewRowDex)(z) = False
+                    ElseIf .dsBtarget.Tables(0).Columns(z).DataType.Name = "DateTime" Then
+                        .dsBtarget.Tables(0).Rows(NewRowDex)(z) = #1/1/1900#
+                    Else
+                        MsgBox("Unhandled datatype in Gsel Insert:  " + .dsBtarget.Tables(0).Columns(z).DataType.Name, MsgBoxStyle.Information + MsgBoxStyle.OkOnly, "Need to Add code to DataGrid2 Insert")
+                    End If
+                Next
+

@@ -1,0 +1,64 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{4A82AFF5-B363-42D6-93E4-1ECAD3B7111B}"
+	ProjectSection(SolutionItems) = preProject
+		genericDSinit.txt = genericDSinit.txt
+		Information-Reference.txt = Information-Reference.txt
+		..\Populate_PPStables_table.sql = ..\Populate_PPStables_table.sql
+		..\PPS dotNET Help Keywords.doc = ..\PPS dotNET Help Keywords.doc
+		PPSdotNET Notes.txt = PPSdotNET Notes.txt
+		reportlist.xls = reportlist.xls
+		ToDo.txt = ToDo.txt
+	EndProjectSection
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "WindowsControlLibrary1", "WindowsControlLibrary1\WindowsControlLibrary1.vbproj", "{CD2E3F7C-DECD-426F-A68B-1B5F375644DD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PPSMain", "..\PPSMain2\PPSMain.csproj", "{2D5B327B-44DB-4B80-9DF7-01901CD1E955}"
+	ProjectSection(ProjectDependencies) = postProject
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5} = {458143E6-3417-4BC6-8077-A5EDF3F59DA5}
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD} = {CD2E3F7C-DECD-426F-A68B-1B5F375644DD}
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0} = {F6B9602A-B26E-4745-B87E-7BA8471172C0}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PPSContainers", "..\PPSContainers\PPSContainers.csproj", "{458143E6-3417-4BC6-8077-A5EDF3F59DA5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PPSBusinessLogic", "..\PPSBusinessLogic\PPSBusinessLogic.csproj", "{F6B9602A-B26E-4745-B87E-7BA8471172C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D5B327B-44DB-4B80-9DF7-01901CD1E955}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D5B327B-44DB-4B80-9DF7-01901CD1E955}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D5B327B-44DB-4B80-9DF7-01901CD1E955}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D5B327B-44DB-4B80-9DF7-01901CD1E955}.Release|Any CPU.Build.0 = Release|Any CPU
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CD2E3F7C-DECD-426F-A68B-1B5F375644DD} = {4A82AFF5-B363-42D6-93E4-1ECAD3B7111B}
+		{2D5B327B-44DB-4B80-9DF7-01901CD1E955} = {4A82AFF5-B363-42D6-93E4-1ECAD3B7111B}
+		{458143E6-3417-4BC6-8077-A5EDF3F59DA5} = {4A82AFF5-B363-42D6-93E4-1ECAD3B7111B}
+		{F6B9602A-B26E-4745-B87E-7BA8471172C0} = {4A82AFF5-B363-42D6-93E4-1ECAD3B7111B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2CEA0F58-B638-475B-A106-F6D68C8B432F}
+	EndGlobalSection
+EndGlobal

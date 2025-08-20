@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\PPSDotNet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\businesslogic\\ppsfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5B327B-44DB-4B80-9DF7-01901CD1E955}|..\\PPSMain2\\PPSMain.csproj|c:\\users\\lenovo\\source\\repos\\ppsmain2\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\Form1.cs",
+              "RelativeToolTip": "..\\PPSMain2\\Form1.cs",
+              "ViewState": "AgIAAH8CAAAAAAAAAIApwIkCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T21:58:31.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\PPSMain2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T21:58:25.878Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PPSFunctions.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\BusinessLogic\\PPSFunctions.cs",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\BusinessLogic\\PPSFunctions.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\BusinessLogic\\PPSFunctions.cs",
+              "RelativeToolTip": "..\\PPSMain2\\BusinessLogic\\PPSFunctions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T21:57:23.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\AssemblyInfo.cs",
+              "RelativeToolTip": "..\\PPSMain2\\AssemblyInfo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T21:55:21.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\appsettings.json",
+              "RelativeToolTip": "..\\PPSMain2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-31T21:55:15.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "app.config",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\app.config",
+              "RelativeDocumentMoniker": "..\\PPSMain2\\app.config",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PPSMain2\\app.config",
+              "RelativeToolTip": "..\\PPSMain2\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-31T21:54:45.63Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

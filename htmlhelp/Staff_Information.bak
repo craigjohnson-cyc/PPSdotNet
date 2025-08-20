@@ -1,0 +1,72 @@
+<html>
+
+<head>
+<title>Staff Information</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Staff Information</b></font></p>
+ Four basic commands are available when
+working with staff information. They are Insert,
+Delete, Enter, and Done.
+ &lt;INSERT&gt;     The &lt;INSERT&gt; key or
+clicking [Insert] allows you to add staff
+members.
+ &lt;DELETE&gt;    The &lt;DELETE&gt; key or
+the [Delete] button will delete the current staff
+member, that is, the staffmember whose name
+is highlighted.
+ &lt;ENTER&gt;      The &lt;ENTER&gt; key or
+clicking on a highlighted staff member will allow
+you to edit information (including security level
+and Password) about the current staff member.
+&lt;DONE&gt;        Click on the [DONE] button
+when finished.
+ To add a staff member, click the [INSERT]
+button.  Enter the information as requested in
+the section on the left of your screen. Enter the
+staff member's  first name, middle name, and
+last name in that order.  Press the
+&lt;ENTER&gt;  key after each field.
+ Under &quot;Security Level,&quot; enter a
+number between 1 and 5.  If you assign your
+staff member a level of 5, he will have System
+Manager status, and will be  allowed to view and
+change all files.
+ Suggested Security Levels are:
+ Level 1 -  Level 1 Staff Member - can enter
+learning sessions and write progress notes.
+ Level 2 -  Staff  2 Staff Member - can do
+everything the Level 1 staff  member can and
+can also run reports.
+ Level 3 -  Level 3 Staff Member - can do
+everything the Level 2 Staff  Member can do
+and also make corrections.
+ Level 4 -  Reviewer - can do everything the
+Level 3 Staff Member can do  and also can do
+reviews.  Level 5 -  System Manager - can do
+everything the Reviewer can.  In  addition he or
+she can control the agency settings and
+everything else.  Assign a password to your
+staff member.  The password should be hard to
+guess, easy to remember, and unique to the
+bearer.  You will be prompted to enter it again
+upon pressing the &lt;Enter&gt; key after
+entering it the first time. To edit a staff
+member's information, highlight the correct staff
+member,       press the &lt;ENTER&gt; key to
+edit.  Make any changes necessary, pressing
+the &lt;ENTER&gt; key after each field.  Click
+[OK] when done.
+ To delete a staff member, move the highlight to
+the correct staff member's  name and select the
+[DELETE] button.  A box will pop up asking,
+&quot;Delete this Item?&quot;  Move the
+highlight bar to your choice and press the [OK]
+button.  If you choose the [OK] button, the staff
+member will be removed from the  staff
+database.  If you choose the [CANCEL] button,
+the staff member's data  will remain unchanged.
+</body>
+</html>

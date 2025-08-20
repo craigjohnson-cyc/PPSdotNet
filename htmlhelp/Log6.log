@@ -1,0 +1,9 @@
+Microsoft HTML Help Compiler 4.73.8198
+
+Compiling i:\DEV\pps6\htmlhelp\PPSHelp.chm
+
+HHC5013: Error: TOC Error: URL reference cannot be resolved "G_personal_goals.html"
+HHC3001: Warning: The file "i:\DEV\pps6\htmlhelp\Table of Contents.hhc" has a link to a non-existent file: "i:\DEV\pps6\htmlhelp\G_personal_goals.html".
+
+
+The following files were not compiled:

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>ShowContainer</Title>
+      <Author></Author>
+      <Description></Description>
+      <HelpUrl></HelpUrl>
+      <SnippetTypes />
+      <Keywords />
+      <Shortcut></Shortcut>
+    </Header>
+    <Snippet>
+      <References />
+      <Imports />
+      <Declarations>
+        <Literal Editable="true">
+          <ID>CntName</ID>
+          <Type />
+          <ToolTip />
+          <Default>CntName</Default>
+          <Function />
+        </Literal>
+      </Declarations>
+      <Code Language="VB" Kind="" Delimiter="$"><![CDATA[           ShowMainBackground(False)
+
+            If $CntName$Class Is Nothing Then
+                $CntName$Class = New cusBehavior$CntName$
+                $CntName$Ctrl = New cnt$CntName$
+                $CntName$Ctrl.SetReference($CntName$Class)
+
+                'add the $CntName$ container to the form
+                '---------------------------------------------
+                Me.Controls.Add($CntName$Ctrl)
+                $CntName$Ctrl.Top = 0
+                $CntName$Ctrl.Left = 0
+
+                'perform the load logic
+                '----------------------
+                $CntName$Class.ActionOn$CntName$_Load($CntName$Ctrl, Me)
+            End If
+
+            $CntName$Ctrl.Visible = True
+            Me.Visible = True]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>

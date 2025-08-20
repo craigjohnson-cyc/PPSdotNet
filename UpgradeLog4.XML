@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PPSDotNet">
+</Property><Property Name="Solution File" Value="C:\Dev\PPSDotNet\PPSDotNet\PPSDotNet.sln">
+</Property><Property Name="Date" Value="Monday, October 13, 2008">
+</Property><Property Name="Time" Value="14:42 PM">
+</Property><Property Name="Log Number" Value="4">
+</Property></Properties><Event ErrorLevel="0" Project="PPSMain" Source="PPSMain.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSMain" Source="PPSMain.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PPS_BusinessLogic" Source="..\PPS_BusinessLogic\PPS_BusinessLogic.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPS_BusinessLogic" Source="..\PPS_BusinessLogic\PPS_BusinessLogic.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="PPSDotNet.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="PPSDotNet.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PPSMain" Source="PPSMain.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="PPS_BusinessLogic" Source="..\PPS_BusinessLogic\PPS_BusinessLogic.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>

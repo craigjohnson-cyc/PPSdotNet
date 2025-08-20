@@ -1,0 +1,28 @@
+<html>
+
+<head>
+<title>Team Members</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Team Members</b></font></p>
+ This screen keeps a list of current team
+members that can be included in  your Individual
+Support Plan (ISP) for an individual, if you
+choose to modify  the template. Team members
+are selected from staff or contacts and must be
+entered into one of those screens first.  Three
+basic commands are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you to add a team
+member.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete the current team
+member, that is, the one that is highlighted.They
+are only removed from this persons team, not
+from their contacts or from the staff list.
+ &lt;DONE&gt;        The [DONE] button will take
+you to the Social Work screen.
+</body>
+</html>

@@ -1,0 +1,170 @@
+<html>
+
+<head>
+<title>Data Entry and Progress
+Information</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Data Entry and Progress Information</b></font></p>
+ This menu selection allows staff members to
+report on a consumer's progress for each
+established objective.  Click on People, then
+Open Chart. After selecting your person, click
+on Documentation, and then on Data Entry and
+Progress Notes. You will see a listing of all of
+the person's objectives, any of  which you can
+access by clicking on the objective you would like to
+follow.
+ The Progress Information screen will appear.
+The consumer's name, along  with the objective
+number is given on the top line.  There are
+three main areas of  the screen in Progress
+Information.  The first is the menu bar located at
+the top half of the screen.  From here you can
+select graphs, progress notes,  Task/Needs,
+Objectives, Event Log, and Exit.  The second
+area is the  session records located on the left
+area of the screen under the graph.  By clicking
+on this area you can insert, delete and edit
+sessions.
+ To select the sessions browse window, click on
+the sessions at the left of  the screen.  Like
+many list boxes in PPS, the option buttons
+Insert, Delete and Done are on the bottom of
+the box.  The items shown in the box will be the
+latest ones entered.  If there is more than one
+boxful of data points, you will be able to page or
+scroll up to see the rest.  To return to the Data
+Entry area click on the [Done] button.
+ DATA ENTRY
+ The usual sequence of events is to first enter
+the data points.  Three different ways of doing
+this are available to you.  The first way is to
+just go to the graph with the mouse pointer.  At
+the bottom left of the screen you will see what
+step and date the arrow is on.  When you find
+the one you want simply click the left mouse
+button.  The second way is to click on the day
+by using the mouse pointer on the calendar and
+clicking on the step by using the mouse pointer
+on the steps.  The order this is done does not
+matter and you can go back and change these
+before it is actually entered. The date and step
+are shown in the lower right side of the screen
+below the steps.  Once you have the date and
+step you want click on the [OK] button located in
+the bottom right hand corner of the screen.  The
+third way is to select the browse sessions
+option by clicking on the sessions.  You can
+now Insert, Edit and Delete sessions by typing
+in what you want.
+ Each learning session entered creates a data
+point on the person's graph. If you choose to
+conduct a training session more often than you
+record  data, you can indicate that a Training
+Session entry actually represents  more than
+one training session.  To do this follow these
+simple steps.  From  the Data Entry screen click
+on the session records on the left side of the
+screen under the graph.  A window will open
+allowing you to browse the  session records.
+Use the arrow keys or the mouse to highlight the
+session  to be edited.  Enter the number of
+sessions conducted in the &quot;Number of
+Sessions&quot; block.  There will be one data
+point on the daily graph for each  line of
+recorded sessions, regardless of the number of
+sessions entered in  the Number of Sessions
+field.  When the Progress Note reports how
+many  times the person received training on the
+objective, the number used will  be the sum of
+the number of sessions represented, which is
+not necessarily  the same as the number of data
+points on the graph.
+ BROWSE SESSIONS
+ The following buttons are available in the
+sessions window:
+ [Insert]    Add a Training Session.  Press Insert
+key or button.  Enter the session month (default
+is previous month), day of session, step, scale
+(if appropriate), total minutes, total number of
+sessions, and group size.  To change
+responsible person use the arrow keys to
+highlight the desired person.  Press
+&lt;Enter&gt;.  Add additional  training sessions
+or <PgDn> when done.  When entering
+sessions for Environmental Factors programs,
+you must choose  a Performance Level for each
+environmental factor for each  behavior
+instance.
+ [Delete]  Delete Training Session.  Use the
+arrow keys to highlight the session to be deleted
+and press Delete key or button.  Answering
+&quot;Y&quot; deletes the session.  Answering
+&quot;N&quot; returns without deleting the
+session.
+ [Done]   Exit sessions window.  Clicking the
+[Done] button or pressing the &lt;Escape&gt;
+key will leave the sessions window and take you
+back  to the Data Entry area.  If you then want
+to leave this objective,  click the [Done] button
+at the bottom right of the screen.
+ MENU BAR
+ Graphs     This option has several functions. 1.
+Scroll through Daily/Trials graphs. 2.  Shows
+Scales Graph (if applicable) 3.  Shows Monthly
+Graph.
+ PROGRESS NOTES
+ Select the person for which you wish to do a
+progress note. Next select the objective for
+which you wish to do the note.  Now click on
+[Progress Notes] and click on the period you
+wish to do progress notes. Selecting Current
+Period will write a progress note for this
+objective.  Now you will see your progress
+evaluation period displayed and will have the
+choice to produce a narrative note by putting a
+Y or N in the box.  Next click [OK] and you will
+have the choice between a system generated
+note and a blank note. Clicking on System
+Generated Note will give you a note generated
+by the  system which you can modify.  After you
+modify the note or if no change is  needed, click
+on [Done].  Clicking on [Blank Note] will give you
+a blank  progress note to write whatever you
+need and click on [OK] when you are  finished.
+Make a statement about the person's progress
+and choose a closing sentence, if you choose
+to do so.
+ If you have selected a previous period you are
+shown the note that was written for that period.
+Five option buttons appear at the bottom of the
+screen, but will be selectable only if the buttons
+are not grayed out.  [Edit] allows you to change
+the progress note.  [Reprint] adds the note to
+the list of notes to be printed next time Progress
+Notes is chosen from the Reports menu, and
+increases the Notes to be Printed count by one.
+[Delete] will delete the note viewed if it is the
+last note written. [Spell Check]  will check  the
+spelling in the notes section.  Choose the [OK]
+when you are finished  with the note.  Use the
+arrow keys to highlight the desired progress
+period  and select to allow review of progress
+note for the period chosen.
+ Task/Needs -  Select from a list of ISP
+Assignments and Service Objectives (to be
+done by the responsible logged in) to view.
+ Objective     -  Use this option when you need
+to see parts of the objective while writing the
+progress note or entering data.  Your choices
+are: 1)  Criteria Statement2)  Instructions3)
+Steps4)  Scale 15)  Scale 2  Event Log     - Use
+to access the Event Log Option.
+ Exit             -  Use this option to return to
+the Data Entry area, Main Menu, Another Client,
+Another objective, or Next objective.
+</body>
+</html>

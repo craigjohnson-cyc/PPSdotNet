@@ -1,0 +1,19 @@
+<html>
+
+<head>
+<title>Data Browser</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Data Browser</b></font></p>
+ The Data Browser should only be used by the
+System Manager.  After you  have selected the
+field to Browse, click on BROWSE.  You are
+now in  &quot;browser&quot; mode. Move the
+highlight to the field you wish to make changes
+in and press Enter key to edit the field.  Press
+[Ctrl-W] to save and to  return you to the
+previous screen when you are finished editing.
+</body>
+</html>

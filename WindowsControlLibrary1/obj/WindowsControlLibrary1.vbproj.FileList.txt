@@ -1,0 +1,15 @@
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\WindowsControlLibrary1.Resources.resources
+obj\Debug\WindowsControlLibrary1.UserControl1.resources
+obj\Debug\WindowsControlLibrary1.vbproj.GenerateResource.Cache
+obj\Debug\WindowsControlLibrary1.dll
+obj\Debug\WindowsControlLibrary1.xml
+obj\Debug\WindowsControlLibrary1.pdb
+bin\WindowsControlLibrary1.dll
+bin\WindowsControlLibrary1.xml
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\WindowsControlLibrary1.Resources.resources
+obj\Release\WindowsControlLibrary1.UserControl1.resources
+obj\Release\WindowsControlLibrary1.vbproj.GenerateResource.Cache
+obj\Release\WindowsControlLibrary1.dll
+obj\Release\WindowsControlLibrary1.xml

@@ -1,0 +1,1906 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C042BFA0-774E-4874-A771-AC2F22BC472E}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>STEPS.ICO</ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>PPSDotNet</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>PPSmain</RootNamespace>
+    <StartupObject>PPSmain.My.MyApplication</StartupObject>
+    <MyType>WindowsForms</MyType>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <SignAssembly>false</SignAssembly>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <ApplicationRevision>0</ApplicationRevision>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PPSDotNet.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>PPSDotNet.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.mshtml">
+      <Name>Microsoft.mshtml</Name>
+      <HintPath>C:\Program Files\Microsoft.NET\Primary Interop Assemblies\Microsoft.mshtml.dll</HintPath>
+      <AssemblyFolderKey>hklm\primary interop assemblies</AssemblyFolderKey>
+    </Reference>
+    <Reference Include="My Project.Resources.Designer.vb, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\EventLog\obj\Release\TempPE\My Project.Resources.Designer.vb.dll</HintPath>
+    </Reference>
+    <Reference Include="NCPComponentLib, Version=1.0.2239.16888, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="PPSUserInfo">
+      <Name>PPSUserInfo</Name>
+      <HintPath>..\PPSUserInfo\bin\PPSUserInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="PPS_BusinessLogic, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
+    <Reference Include="Recommendations, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Recommendations\bin\Debug\Recommendations.dll</HintPath>
+    </Reference>
+    <Reference Include="ReportScreen, Version=1.0.1762.24226, Culture=neutral" />
+    <Reference Include="ServObj, Version=1.0.2239.16885, Culture=neutral, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="ToDoList, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ToDoList\bin\ToDoList.dll</HintPath>
+    </Reference>
+    <Reference Include="TransparentLabelLib">
+      <Name>TransparentLabelLib</Name>
+      <HintPath>..\TransparentLabelLib\bin\TransparentLabelLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Vision, Version=1.0.2242.17631, Culture=neutral, processorArchitecture=MSIL" />
+    <COMReference Include="AxSHDocVw">
+      <Guid>{EAB22AC0-30C1-11CF-A7EB-0000C05BAE0B}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+    </COMReference>
+    <COMReference Include="SHDocVw">
+      <Guid>{EAB22AC0-30C1-11CF-A7EB-0000C05BAE0B}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>1</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutPPS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddTeamMemb.Designer.vb">
+      <DependentUpon>AddTeamMemb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AddTeamMemb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminUnit.Designer.vb">
+      <DependentUpon>AdminUnit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AdminUnit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AgencySet.Designer.vb">
+      <DependentUpon>AgencySet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AgencySet.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI_Graph.Designer.vb">
+      <DependentUpon>AI_Graph.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AI_Graph.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AnotherOBJ.Designer.vb">
+      <DependentUpon>AnotherOBJ.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AnotherOBJ.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="AssessLib.Designer.vb">
+      <DependentUpon>AssessLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AssessLib.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssessLib2.Designer.vb">
+      <DependentUpon>AssessLib2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AssessLib2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssessLib_Opts.Designer.vb">
+      <DependentUpon>AssessLib_Opts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AssessLib_Opts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssessmentsReport.vb" />
+    <Compile Include="Assessor.Designer.vb">
+      <DependentUpon>Assessor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Assessor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attend.Designer.vb">
+      <DependentUpon>Attend.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Attend.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Behavior.Designer.vb">
+      <DependentUpon>Behavior.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Behavior.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BehaviorDataForm.vb" />
+    <Compile Include="BehavLib.Designer.vb">
+      <DependentUpon>BehavLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BehavLib.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BhvPlan.Designer.vb">
+      <DependentUpon>BhvPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BhvPlan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BillDefault.Designer.vb">
+      <DependentUpon>BillDefault.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BillDefault.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BillGroups.Designer.vb">
+      <DependentUpon>BillGroups.vb</DependentUpon>
+    </Compile>
+    <Compile Include="BillGroups.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BoolValueChangedEventArgs.vb" />
+    <Compile Include="CaptureAuditTrail.Designer.vb">
+      <DependentUpon>CaptureAuditTrail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CaptureAuditTrail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarePlans.Designer.vb">
+      <DependentUpon>CarePlans.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CarePlans.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Census.Designer.vb">
+      <DependentUpon>Census.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Census.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePW.Designer.vb">
+      <DependentUpon>ChangePW.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePW.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClickableBooleanColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CliScres.Designer.vb">
+      <DependentUpon>CliScres.vb</DependentUpon>
+    </Compile>
+    <Compile Include="CliScres.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="cntAboutPPS.Designer.vb">
+      <DependentUpon>cntAboutPPS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAboutPPS.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAddTeamMemb.Designer.vb">
+      <DependentUpon>cntAddTeamMemb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAddTeamMemb.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAdminUnit.Designer.vb">
+      <DependentUpon>cntAdminUnit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAdminUnit.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAgencySet.Designer.vb">
+      <DependentUpon>cntAgencySet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAgencySet.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAI.Designer.vb">
+      <DependentUpon>cntAI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAI.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAIGraph.Designer.vb">
+      <DependentUpon>cntAIGraph.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAIGraph.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAnotherObj.Designer.vb">
+      <DependentUpon>cntAnotherObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAnotherObj.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAssessLib.Designer.vb">
+      <DependentUpon>cntAssessLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAssessLib.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAssessLibOpts.Designer.vb">
+      <DependentUpon>cntAssessLibOpts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAssessLibOpts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAssessor.Designer.vb">
+      <DependentUpon>cntAssessor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAssessor.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntAttend.Designer.vb">
+      <DependentUpon>cntAttend.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntAttend.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntBehavior.Designer.vb">
+      <DependentUpon>cntBehavior.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntBehavior.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntBehaviorLib.Designer.vb">
+      <DependentUpon>cntBehaviorLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntBehaviorLib.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntBhvPlan.Designer.vb">
+      <DependentUpon>cntBhvPlan.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntBhvPlan.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntBillDefault.Designer.vb">
+      <DependentUpon>cntBillDefault.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntBillDefault.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntBillGroups.Designer.vb">
+      <DependentUpon>cntBillGroups.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntBillGroups.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntCaptureAuditTrail.Designer.vb">
+      <DependentUpon>cntCaptureAuditTrail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntCaptureAuditTrail.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntCarePlans.Designer.vb">
+      <DependentUpon>cntCarePlans.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntCarePlans.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntCensus.Designer.vb">
+      <DependentUpon>cntCensus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntCensus.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntChangePassWord.Designer.vb">
+      <DependentUpon>cntChangePassWord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntChangePassWord.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntCliScres.Designer.vb">
+      <DependentUpon>cntCliScres.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntCliScres.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntDataEnt.Designer.vb">
+      <DependentUpon>cntDataEnt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntDataEnt.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntDelCliDate.Designer.vb">
+      <DependentUpon>cntDelCliDate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntDelCliDate.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntDocTitle.Designer.vb">
+      <DependentUpon>cntDocTitle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntDocTitle.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntDupLearn.Designer.vb">
+      <DependentUpon>cntDupLearn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntDupLearn.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntEventLog.Designer.vb">
+      <DependentUpon>cntEventLog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntEventLog.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntExportBillClients.Designer.vb">
+      <DependentUpon>cntExportBillClients.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntExportBillClients.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntExportBillingP1.Designer.vb">
+      <DependentUpon>cntExportBillingP1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntExportBillingP1.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntExportBillingP2.Designer.vb">
+      <DependentUpon>cntExportBillingP2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntExportBillingP2.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntFedRegs.Designer.vb">
+      <DependentUpon>cntFedRegs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntFedRegs.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntFindCli.Designer.vb">
+      <DependentUpon>cntFindCli.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntFindCli.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntFnotes.Designer.vb">
+      <DependentUpon>cntFnotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntFnotes.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntFromContacts.Designer.vb">
+      <DependentUpon>cntFromContacts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntFromContacts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntGlobalSked.Designer.vb">
+      <DependentUpon>cntGlobalSked.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntGlobalSked.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntFromStaff.Designer.vb">
+      <DependentUpon>cntFromStaff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntFromStaff.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntGoals.Designer.vb">
+      <DependentUpon>cntGoals.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntGoals.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntImpExp.Designer.vb">
+      <DependentUpon>cntImpExp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntImpExp.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntMasterPlanFolder.Designer.vb">
+      <DependentUpon>cntMasterPlanFolder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntMasterPlanFolder.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntModiRepo.Designer.vb">
+      <DependentUpon>cntModiRepo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntModiRepo.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntNCareObj.Designer.vb">
+      <DependentUpon>cntNCareObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntNCareObj.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntNCPComponentLib.Designer.vb">
+      <DependentUpon>cntNCPComponentLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntNCPComponentLib.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntNursingCarePlanLib.Designer.vb">
+      <DependentUpon>cntNursingCarePlanLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntNursingCarePlanLib.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntPickLister.Designer.vb">
+      <DependentUpon>cntPickLister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntPickLister.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntPlans.Designer.vb">
+      <DependentUpon>cntPlans.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntPlans.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntProgLib.Designer.vb">
+      <DependentUpon>cntProgLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntProgLib.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntProviders.Designer.vb">
+      <DependentUpon>cntProviders.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntProviders.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntPurgery.Designer.vb">
+      <DependentUpon>cntPurgery.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntPurgery.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntRecomend.Designer.vb">
+      <DependentUpon>cntRecomend.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntRecomend.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntRecommendations.Designer.vb">
+      <DependentUpon>cntRecommendations.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntRecommendations.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntReportScreen.Designer.vb">
+      <DependentUpon>cntReportScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntReportScreen.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntReStaff.Designer.vb">
+      <DependentUpon>cntReStaff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntReStaff.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntRevGets.Designer.vb">
+      <DependentUpon>cntRevGets.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntRevGets.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntReviews.Designer.vb">
+      <DependentUpon>cntReviews.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntReviews.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntRevPicker.Designer.vb">
+      <DependentUpon>cntRevPicker.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntRevPicker.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntSecur.Designer.vb">
+      <DependentUpon>cntSecur.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntSecur.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntSecur2Insert.Designer.vb">
+      <DependentUpon>cntSecur2Insert.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntSecur2Insert.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntServObj.Designer.vb">
+      <DependentUpon>cntServObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntServObj.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntServObjSign.Designer.vb">
+      <DependentUpon>cntServObjSign.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntServObjSign.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntShowPPT.Designer.vb">
+      <DependentUpon>cntShowPPT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntShowPPT.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntSqlCommand.Designer.vb">
+      <DependentUpon>cntSqlCommand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntSqlCommand.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntStaff.Designer.vb">
+      <DependentUpon>cntStaff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntStaff.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntStaffEval.Designer.vb">
+      <DependentUpon>cntStaffEval.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntStaffEval.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntStartEZClaimServer.Designer.vb">
+      <DependentUpon>cntStartEZClaimServer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntStartEZClaimServer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTemplateScreen.Designer.vb">
+      <DependentUpon>cntTemplateScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTemplateScreen.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTimeSlipSign.Designer.vb">
+      <DependentUpon>cntTimeSlipSign.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTimeSlipSign.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntToDoList.Designer.vb">
+      <DependentUpon>cntToDoList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntToDoList.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntToExcel.Designer.vb">
+      <DependentUpon>cntToExcel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntToExcel.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTrainObj.Designer.vb">
+      <DependentUpon>cntTrainObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTrainObj.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTransferResp.Designer.vb">
+      <DependentUpon>cntTransferResp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTransferResp.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTransferResp2.Designer.vb">
+      <DependentUpon>cntTransferResp2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTransferResp2.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntTransporter.Designer.vb">
+      <DependentUpon>cntTransporter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntTransporter.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntUnitEval.Designer.vb">
+      <DependentUpon>cntUnitEval.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntUnitEval.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntVision.Designer.vb">
+      <DependentUpon>cntVision.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntVision.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cntWordUp.Designer.vb">
+      <DependentUpon>cntWordUp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="cntWordUp.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="cusBehaviorAboutPPS.vb" />
+    <Compile Include="cusBehaviorAddTeamMemb.vb" />
+    <Compile Include="cusBehaviorAdminUnit.vb" />
+    <Compile Include="cusBehaviorAgencySet.vb" />
+    <Compile Include="cusBehaviorAI.vb" />
+    <Compile Include="cusBehaviorAIGraph.vb" />
+    <Compile Include="cusBehaviorAnotherObj.vb" />
+    <Compile Include="cusBehaviorAssessLib.vb" />
+    <Compile Include="cusBehaviorAssessor.vb" />
+    <Compile Include="cusBehaviorAttend.vb" />
+    <Compile Include="cusBehaviorBehavior.vb" />
+    <Compile Include="cusBehaviorBehavLib.vb" />
+    <Compile Include="cusBehaviorBhvPlan.vb" />
+    <Compile Include="cusBehaviorBillDefault.vb" />
+    <Compile Include="cusBehaviorBillGroups.vb" />
+    <Compile Include="cusBehaviorCaptureAuditTrail.vb" />
+    <Compile Include="cusBehaviorCarePlans.vb" />
+    <Compile Include="cusBehaviorCensus.vb" />
+    <Compile Include="cusBehaviorChangePW.vb" />
+    <Compile Include="cusBehaviorCliScres.vb" />
+    <Compile Include="cusBehaviorDataEnt.vb" />
+    <Compile Include="cusBehaviorDelCliDate.vb" />
+    <Compile Include="cusbehaviorDocTitle.vb" />
+    <Compile Include="cusBehaviorDupLearn.vb" />
+    <Compile Include="cusBehaviorEventLog.vb" />
+    <Compile Include="cusBehaviorEventView.vb" />
+    <Compile Include="cusBehaviorExportBillClients.vb" />
+    <Compile Include="cusBehaviorExportBillingP1.vb" />
+    <Compile Include="cusBehaviorExportBillingP2.vb" />
+    <Compile Include="cusBehaviorFedRegs.vb" />
+    <Compile Include="cusBehaviorFindCli.vb" />
+    <Compile Include="cusBehaviorFnotes.vb" />
+    <Compile Include="cusBehaviorGlobalSked.vb" />
+    <Compile Include="cusBehaviorGoals.vb" />
+    <Compile Include="cusBehaviorImpExp.vb" />
+    <Compile Include="cusBehaviorMasterPlanFolder.vb" />
+    <Compile Include="cusBehaviorModiRepo.vb" />
+    <Compile Include="cusBehaviorNCareObj.vb" />
+    <Compile Include="cusBehaviorNCPComponentLib.vb" />
+    <Compile Include="cusBehaviorNursingCarePlanLib.vb" />
+    <Compile Include="cusBehaviorODBCLogIn.vb" />
+    <Compile Include="cusBehaviorPickLister.vb" />
+    <Compile Include="cusBehaviorPlans.vb" />
+    <Compile Include="cusBehaviorProgLib.vb" />
+    <Compile Include="cusBehaviorProviders.vb" />
+    <Compile Include="cusBehaviorPurgery.vb" />
+    <Compile Include="cusBehaviorRecomend.vb" />
+    <Compile Include="cusBehaviorRecommendations.vb" />
+    <Compile Include="cusBehaviorReportScreen.vb" />
+    <Compile Include="cusBehaviorReStaff.vb" />
+    <Compile Include="cusBehaviorRevGets.vb" />
+    <Compile Include="cusBehaviorReviews.vb" />
+    <Compile Include="cusBehaviorRevPicker.vb" />
+    <Compile Include="cusBehaviorSecur.vb" />
+    <Compile Include="cusBehaviorServObj.vb" />
+    <Compile Include="cusBehaviorServObjSign.vb" />
+    <Compile Include="cusBehaviorShowPPT.vb" />
+    <Compile Include="cusBehaviorSQLCommand.vb" />
+    <Compile Include="cusBehaviorStaff.vb" />
+    <Compile Include="cusBehaviorTemplateScreen.vb" />
+    <Compile Include="cusBehaviorToDoList.vb" />
+    <Compile Include="cusBehaviorToExcel.vb" />
+    <Compile Include="cusBehaviorTrainObj.vb" />
+    <Compile Include="cusBehaviorTransporter.vb" />
+    <Compile Include="cusBehaviorUnitEval.vb" />
+    <Compile Include="cusBehaviorVision.vb" />
+    <Compile Include="DataCollectionFormWord.vb" />
+    <Compile Include="DataEnt.Designer.vb">
+      <DependentUpon>DataEnt.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DataEnt.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataGridCheckBox.vb">
+    </Compile>
+    <Compile Include="DataGridColumnStylePadding.vb" />
+    <Compile Include="DataGridComboBoxColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataGridDatePickerColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataGridFormatCellEventArgs.vb" />
+    <Compile Include="DataGridTimePickerColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DataNumericUpDownColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DelCliDate.Designer.vb">
+      <DependentUpon>DelCliDate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DelCliDate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DocTitle.Designer.vb">
+      <DependentUpon>DocTitle.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DocTitle.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DupLearn.Designer.vb">
+      <DependentUpon>DupLearn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DupLearn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EventView.Designer.vb">
+      <DependentUpon>EventView.vb</DependentUpon>
+    </Compile>
+    <Compile Include="EventView.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportBillClients.Designer.vb">
+      <DependentUpon>ExportBillClients.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ExportBillClients.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportBillingP1.Designer.vb">
+      <DependentUpon>ExportBillingP1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ExportBillingP1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportBillingP2.Designer.vb">
+      <DependentUpon>ExportBillingP2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ExportBillingP2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FaceSheetReport.vb" />
+    <Compile Include="FedRegs.Designer.vb">
+      <DependentUpon>FedRegs.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FedRegs.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="File2Binary.Designer.vb">
+      <DependentUpon>File2Binary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="File2Binary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="findcli.Designer.vb">
+      <DependentUpon>findcli.vb</DependentUpon>
+    </Compile>
+    <Compile Include="findcli.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FindCli2.Designer.vb">
+      <DependentUpon>FindCli2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FindCli2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fnotes.Designer.vb">
+      <DependentUpon>Fnotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Fnotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormattableTextBoxColumn.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FromContacts.Designer.vb">
+      <DependentUpon>FromContacts.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FromContacts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FromStaff.Designer.vb">
+      <DependentUpon>FromStaff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FromStaff.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gForm.Designer.vb">
+      <DependentUpon>gForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="gForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gFormBase.Designer.vb">
+      <DependentUpon>gFormBase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="gFormBase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gFormMW.Designer.vb">
+      <DependentUpon>gFormMW.vb</DependentUpon>
+    </Compile>
+    <Compile Include="gFormMW.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GlobalSked.Designer.vb">
+      <DependentUpon>GlobalSked.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalSked.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Goals.Designer.vb">
+      <DependentUpon>Goals.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Goals.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GraphSheet.Designer.vb">
+      <DependentUpon>GraphSheet.vb</DependentUpon>
+    </Compile>
+    <Compile Include="GraphSheet.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="GSel.Designer.vb">
+      <DependentUpon>GSel.vb</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="GSel.vb">
+      <SubType>UserControl</SubType>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="HabGraph.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="HTextBox.Designer.vb">
+      <DependentUpon>HTextBox.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddTeamMemb.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AddTeamMemb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnotherOBJ.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AnotherOBJ.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssessLib.resx">
+      <DependentUpon>AssessLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssessLib2.resx">
+      <DependentUpon>AssessLib2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssessLib_Opts.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AssessLib_Opts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAboutPPS.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAboutPPS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAddTeamMemb.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAddTeamMemb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAdminUnit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAdminUnit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAgencySet.resx">
+      <DependentUpon>cntAgencySet.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAI.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAIGraph.resx">
+      <DependentUpon>cntAIGraph.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAnotherObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAnotherObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAssessLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAssessLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAssessLibOpts.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAssessLibOpts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAssessor.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAssessor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntAttend.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntAttend.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntBehavior.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntBehavior.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntBehaviorLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntBehaviorLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntBhvPlan.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntBhvPlan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntBillDefault.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntBillDefault.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntBillGroups.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntBillGroups.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntCaptureAuditTrail.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntCaptureAuditTrail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntCarePlans.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntCarePlans.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntCensus.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntCensus.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntChangePassWord.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntChangePassWord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntCliScres.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntCliScres.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntDataEnt.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntDataEnt.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntDelCliDate.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntDelCliDate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntDocTitle.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntDocTitle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntDupLearn.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntDupLearn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntEventLog.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntEventLog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntExportBillClients.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntExportBillClients.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntExportBillingP1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntExportBillingP1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntExportBillingP2.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntExportBillingP2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntFedRegs.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntFedRegs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntFindCli.resx">
+      <DependentUpon>cntFindCli.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntFnotes.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntFnotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntFromContacts.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntFromContacts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntGlobalSked.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntGlobalSked.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntFromStaff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntFromStaff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntGoals.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntGoals.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntImpExp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntImpExp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntMasterPlanFolder.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntMasterPlanFolder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntModiRepo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntModiRepo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntNCareObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntNCareObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntNCPComponentLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntNCPComponentLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntNursingCarePlanLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntNursingCarePlanLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntPickLister.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntPickLister.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntPlans.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntPlans.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntProgLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntProgLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntProviders.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntProviders.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntPurgery.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntPurgery.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntRecomend.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntRecomend.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntRecommendations.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntRecommendations.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntReportScreen.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntReportScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntReStaff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntReStaff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntRevGets.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntRevGets.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntReviews.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntReviews.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntRevPicker.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntRevPicker.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntSecur.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntSecur.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntSecur2Insert.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntSecur2Insert.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntServObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntServObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntServObjSign.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntServObjSign.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntShowPPT.resx">
+      <DependentUpon>cntShowPPT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntSqlCommand.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntSqlCommand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntStaff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntStaff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntStaffEval.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntStaffEval.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntStartEZClaimServer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntStartEZClaimServer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTemplateScreen.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTemplateScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTimeSlipSign.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTimeSlipSign.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntToDoList.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntToDoList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntToExcel.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntToExcel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTrainObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTrainObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTransferResp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTransferResp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTransferResp2.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTransferResp2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntTransporter.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntTransporter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntUnitEval.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntUnitEval.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntVision.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntVision.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="cntWordUp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>cntWordUp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataEnt.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DataEnt.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DelCliDate.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DelCliDate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DocTitle.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DocTitle.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FindCli2.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FindCli2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FromContacts.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FromContacts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FromStaff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FromStaff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GSel.resx">
+      <DependentUpon>GSel.vb</DependentUpon>
+      <SubType>Designer</SubType>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTextBox.vb">
+      <SubType>Component</SubType>
+    </EmbeddedResource>
+    <Compile Include="ImpExp.Designer.vb">
+      <DependentUpon>ImpExp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ImpExp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MasterPlanFolder.Designer.vb">
+      <DependentUpon>MasterPlanFolder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MasterPlanFolder.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModiRepo.Designer.vb">
+      <DependentUpon>ModiRepo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ModiRepo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mPPSFUNC.vb" />
+    <Compile Include="My Project\Application1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="NCareObj.Designer.vb">
+      <DependentUpon>NCareObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NCareObj.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NCPComponentLib.Designer.vb">
+      <DependentUpon>NCPComponentLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NCPComponentLib.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NursingCarePlanLib.Designer.vb">
+      <DependentUpon>NursingCarePlanLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="NursingCarePlanLib.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NursingCarePlanReports.vb" />
+    <Compile Include="ODBCLogInForm.Designer.vb">
+      <DependentUpon>ODBCLogInForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ODBCLogInForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PersonalGoalsReport.vb" />
+    <Compile Include="PickLister.Designer.vb">
+      <DependentUpon>PickLister.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PickLister.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Plans.Designer.vb">
+      <DependentUpon>Plans.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Plans.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pnote3.vb" />
+    <Compile Include="PPSHelp.Designer.vb">
+      <DependentUpon>PPSHelp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PPSHelp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgLib.Designer.vb">
+      <DependentUpon>ProgLib.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ProgLib.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ProgressNotesReport.vb" />
+    <Compile Include="Providers.Designer.vb">
+      <DependentUpon>Providers.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Providers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purgery.Designer.vb">
+      <DependentUpon>Purgery.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Purgery.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Recomend.Designer.vb">
+      <DependentUpon>Recomend.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Recomend.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RepoImpExp.Designer.vb">
+      <DependentUpon>RepoImpExp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RepoImpExp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportGraphForm.Designer.vb">
+      <DependentUpon>ReportGraphForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ReportGraphForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportScreen.Designer.vb">
+      <DependentUpon>ReportScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ReportScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReStaff.Designer.vb">
+      <DependentUpon>ReStaff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ReStaff.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RestraintDebriefing.vb" />
+    <Compile Include="RevGets.Designer.vb">
+      <DependentUpon>RevGets.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RevGets.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reviews.Designer.vb">
+      <DependentUpon>Reviews.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reviews.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevPicker.Designer.vb">
+      <DependentUpon>RevPicker.vb</DependentUpon>
+    </Compile>
+    <Compile Include="RevPicker.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Secur.Designer.vb">
+      <DependentUpon>Secur.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Secur.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="secur2_insert.Designer.vb">
+      <DependentUpon>secur2_insert.vb</DependentUpon>
+    </Compile>
+    <Compile Include="secur2_insert.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServObj.Designer.vb">
+      <DependentUpon>ServObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServObj.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ServObjSign.Designer.vb">
+      <DependentUpon>ServObjSign.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServObjSign.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShowPPT.Designer.vb">
+      <DependentUpon>ShowPPT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ShowPPT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SQLCommand.Designer.vb">
+      <DependentUpon>SQLCommand.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SQLCommand.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Staff.Designer.vb">
+      <DependentUpon>Staff.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Staff.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StaffEval.Designer.vb">
+      <DependentUpon>StaffEval.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StaffEval.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StartEZClaimServer.Designer.vb">
+      <DependentUpon>StartEZClaimServer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StartEZClaimServer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TemplateScreen.Designer.vb">
+      <DependentUpon>TemplateScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TimeSlipSign.Designer.vb">
+      <DependentUpon>TimeSlipSign.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TimeSlipSign.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ToDoList.Designer.vb">
+      <DependentUpon>ToDoList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ToDoList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ToExcel.Designer.vb">
+      <DependentUpon>ToExcel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ToExcel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TrainObj.Designer.vb">
+      <DependentUpon>TrainObj.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TrainObj.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TransferResp.Designer.vb">
+      <DependentUpon>TransferResp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TransferResp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TransferResp2.Designer.vb">
+      <DependentUpon>TransferResp2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TransferResp2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Translabel.Designer.vb">
+      <DependentUpon>Translabel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Translabel.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Transporter.Designer.vb">
+      <DependentUpon>Transporter.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Transporter.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ttgraph.vb" />
+    <Compile Include="UnitEval.Designer.vb">
+      <DependentUpon>UnitEval.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UnitEval.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vision.Designer.vb">
+      <DependentUpon>Vision.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Vision.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WordUp.Designer.vb">
+      <DependentUpon>WordUp.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WordUp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <EmbeddedResource Include="AboutPPS.resx">
+      <DependentUpon>AboutPPS.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminUnit.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AdminUnit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AgencySet.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AgencySet.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AI_Graph.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AI_Graph.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assessor.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Assessor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attend.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Attend.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BehavLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BehavLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BhvPlan.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BhvPlan.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillDefault.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BillDefault.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BillGroups.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BillGroups.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CaptureAuditTrail.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CaptureAuditTrail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarePlans.resx">
+      <DependentUpon>CarePlans.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Census.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Census.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangePW.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ChangePW.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClickableBooleanColumn.resx">
+      <DependentUpon>ClickableBooleanColumn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CliScres.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>CliScres.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataGridComboBoxColumn.resx">
+      <DependentUpon>DataGridComboBoxColumn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DupLearn.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DupLearn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EventView.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>EventView.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportBillClients.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ExportBillClients.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportBillingP1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ExportBillingP1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportBillingP2.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ExportBillingP2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FedRegs.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>FedRegs.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="findcli.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>findcli.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fnotes.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Fnotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormattableTextBoxColumn.resx">
+      <DependentUpon>FormattableTextBoxColumn.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>gForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gFormBase.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>gFormBase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gFormMW.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>gFormMW.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GlobalSked.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>GlobalSked.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Goals.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Goals.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HTextBox.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>HTextBox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImpExp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ImpExp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterPlanFolder.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>MasterPlanFolder.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModiRepo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ModiRepo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources1.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NCareObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>NCareObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NCPComponentLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>NCPComponentLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NursingCarePlanLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>NursingCarePlanLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ODBCLogInForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ODBCLogInForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PickLister.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PickLister.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Plans.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Plans.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PPSHelp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>PPSHelp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProgLib.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ProgLib.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Providers.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Providers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purgery.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Purgery.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Recomend.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Recomend.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportGraphForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportGraphForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportScreen.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReStaff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReStaff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RevGets.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RevGets.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reviews.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Reviews.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RevPicker.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RevPicker.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Secur.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Secur.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="secur2_insert.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>secur2_insert.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ServObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServObjSign.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ServObjSign.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShowPPT.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ShowPPT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SQLCommand.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SQLCommand.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Staff.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Staff.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StaffEval.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>StaffEval.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StartEZClaimServer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>StartEZClaimServer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TemplateScreen.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TemplateScreen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TimeSlipSign.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TimeSlipSign.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ToDoList.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ToDoList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ToExcel.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ToExcel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TrainObj.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TrainObj.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TransferResp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TransferResp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TransferResp2.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TransferResp2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Translabel.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Translabel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Transporter.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Transporter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UnitEval.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>UnitEval.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vision.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Vision.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WordUp.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>WordUp.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="default.bmp" />
+    <Content Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application1.Designer.vb</LastGenOutput>
+    </Content>
+    <Content Include="STEPS.ICO" />
+    <None Include="ClassDiagram2.cd" />
+    <None Include="ClassDiagram3.cd" />
+    <None Include="ClassDiagram4.cd" />
+    <None Include="PPSHelp.chm" />
+    <None Include="Regulations.chm" />
+    <None Include="sqlrock.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

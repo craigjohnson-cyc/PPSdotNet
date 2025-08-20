@@ -1,0 +1,19 @@
+<html>
+
+<head>
+<title>Log  In/Out</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Log  In/Out</b></font></p>
+ This option allows users of the PPS to log in or
+out without leaving the PPS program.  Select
+your name from the list of authorized users by
+typing the  first few letters and/or by using the
+arrow keys. Then press [Enter].  You will  then
+be asked to enter your password. Type it and
+then press [Enter]. You  will then be logged into
+the PPS program.
+</body>
+</html>

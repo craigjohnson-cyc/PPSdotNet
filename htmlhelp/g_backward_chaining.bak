@@ -1,0 +1,9 @@
+<html>
+<HEAD>
+<title>backward chaining</title>
+</head>
+<body>
+<p align="center"><font size="3"><b>backward chaining</b></font></p>
+a method of training in which each part of the task is learned, starting at the end, before the previous one is attempted. In a seven part task we would first do part seven. When that is learned we do steps six and seven. When that is learned we do steps five, six and seven. This gives the reinforcement of completing the task earlier in training.
+</body>
+</html>

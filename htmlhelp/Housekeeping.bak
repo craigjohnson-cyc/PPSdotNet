@@ -1,0 +1,32 @@
+<html>
+
+<head>
+<title>Housekeeping</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Housekeeping</b></font></p>
+ The Housekeeping function allows you to purge
+unwanted records and data  that are not needed
+anymore from your PPS system.  You have the
+option of purging Progress Notes, Sessions,
+Service Objectives, ISP Assignments,
+Reviews, Accidents and Incidents, Objective
+History, and Event Log. You do  this by
+selecting how many months back to KEEP data.
+Entering zero will  mean that no records will be
+purged from that particular selection.  You may
+click on the up or down arrow beside each box
+containing a number until you  reach the number
+you wish or you may type a number into a box
+that is  highlighted and press &lt;Enter&gt; to
+move to the next box.  You may also retain  any
+assessment information by clicking on the check
+box to mark it with a  check mark.  Purging
+records will free up space on the drive that the
+PPS data is being  stored in, however keep in
+mind that once records are purged THEY ARE
+GONE FOREVER!!!
+</body>
+</html>

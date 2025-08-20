@@ -1,0 +1,48 @@
+<html>
+
+<head>
+<title>Global Schedule</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Global Schedule</b></font></p>
+ You may add a Global Schedule item (which will
+pertain to either all consumers or only
+consumers in a certain location), edit or delete
+existing  schedule items by selecting the
+appropriate key listed at the center of the
+screen.
+ To add a global schedule item click the
+[INSERT] button.  You may choose  to leave the
+time, duration, location, and days of the week
+blank.  If you  choose to do so, you have the
+option of entering the number of times per  day,
+week, month, or year you wish to have the
+scheduled item to occur.
+ Otherwise, enter the time at which the schedule
+item is to occur, the  duration for which it will
+last, the location at which it will occur pressing
+&lt;Enter&gt; after each field. Use the mouse to
+put a check mark beside the  days of the week
+on which it will take place by clicking in the box
+beside  each day.  If you wish the schedule item
+to appear for all people choose &quot;All&quot;
+from the drop down picklist under &quot;Applies
+To&quot; located in the lower left corner of the
+screen.  Otherwise choose a location from the
+picklist.  Then press  the &lt;Tab&gt; key to
+move to the next field which is Purpose.  Type in
+the  purpose of the scheduled item and press
+the &lt;Tab&gt; key.  Next, pick a  responsible
+person for the schedule item if you choose to do
+so by clicking  on the down arrow to the right of
+the word &quot;Responsible&quot; in the bottom
+right  corner of the screen.  Then highlight the
+name of your choice by clicking on it and press
+&lt;Enter&gt; to choose it.  You may press the
+&lt;ESC&gt; key from the  list of names if you do
+not wish to select a single person responsible.
+Click  [OK] when finished.
+</body>
+</html>

@@ -1,0 +1,29 @@
+<html>
+
+<head>
+<title>Security</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Security</b></font></p>
+ This option allows the System Manager to set
+up the security levels required  to enter each
+pulldown menu and the items under each menu.
+Most items  have settings which allow the user
+to use, add, edit, or delete from an item.  You
+must decide what security levels will be allowed
+to use, add, edit, delete or any combination of
+the four options.  Each item under each
+pulldown  menu may be set to security level 1
+through 5.  The Utilities Menu is the only menu
+with user only items.  You should assign a
+security level of 1 to Log In/Out and Change
+Your  Password.  These two items should be
+available to every user of the PPS.   The Data
+Browser and Modify Reports Menu should be
+kept secure.  You will probably want to assign a
+security level of 5 to these two items to prevent
+security problems with your data files.
+</body>
+</html>

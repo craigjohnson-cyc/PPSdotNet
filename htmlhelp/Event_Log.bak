@@ -1,0 +1,88 @@
+<html>
+
+<head>
+<title>Event Log</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Event Log</b></font></p>
+ The Event Log allows staff to record events for
+consumers served. Open the chart of the
+person you wish to log the entry. Then click on
+Documentation,  and then Event Log. You will
+then be in the main Event Log screen. The top
+half of the screen lists the log entries, the date
+the entry was written and the person who wrote
+the entry.  You can scroll through the entries
+listed by using the up and down arrow keys or
+the mouse and scroll bar located at the right
+edge of the screen.
+ Information regarding the current highlighted
+entry is found in the lower half of the screen.
+This information includes the event,  the
+category, the  discipline, the writer, the date of
+the entry,  the time of the entry and the
+description which is the actual note itself.
+ When you insert a new entry, the first blank
+field you will be on is the Event.   This is where
+you would put the title of this log entry (i.e.
+the event itself,  such as Medication Change).
+The next two fields, Category and Discipline
+are picklists from which you simply choose the
+correct item.  These can be  modified under the
+Utilities/Modify Picklists menu option, if needed.
+To choose an item from these picklists just click
+on the down arrow move the  highlight to your
+choice and press &lt;Enter&gt;.  The next  item
+is the writer.  Since you are the writer, this
+information is automatically  inserted for you
+and cannot be modified.  If however this is an
+entry that was  converted from the old HDS
+Notepad that you are modifying and not a new
+entry, you will be able to select a writer from a
+picklist of staff if you have an  appropriate
+security level.  This level is set in the security
+settings under  Event Log / Edit available from
+the Agency menu item of the Main Menu.  The
+next two fields, Date and Time, are also
+automatically filled in with the current date and
+time, but can be modified if needed.  Finally, the
+Description field is  where you enter the actual
+note information itself.  To enter notes here you
+must place the cursor in the note box and begin
+typing.
+ Once you have written a note, select [Done]  in
+the top row of buttons or [OK] at the bottom right
+of the screen to save it.  Other people will be
+able to view  notes written by you but will not be
+able to edit or change them.  Likewise  you can
+only modify notes that you have written.
+ While you are in the viewing mode (not editing
+a log entry) the PPS allows  you a filter option
+to view only entries that you wish to see.  Click
+on the  [View] button found on the button bar in
+the center of the screen.  This opens  up a
+window that allows you to select your view
+preference.  You can select  to only view
+entries by a certain author (writer), or for a
+certain category, or for a certain discipline, or
+any combination of the three.  For example you
+could  select to only view log entries written by
+Steven Russell that are treatments  for physical
+therapy.  To select your view preferences
+simply click on the  check box next to the filter
+you want, such as author. An author’s name will
+appear to the right in the highlighted color.  To
+the right of the author’s name  is a down arrow.
+When you click on the author’s name or the
+down arrow, a  picklist will popup allowing you to
+choose from a list of all people that currently
+have log entries.  Simply choose the one you
+wish.  After making  your viewing selections,
+click OK to return to the viewing mode.  You will
+now only have entries listed according to your
+viewing preferences.  Selecting the [Done]
+button will exit you from the Event Log area.
+</body>
+</html>

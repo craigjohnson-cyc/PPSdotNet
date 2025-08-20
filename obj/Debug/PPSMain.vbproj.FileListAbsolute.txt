@@ -1,0 +1,367 @@
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\Interop.SHDocVw.dll
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\AxInterop.SHDocVw.dll
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\PPSMain.vbproj.ResolveComReference.cache
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.exe
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.xml
+C:\Dev\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.pdb
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\Interop.SHDocVw.dll
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\AxInterop.SHDocVw.dll
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSMain.vbproj.ResolveComReference.cache
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.exe
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.xml
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSDotNet.pdb
+C:\Development\PPSDotNet\PPSDotNet\bin\PPSDotNet.exe
+C:\Development\PPSDotNet\PPSDotNet\bin\PPSDotNet.pdb
+C:\Development\PPSDotNet\PPSDotNet\bin\PPSDotNet.xml
+C:\Development\PPSDotNet\PPSDotNet\bin\PPS_BusinessLogic.dll
+C:\Development\PPSDotNet\PPSDotNet\bin\PPS_BusinessLogic.pdb
+C:\Development\PPSDotNet\PPSDotNet\bin\PPS_BusinessLogic.xml
+C:\Development\PPSDotNet\PPSDotNet\bin\Interop.SHDocVw.dll
+C:\Development\PPSDotNet\PPSDotNet\bin\AxInterop.SHDocVw.dll
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\ResolveAssemblyReference.cache
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AddTeamMemb.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AnotherOBJ.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AssessLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AssessLib_Opts.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAboutPPS.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAddTeamMemb.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAdminUnit.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAgencySettings.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAI.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAnotherObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAssessLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAssessLibOpts.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAssessor.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntAttend.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntBehavior.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntBehaviorLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntBhvPlan.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntBillDefault.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntBillGroups.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntCaptureAuditTrail.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntCarePlans.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntCensus.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntChangePassWord.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntCliScres.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntDataEnt.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntDelCliDate.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntDocTitle.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntDupLearn.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntEventLog.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntExportBillClients.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntExportBillingP1.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntExportBillingP2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntFedRegs.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntFnotes.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntFromContacts.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntGlobalSked.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntFromStaff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntGoals.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntImpExp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntMasterPlanFolder.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntModiRepo.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntNCareObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntNCPComponentLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntNursingCarePlanLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntPickLister.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntPlans.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntProgLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntProviders.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntPurgery.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntRecomend.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntRecommendations.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntReportScreen.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntReStaff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntRevGets.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntReviews.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntRevPicker.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntSecur.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntSecur2Insert.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntServObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntServObjSign.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntSqlCommand.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntStaff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntStaffEval.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntStartEZClaimServer.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTemplateScreen.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTimeSlipSign.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntToDoList.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntToExcel.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTrainObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTransferResp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTransferResp2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntTransporter.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntUnitEval.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntVision.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntWordUp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.DataEnt.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.DelCliDate.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.DocTitle.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.FindCli2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.FromContacts.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.FromStaff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AboutPPS.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AdminUnit.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AgencySet.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AI.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.AI_Graph.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Assessor.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Attend.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.BehavLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.BhvPlan.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.BillDefault.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.BillGroups.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.CaptureAuditTrail.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.CarePlans.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Census.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ChangePW.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ClickableBooleanColumn.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.CliScres.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.DataGridComboBoxColumn.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.DupLearn.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.EventLog.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.EventView.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ExportBillClients.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ExportBillingP1.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ExportBillingP2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.FedRegs.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.findcli.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Fnotes.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.PPSDotNet.Form1.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Form2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.FormattableTextBoxColumn.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.gForm.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.gFormBase.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.gFormMW.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.GlobalSked.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Goals.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.HTextBox.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ImpExp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.MasterPlanFolder.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ModiRepo.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Resources.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.NCareObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.NCPComponentLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.NursingCarePlanLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ODBCLogInForm.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.PickLister.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Plans.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.PPSHelp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ProgLib.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Providers.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Purgery.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Recomend.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Recommendations.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ReportGraphForm.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ReportScreen.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ReStaff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.RevGets.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Reviews.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.RevPicker.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Secur.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.secur2_insert.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ServObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ServObjSign.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ShowPPT.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.SQLCommand.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Staff.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.StaffEval.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.StartEZClaimServer.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.TemplateScreen.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.TimeSlipSign.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ToDoList.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.ToExcel.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.TrainObj.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.TransferResp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.TransferResp2.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Translabel.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Transporter.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.UnitEval.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.Vision.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.WordUp.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSMain.vbproj.GenerateResource.Cache
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.cntFindCli.resources
+C:\Development\PPSDotNet\PPSDotNet\obj\Debug\PPSmain.GSel.resources
+C:\Development\PPSDotNet\PPSDotNet\bin\GSel.resx
+C:\Development\PPSDotNet\PPSDotNet\bin\GSel.Designer.vb
+C:\Development\PPSDotNet\PPSDotNet\bin\GSel.vb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\Interop.SHDocVw.dll
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\AxInterop.SHDocVw.dll
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSMain.vbproj.ResolveComReference.cache
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AddTeamMemb.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AnotherOBJ.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AssessLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AssessLib_Opts.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAboutPPS.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAddTeamMemb.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAdminUnit.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAgencySettings.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAI.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAnotherObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAssessLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAssessLibOpts.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAssessor.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntAttend.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntBehavior.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntBehaviorLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntBhvPlan.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntBillDefault.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntBillGroups.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntCaptureAuditTrail.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntCarePlans.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntCensus.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntChangePassWord.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntCliScres.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntDataEnt.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntDelCliDate.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntDocTitle.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntDupLearn.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntEventLog.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntExportBillClients.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntExportBillingP1.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntExportBillingP2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntFedRegs.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntFindCli.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntFnotes.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntFromContacts.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntGlobalSked.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntFromStaff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntGoals.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntImpExp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntMasterPlanFolder.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntModiRepo.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntNCareObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntNCPComponentLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntNursingCarePlanLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntPickLister.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntPlans.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntProgLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntProviders.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntPurgery.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntRecomend.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntRecommendations.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntReportScreen.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntReStaff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntRevGets.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntReviews.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntRevPicker.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntSecur.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntSecur2Insert.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntServObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntServObjSign.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntSqlCommand.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntStaff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntStaffEval.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntStartEZClaimServer.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTemplateScreen.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTimeSlipSign.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntToDoList.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntToExcel.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTrainObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTransferResp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTransferResp2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntTransporter.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntUnitEval.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntVision.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.cntWordUp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.DataEnt.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.DelCliDate.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.DocTitle.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.FindCli2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.FromContacts.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.FromStaff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.GSel.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AboutPPS.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AdminUnit.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AgencySet.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.AI_Graph.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Assessor.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Attend.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.BehavLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.BhvPlan.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.BillDefault.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.BillGroups.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.CaptureAuditTrail.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.CarePlans.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Census.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ChangePW.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ClickableBooleanColumn.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.CliScres.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.DataGridComboBoxColumn.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.DupLearn.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.EventView.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ExportBillClients.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ExportBillingP1.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ExportBillingP2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.FedRegs.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.findcli.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Fnotes.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.PPSDotNet.Form1.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Form2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.FormattableTextBoxColumn.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.gForm.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.gFormBase.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.gFormMW.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.GlobalSked.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Goals.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.HTextBox.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ImpExp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.MasterPlanFolder.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ModiRepo.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Resources.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.NCareObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.NCPComponentLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.NursingCarePlanLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ODBCLogInForm.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.PickLister.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Plans.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.PPSHelp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ProgLib.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Providers.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Purgery.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Recomend.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ReportGraphForm.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ReportScreen.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ReStaff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.RevGets.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Reviews.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.RevPicker.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Secur.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.secur2_insert.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ServObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ServObjSign.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ShowPPT.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.SQLCommand.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Staff.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.StaffEval.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.StartEZClaimServer.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.TemplateScreen.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.TimeSlipSign.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ToDoList.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.ToExcel.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.TrainObj.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.TransferResp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.TransferResp2.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Translabel.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Transporter.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.UnitEval.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.Vision.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSmain.WordUp.resources
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSDotNet.exe
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSDotNet.xml
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\PPSDotNet.pdb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\GSel.resx
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\GSel.Designer.vb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\GSel.vb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPSDotNet.exe.config
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPSDotNet.exe
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPSDotNet.pdb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPSDotNet.xml
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPS_BusinessLogic.dll
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPS_BusinessLogic.pdb
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\PPS_BusinessLogic.xml
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\Interop.SHDocVw.dll
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\bin\AxInterop.SHDocVw.dll
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\GenerateResource.read.1.tlog
+C:\Documents and Settings\DPRA\Desktop\PPS\PPSDotNet\obj\Debug\GenerateResource.write.1.tlog

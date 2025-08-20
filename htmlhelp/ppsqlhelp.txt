@@ -1,0 +1,43 @@
+.topic IDH_ASSESSMENT
+1) a process by which qualified staff determine the strengths and needs of a person in a certain area.
+2) the written report of assessment results.
+
+.topic IDH_BACKCHAIN
+a method of training in which each part of the task is learned, starting at the end, 
+before the previous one is attempted. In a seven part task we would first do part seven. 
+When that is learned we do steps six and seven. When that is learned we do steps five, 
+six and seven. This gives the reinforcement of completing the task earlier in training.
+
+.topic IDH_BASELINE
+the measurement of ability that takes place before training on an objective begins.
+
+
+.topic IDH_BEHAVIOR
+1) something a person does. 2) colloquial: a maladaptive behavior. 
+3) a statement of what a person is to do as a result of a training objective. 
+The behavioris the second line of the objective statement, between condition and criteria. 
+Example: will brush his teeth.
+
+.topic IDH_CONDITION
+the statement of when or under what circumstances a person is expected to behave or not behave a 
+certain way. The condition is the third line of the objective statement, before behavior and criteria. 
+Example: When asked one time.
+
+.topic IDH_CRITERIA
+a statement which enables us to determine whether an objective is completed. The criteria should tell 
+how many times, how well or with how much help in a way that any two observers would agree whether it 
+is true. The criteria is the third line of the objective statement, after condition and behavior. 
+Example: five times in a row.
+
+.topic IDH_DATACOLL
+recording on paper and/or computer the results of training to provide a clear picture of whether 
+progress is being made and where difficulties lie.
+
+.topic IDH_FIELD
+single piece of information such as last name or birth date.
+
+.topic IDH_ISP
+a yearly document that describes the decisions made by a team including professionals, a person with 
+developmental disabilities, and family members. A functional assessment is done which results in a 
+list of strengths and needs. Objectives and service objectives are created to meet the needs.
+ 

@@ -1,0 +1,50 @@
+<html>
+
+<head>
+<title>Family Contacts</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Family Contacts</b></font></p>
+ Four basic commands are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you to add a contact.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete the current contact,
+that is, the one that is highlighted.
+ &lt;ENTER&gt;      The &lt;ENTER&gt; key will
+allow you to edit information about the current
+contact.
+ &lt;DONE&gt;        The [DONE] button will take
+you to the Health screen.
+ By pressing the &lt;INSERT&gt; key or clicking
+on the [INSERT] button, you can enter the
+contact person for this person.  Enter the
+contact's name and  address, phone numbers
+for home and/or work, and social security
+number (if applicable). Check the box to indicate
+&quot;Legal Guardian&quot; and/or
+&quot;Emergency Contact&quot; (if applicable),
+enter the relationship, and date of  birth (if
+information is available and/or applicable).  The
+final area is for  &quot;Notes&quot;.  Press the
+&lt;TAB&gt; key to exit the field.    The area for
+notes is a memo field that allows you to type as
+much  information as needed (up to 256
+characters).  To expand the memo to  full view
+press the &lt;F8&gt; key.  When finished
+entering the information, press  the &lt;F8&gt;
+key again to return to normal size and then
+press the &lt;Tab&gt; key  to move to the next
+field.  On the left side of the screen are a list
+of buttons with a name on each button.  By
+choosing a button, you will be taken to that
+screen.  At the bottom of the screen are three
+buttons.  The [Next] button will take you to the
+Ongoing Supports screen.  The [Previous]
+button will take you back to the consumer's
+chart, and the [OK] button will take you to the
+consumer's  chart.
+</body>
+</html>

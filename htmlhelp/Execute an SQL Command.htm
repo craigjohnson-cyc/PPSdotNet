@@ -1,0 +1,50 @@
+<html>
+<head>
+<title>Execute an SQL Command</title>
+<OBJECT
+id=POPUP type="application/x-oleobject"
+classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11" >
+</OBJECT>
+
+</head>
+
+<body>
+<SCRIPT Language=JavaScript> 
+popfont="Arial,10,,italic" 
+Text1="a single piece of information such as last name or birth date." 
+</SCRIPT> 
+<font face="Arial, MS Sans Serif">
+<p align="center"><font size="3"><b>Execute an SQL Command</b></font></p>
+<font size="2">
+<p>
+This option allows you to execute Microsoft SQL Server commands against your PPS data, and is ordinarily set at a high security level.&nbsp;&nbsp;Many books have been written about SQL (Structured Query Language).&nbsp;&nbsp;We won't be able to cover all the possibilities here, but we will give you the four most basic commands.
+</p>
+<p>
+SELECT * FROM CLIENTS WHERE LOCATION='Anderson Hall'
+</p>
+<p>
+The select command allows us to get all <a href="JavaScript:POPUP.TextPopup(Text1,popfont,9,9,-1,-1)" title="field">field</a>s (SELECT *) or selected fields (SELECT LNAME, FNAME, CLIENTNO) from a valid table name (FROM CLIENTS).&nbsp;&nbsp;If desired, the optional WHERE clause allows us to restrict the rows returned to a specified subset.&nbsp;&nbsp;The records returned will be sent to the screen for you to look at.&nbsp;&nbsp;When including literal text in a statement, it must always be enclosed in <u><i>single</i></u> quotes.
+</p>
+<p>
+UPDATE OBJECTIV SET CONDITION='When asked to open the door' WHERE OBJNO='COM-03' AND CLIENT_KEY=3
+</p>
+<p>
+The update command makes changes to one or more records already in the specified table.&nbsp;&nbsp;Most often it is used to change one record at a time, and it is very important to carefully specify which record in the WHERE clause.&nbsp;&nbsp;Note that AND can be used to join together two or more separate conditions when needed.
+</p>
+<p>
+DELETE SESSIONS WHERE SES_KEY=372
+</p>
+<p>
+The delete command removes one or more records already in the specified table.&nbsp;&nbsp;Most often it is used to get rid of one record at a time, and it is very important to carefully specify which record in the WHERE clause.
+</p>
+<p>
+INSERT TERMCODE (CODE, TITLE, TERMCODE_KEY) VALUES ('OT', 'Other', 6)
+</p>
+<p>
+The insert command adds a new record to a table.&nbsp;&nbsp;Only someone familiar with how the PPS assigns unique key values should use it.&nbsp;&nbsp;One field in each table is known as the <i>Primary Key</i> and its value must be unique for each record in the table.&nbsp;&nbsp;It is necessary to specify a number for the field that has not already been used, and to prevent it from being used again - increasing the NEXTKEY field in the KEYSERVR table does this.&nbsp;&nbsp;There may be other fields with names ending in _KEY.&nbsp;&nbsp;These are known as <i>Foreign Keys</i> and must match a valid Primary Key in another table, or in some cases may be 0.&nbsp;&nbsp;The first set of parentheses contains field names, and the second set must contain values matching the field types associated with each field name.&nbsp;&nbsp;Unexpected error messages could result from an INSERT statement that added a record without the minimum information required.
+</p>
+<p>
+To execute the statement once entered, click the <b>Execute</b> button.&nbsp;&nbsp;To return to the PPS Main Menu, click the <b>Exit</b> button.
+</p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<html>
+
+<head>
+<title>Assistive Devices For</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Assistive Devices For</b></font></p>
+ This screen provides areas to enter each
+assistive device, a domain  (Communication,
+Dental, Hearing, Vision, Movement, Eating and
+Nutrition  and Other are the default domains),
+brand name, item and size, Replacement Life
+(how often it needs replacing), type of
+maintenance needed, Maintenance Schedule,
+and instructions for buying or making the device.
+The area for &quot;How to buy or make
+one&quot; is a memo field that allows you to
+type as much information as needed (up to 256
+characters).  To expand the  memo to full view
+press the &lt;F8&gt; key.  When finished
+entering the  information, press the &lt;F8&gt;
+key again to return to normal size.  Then press
+the &lt;Tab&gt; key to move to the next field or
+click on the [OK] button.  Four basic commands
+are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you to add an assistive
+device.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete thecurrent assistive
+device, that is, the one that is highlighted.
+ &lt;ENTER&gt;       The &lt;ENTER&gt; key will
+allow you to edit information about the current
+assistive device.
+ &lt;DONE&gt;         The [DONE] button will take
+to the Team Members screen.
+</body>
+</html>

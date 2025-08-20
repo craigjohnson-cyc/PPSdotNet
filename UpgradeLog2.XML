@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PPSDotNet">
+</Property><Property Name="Solution File" Value="C:\dotnet\PPSDotNet\PPSDotNet.sln">
+</Property><Property Name="Date" Value="Saturday, July 30, 2005">
+</Property><Property Name="Time" Value="7:38 AM">
+</Property><Property Name="LogNumber" Value="2">
+</Property></Properties><Event ErrorLevel="0" Project="PPSMain" Source="PPSMain.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSMain" Source="PPSMain.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PPSGlobal" Source="..\PPSGlobal\PPSGlobal.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSGlobal" Source="..\PPSGlobal\PPSGlobal.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="findcli" Source="..\findcli\findcli.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="findcli" Source="..\findcli\findcli.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="CliScres" Source="..\CliScres\CliScres.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="CliScres" Source="..\CliScres\CliScres.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ODBCLogIn" Source="..\ODBCLogIn\ODBCLogIn.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ODBCLogIn" Source="..\ODBCLogIn\ODBCLogIn.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Providers" Source="..\Providers\Providers.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Providers" Source="..\Providers\Providers.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Staff" Source="..\Staff\Staff.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Staff" Source="..\Staff\Staff.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Vision" Source="..\Vision\Vision.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Vision" Source="..\Vision\Vision.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Goals" Source="..\Goals\Goals.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Goals" Source="..\Goals\Goals.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="TrainObj" Source="..\TrainObj\TrainObj.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="TrainObj" Source="..\TrainObj\TrainObj.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ServObj" Source="..\ServObj\ServObj.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ServObj" Source="..\ServObj\ServObj.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="gForm" Source="..\gForm\gForm.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="gForm" Source="..\gForm\gForm.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="EventLog" Source="..\EventLog\EventLog.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="EventLog" Source="..\EventLog\EventLog.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="TransparentLabelLib" Source="..\TransparentLabelLib\TransparentLabelLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="TransparentLabelLib" Source="..\TransparentLabelLib\TransparentLabelLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="WindowsControlLibrary1" Source="..\WindowsControlLibrary1\WindowsControlLibrary1.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="WindowsControlLibrary1" Source="..\WindowsControlLibrary1\WindowsControlLibrary1.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Plans" Source="..\Plans\Plans.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Plans" Source="..\Plans\Plans.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AI" Source="..\AI\AI.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AI" Source="..\AI\AI.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="recomend" Source="..\recomend\recomend.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="recomend" Source="..\recomend\recomend.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ShowPPT" Source="..\ShowPPT\ShowPPT.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ShowPPT" Source="..\ShowPPT\ShowPPT.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ChangePassWord" Source="..\ChangePassWord\ChangePassWord.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ChangePassWord" Source="..\ChangePassWord\ChangePassWord.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PPSUserInfo" Source="..\PPSUserInfo\PPSUserInfo.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSUserInfo" Source="..\PPSUserInfo\PPSUserInfo.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AboutPPS" Source="..\AboutPPS\AboutPPS.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AboutPPS" Source="..\AboutPPS\AboutPPS.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="RevealIP" Source="..\RevealIP\RevealIP.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="RevealIP" Source="..\RevealIP\RevealIP.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="EEHelp" Source="..\EEHelp\EEHelp.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="EEHelp" Source="..\EEHelp\EEHelp.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="FedRegs" Source="..\FedRegs\FedRegs.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="FedRegs" Source="..\FedRegs\FedRegs.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="DataBrow" Source="..\DataBrow\DataBrow.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="DataBrow" Source="..\DataBrow\DataBrow.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ModiRepo" Source="..\ModiRepo\ModiRepo.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ModiRepo" Source="..\ModiRepo\ModiRepo.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Purgery" Source="..\Purgery\Purgery.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Purgery" Source="..\Purgery\Purgery.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="SQLCommand" Source="..\SQLCommand\SQLCommand.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="SQLCommand" Source="..\SQLCommand\SQLCommand.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ToExcel" Source="..\ToExcel\ToExcel.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ToExcel" Source="..\ToExcel\ToExcel.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Transporter" Source="..\Transporter\Transporter.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Transporter" Source="..\Transporter\Transporter.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="DupLearn" Source="..\DupLearn\DupLearn.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="DupLearn" Source="..\DupLearn\DupLearn.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AI_Graph" Source="..\AI_Graph\AI_Graph.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AI_Graph" Source="..\AI_Graph\AI_Graph.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AdminTask" Source="..\AdminTask\AdminTask.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AdminTask" Source="..\AdminTask\AdminTask.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Fnotes" Source="..\Fnotes\Fnotes.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Fnotes" Source="..\Fnotes\Fnotes.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="CaptureAuditTrail" Source="..\CaptureAuditTrail\CaptureAuditTrail.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="CaptureAuditTrail" Source="..\CaptureAuditTrail\CaptureAuditTrail.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Census" Source="..\Census\Census.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Census" Source="..\Census\Census.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ExportBillingP1" Source="..\ExportBillingP1\ExportBillingP1.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ExportBillingP1" Source="..\ExportBillingP1\ExportBillingP1.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ExportBillingP2" Source="..\ExportBillingP2\ExportBillingP2.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ExportBillingP2" Source="..\ExportBillingP2\ExportBillingP2.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="BillDefault" Source="..\BillDefault\BillDefault.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="BillDefault" Source="..\BillDefault\BillDefault.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="BillGroups" Source="..\BillGroups\BillGroups.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="BillGroups" Source="..\BillGroups\BillGroups.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Attend" Source="..\Attend\Attend.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Attend" Source="..\Attend\Attend.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PickLister" Source="..\PickLister\PickLister.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PickLister" Source="..\PickLister\PickLister.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="GlobalSked" Source="..\GlobalSked\GlobalSked.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="GlobalSked" Source="..\GlobalSked\GlobalSked.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="TemplateScreen" Source="..\TemplateScreen\TemplateScreen.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="TemplateScreen" Source="..\TemplateScreen\TemplateScreen.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AgencySet" Source="..\AgencySet\AgencySet.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AgencySet" Source="..\AgencySet\AgencySet.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AdminUnit" Source="..\AdminUnit\AdminUnit.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AdminUnit" Source="..\AdminUnit\AdminUnit.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="UnitEval" Source="..\UnitEval\UnitEval.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="UnitEval" Source="..\UnitEval\UnitEval.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="StaffEval" Source="..\StaffEval\StaffEval.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="StaffEval" Source="..\StaffEval\StaffEval.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Secur" Source="..\Secur\Secur.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Secur" Source="..\Secur\Secur.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ExportBillClients" Source="..\ExportBillClients\ExportBillClients.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ExportBillClients" Source="..\ExportBillClients\ExportBillClients.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="StartEZClaimServer" Source="..\StartEZClaimServer\StartEZClaimServer.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="StartEZClaimServer" Source="..\StartEZClaimServer\StartEZClaimServer.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="AssessLib" Source="..\AssessLib\AssessLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="AssessLib" Source="..\AssessLib\AssessLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="MasterPlanFolder" Source="..\MasterPlanFolder\MasterPlanFolder.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="MasterPlanFolder" Source="..\MasterPlanFolder\MasterPlanFolder.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ProgLib" Source="..\ProgLib\ProgLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ProgLib" Source="..\ProgLib\ProgLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="BehavLib" Source="..\BehavLib\BehavLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="BehavLib" Source="..\BehavLib\BehavLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="NurseingCarePlanLib" Source="..\NurseingCarePlanLib\NurseingCarePlanLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="NurseingCarePlanLib" Source="..\NurseingCarePlanLib\NurseingCarePlanLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="NCPComponentLib" Source="..\NCPComponentLib\NCPComponentLib.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="NCPComponentLib" Source="..\NCPComponentLib\NCPComponentLib.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="PPSDotNet.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="PPSDotNet.sln" Description="Converted">
+</Event><Event ErrorLevel="2" Project="ODBCLogIn" Source="..\ODBCLogIn\app.config" Description="A parse error has been encountered at line 6. Invalid unicode character.&#xA;">
+</Event><Event ErrorLevel="3" Project="ODBCLogIn" Source="..\ODBCLogIn\app.config" Description="Not Converted">
+</Event></UpgradeLog>

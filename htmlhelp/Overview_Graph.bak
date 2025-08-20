@@ -1,0 +1,65 @@
+<html>
+
+<head>
+<title>Overview Graph</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Overview Graph</b></font></p>
+ The Overview Graph provides an excellent way
+to be able to see overall  performances in a
+visual representation. First, you have the option
+of choosing up to six objectives to graph.  Click
+on  the [Continue] button to go to the next
+screen.
+ After making a selection and choosing the
+[Continue] button, you are taken  to the
+Significant Events screen.  Here you can enter
+significant events that  could cause changes in
+a person's performance of an objective. An
+example  of this might be a change in
+medication dosage. Enter this information under
+What Happened. Next enter the date of the
+significant events.  Finally, select Y or N if you
+want to show this label on the graph or not.
+Click on the [Done] button when finished.
+ Next, a box titled &quot;Number to Graph&quot;
+will appear.  Choose either Percentage of top
+step or Step Number.  Choose Cancel only if
+you don't want to    continue. The graph is now
+drawn on the screen. At the top is the person's
+name and ID number.  The graph type can be
+determined by the precentage or  step number
+located to the left side of the screen.  Along the
+left side of the  graph are the steps and along
+the bottom are the dates in month/year format.
+Looking at the graph itself you will notice that
+each objective is drawn in a  different color line
+with a different symbol identifying it.  The
+legend at the top right of the screen shows what
+colors and symbols are used to designate
+which objectives.   Dots on lines can show
+either &quot;Percentage of top step&quot; or
+&quot;Step number&quot;.  If &quot;Percentage
+of top step&quot; is selected, graphs will be
+drawn  on a percentage basis. For example, if a
+person is at step 2 of a 4 step  objective and
+also at step 5 of a 10 step objective, they would
+both be drawn  at the same place on the graph.
+If, however, &quot;Step number&quot; is
+selected, graph lines are drawn on the exact
+step number the person is on. So in the
+previous example step 2 of a step 4 objective
+would be drawn on line 2 and step 5 of a 10
+step objective would be drawn on line 5.
+&quot;Percentage of top step&quot; is  usually
+more advantageous to use when charting
+increase objectives, and  &quot;Step
+number&quot; is usually better for charting
+decrease objectives.  At the  bottom of the
+screen there are two choices.  Press F2 to print
+the graph or  any other key to return to Main
+Menu.
+</body>
+</html>

@@ -1,0 +1,9 @@
+<html>
+<HEAD>
+<title>root directory</title>
+</head>
+<body>
+<p align="center"><font size="3"><b>root directory</b></font></p>
+disks can have directories with names which allow more files to be kept on them and to keep similar files in the same place. All disks have one top directory whose name is a backslash (\) and which can contain files and other directories. This directory is called the root directory.
+</body>
+</html>

@@ -1,0 +1,47 @@
+<html>
+
+<head>
+<title>Health</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Health</b></font></p>
+ There are four check boxes at the top of the
+screen that allow you to choose what condition
+the person has and if he needs help with a 24
+hour Nurse.
+ There are seven memo fields, with the title
+above the memo, that hold  information.  To
+expand the memos to full view press the
+&lt;F8&gt; key.  When  finished entering the
+information, press the &lt;F8&gt; key again to
+return to  normal size and then press the
+&lt;Tab&gt; key to move to the next field.
+ The next fields are about blood type, height,
+weight, complexion, eye  color, hair color,
+vision, hearing, health, seizures and a box to
+list the consumer's Physician.
+ To edit these fields move the cursor to the box
+and type the information in.   The existing
+information will be replaced, as long as it
+remains highlighted  before typing begins, with
+what is being typed.  Some of the fields are drop
+down lists that allow you to choose the
+information from a picklist.  To  activate the
+picklist, simply click on the arrow box next to
+the one you want  and it will drop down.
+Highlight your choice and either press
+&lt;Enter&gt; on it or  click on it.  On the left
+side of the screen are a list of buttons with a
+name on each  button.  By choosing a button,
+you will be taken to that screen.  At the  bottom
+of the screen are three buttons.  The [Next]
+button will take you to the Medication screen.
+The [Previous] button will take you back to the
+Family/Contacts screen, and the [OK] button will
+take you to the consumer's list window where
+you can choose the [Exit] button to return to the
+Main Menu.
+</body>
+</html>

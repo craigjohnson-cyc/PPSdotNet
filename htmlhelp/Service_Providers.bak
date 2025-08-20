@@ -1,0 +1,41 @@
+<html>
+
+<head>
+<title>Service Providers</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Service Providers</b></font></p>
+ Service Providers are the people and agencies
+who provide services to consumers entered into
+the PPS.
+ Four basic commands are available when
+working with Service  Providers.  They are
+Insert, Delete, Enter, and Done.
+ [INSERT]    The &lt;Insert&gt; key or the
+[Insert] button allows you  to add service
+providers.   [DELETE]   The &lt;Delete&gt; key
+or the [Delete] button will delete  the current
+service provider whose name is highlighted.
+ [ENTER]     The &lt;Enter&gt; key will allow you
+to edit information  (including security level and
+Password) about the current service provider.
+ [DONE]       Click on the [Done] button when
+finished.
+ To add a service provider, select the [Insert]
+button.  You will then be able to  enter the
+provider's name, address, and phone number by
+typing them in,  pressing &lt;Enter&gt; after each
+field.
+ The area for notes is a memo field that allows
+you to type as much  information as needed (up
+to 256 characters).  To expand the memo to full
+view press the &lt;F8&gt; key.  When finished
+entering the information, press the  &lt;F8&gt;
+key again to return to normal size.  Then press
+the &lt;Tab&gt; key to move to the next field or
+click on the [OK] button.  Select [OK] when
+done.
+</body>
+</html>

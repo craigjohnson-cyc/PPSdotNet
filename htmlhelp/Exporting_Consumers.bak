@@ -1,0 +1,20 @@
+<html>
+
+<head>
+<title>Exporting Consumers</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Exporting Consumers</b></font></p>
+ This option allows you to export a consumer's
+files to a floppy disk. The client may then be
+imported into another PPS. You must enter the
+drive to export to, usually the A Drive.  Next
+type in the export subdirectory, usually the
+consumer's last name. Make sure you have a
+formatted floppy disk in your floppy disk drive
+and the drive door is closed. Select [Done]
+when finished.
+</body>
+</html>

@@ -1,0 +1,155 @@
+[OPTIONS]
+Auto Index=Yes
+Compatibility=1.0
+Compiled file=PPSHelp.chm
+Contents file=Table of Contents.hhc
+Default Font=Arial,8,0
+Default Window=Search
+Default topic=About_PPS.htm
+Display compile progress=No
+Full text search stop list file=ppsstop.stp
+Full-text search=Yes
+Index file=Index.hhk
+Language=0x409 English (United States)
+
+[WINDOWS]
+Search="PPS Help","Table of Contents.hhc","Index.hhk","PPS_Info.htm",,,,,,0x63520,,0x3006,[0,0,634,400],0x20000,,,,,,0
+
+
+[FILES]
+Accidents_Incidents.htm
+Accounts_Assets.htm
+Agency_Settings.htm
+Assistive_Devices_For.htm
+Behavior.htm
+Change_Data_Directory.htm
+Change_Password.htm
+Creating_and_Modifying_Reports.htm
+Data_Browser.htm
+Data_Entry_and_Progress_Information.htm
+Discharge.htm
+DSM-IV_Diagnoses.htm
+Event_Log.htm
+Exporting_Consumers.htm
+Family_Contacts.htm
+Finding_a_Consumer.htm
+g_adaptive.html
+g_assessment.html
+g_backslash.html
+g_backward_chaining.html
+g_baseline.html
+g_behavior.html
+G_CFA.HTML
+G_cognitive.HTML
+G_Comprehensive_Functional_Assessment.HTML
+G_condition.HTML
+G_criteria.HTML
+G_data_collection.HTML
+G_DD.HTML
+G_deficiency.HTML
+G_demographics.HTML
+G_developmental_disabilities.HTML
+G_domain.HTML
+G_environmental_factors.HTML
+G_evaluation.HTML
+G_export.HTML
+G_field.HTML
+G_file.HTML
+G_fine_motor_skills.HTML
+G_forward_chaining.HTML
+G_gross_motor_skills.HTML
+G_implementation.HTML
+G_import.HTML
+G_Individualized_Support_Plan.HTML
+G_intervention.HTML
+G_intervention_line.HTML
+G_ISP_Assignments.HTML
+G_ISP_Checklist.HTML
+G_ISP_plan.HTML
+G_library_item.HTML
+G_local_area_network.HTML
+G_maladaptive.HTML
+G_mental_retardation.HTML
+G_menu.HTML
+G_monthly_review.HTML
+G_MR.HTML
+G_objective.HTML
+G_operating_system.HTML
+G_outcome.HTML
+G_people-first_naming.HTML
+G_performance_level.HTML
+G_person-centered.HTML
+G_personal_goals.HTML
+G_picklist.HTML
+G_program.HTML
+G_progress.HTML
+G_progress_note.HTML
+G_psychotropic.HTML
+G_QDDP.HTML
+G_QMRP.HTML
+G_RAM.HTML
+G_reinforcement.HTML
+G_review.HTML
+G_root.HTML
+G_root_directory.HTML
+G_scales.HTML
+G_seizure.HTML
+G_service_objective.HTML
+G_service_providers.HTML
+G_steps.HTML
+G_strategy.HTML
+G_supportive_intervention.HTML
+G_Support_Plan.HTML
+G_surveyor.HTML
+G_system_manager.HTML
+G_task_analysis.HTML
+G_task_element.HTML
+G_total_task.HTML
+G_utilization_review.HTML
+Health.htm
+Housekeeping.htm
+Importing_Consumers.htm
+Income_Financial_Information.htm
+ISP_Assignments.htm
+ISP_Elements.htm
+Key_Information.htm
+Libraries_Menu.htm
+Logarithmic_Graph.htm
+Master_Plan_Folders.htm
+Medications.htm
+Modify_Reports.htm
+My_To-Do_List.htm
+Ongoing_Supports.htm
+Overview_Graph.htm
+People_Menu.htm
+Personal_Goals.htm
+Picklists.htm
+PPS_Info.htm
+Program_Library.htm
+Reports_Menu.htm
+Review_Template.htm
+Reviews.htm
+Schedule.htm
+Security.htm
+Service_Objectives.htm
+Service_Providers.htm
+Skills.htm
+Social_Work.htm
+Staff_Information.htm
+Team_Members.htm
+Training_Objective.htm
+Utilities_Menu.htm
+Vision_for_the_Future.htm
+Welcome_to_PPS.htm
+Windows_Data_Entry.htm
+About_PPS.htm
+Importing_and_Exporting_Consumers.htm
+Behavior_Data.htm
+Log In Out.htm
+
+[MAP]
+#include ctxhelp.h
+#include ppshelp.h
+
+[INFOTYPES]
+

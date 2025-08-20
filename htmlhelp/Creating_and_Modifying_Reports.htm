@@ -1,0 +1,1020 @@
+<html>
+<!--<center><b><font size="3"></font></b></center>
+<b><font size="3"></font></b>
+<font color=#191970><b></b></font>
+<b></b>-->
+
+<head>
+<!--<a name="Bookmark">Destination</a> -->
+<!--<a href="#Bookmark">Click here</a> -->
+<!--or for another file
+where file name is the name of the topic file, bookmark is the name of the bookmark in the file you want to link to, and link is the link text. 
+-->
+<!--<a href="file name.htm#bookmark">Click here</a> -->
+<title>Creating and Modifying Reports</title>
+<OBJECT
+id=POPUP type="application/x-oleobject"
+classid="clsid:adb880a6-d8ff-11cf-9377-00aa003b7a11" >
+</OBJECT>
+
+</head>
+
+<body>
+<Object type="application/x-oleobject" classid="clsid:1e2a7bd0-dab9-11d0-b93a-00c04fc99f9e">
+	<param name="Keyword" value="CreatingReports">
+</OBJECT>
+<SCRIPT Language=JavaScript> 
+popfont="Arial,10,,italic" 
+Text1="a single piece of information such as last name or birth date." 
+</SCRIPT> 
+<font face="Arial, MS Sans Serif">
+<p align="center"><font size="3"><b>Creating and Modifying Reports</b></font></p>
+<font size="2">
+<p>
+<i>Using the Microsoft FoxPro Report Writer Microsoft FoxPro Developers Guide Chapter 7: Designing Reports and Labels.</i>
+</p>
+<p>
+Reports and labels provide a flexible way for you to display and summarize your data in a printed document.&nbsp;&nbsp;Reports have two basic components:&nbsp;&nbsp;a data source and a layout.&nbsp;&nbsp;The data source is often a set of tables in your database but it can also be a view, query, or cursor.&nbsp;&nbsp;Views and queries filter, order, and group data from the database and the report layout defines the printed format of the reports.&nbsp;&nbsp;After you have a table and a view or query defined, you are ready to create reports or labels.
+</p>
+<p>
+<font color=#191970><b>This chapter discusses:</b></font>
+<ul>
+	<li><a href="#Planning"><b>Planning Your Report Layout</b></a></li>
+	<li><a href="#Report"><b>Creating a Report Layout</b></a></li>
+	<li><a href="#Label"><b>Creating a Mailing Label Layout</b></a></li>
+	<li><a href="#Modifying"><b>Modifying Your Layout</b></a></li>
+	<li><a href="#Controls"><b>Adding Report Controls</b></a></li>
+	<li><a href="#Grouping"><b>Grouping Data on Your Layout</b></a></li>
+	<li><a href="#Customizing"><b>Customizing Your Layout</b></a></li>
+	<li><a href="#Printing"><b>Previewing and Printing Your Report or Label</b></a></li>
+</ul>
+</p>
+<p><br><br><br>
+<a name="Planning"><center><font size="3"><b><u>Planning Your Report Layout</u></b></font></center></a>
+</p>
+<p>
+You can design your report to display your data in a variety of ways on the printed page.&nbsp;&nbsp;Using the Report Designer or report wizards, you can design comprehensive lists, summaries, or special subsets of data, like an invoice.
+</p>
+<p>
+<font color=#191970><b>Designing a report has four main steps:</b></font>
+
+<ol>
+	<li> Determining what type of report to create.</li>
+	<li> Creating the report layout file.</li>
+	<li> Modifying and customizing the layout file.</li>
+	<li> Previewing and printing the report.</li>
+</ol>
+</p>
+<p>
+<Planning Your Report Layoutbr><br><b>The Report Creation Process</b>
+</p>
+<p>
+<font color=#191970><b>Determining the General Layout</b></font>
+</p>
+<p>
+Before creating a report, decide the general format you want your report to have.&nbsp;&nbsp;Your report might be as simple as a telephone list based on a single table or as complex as an invoice based on multiple tables.&nbsp;&nbsp;You can also create special types of reports. &nbsp;&nbsp;For example, a mailing label is a special report with a layout designed to fit a special type of paper.
+</p>
+<p>
+<font color=#191970><b>General report layouts</b></font>
+</p>
+<p>
+To help you choose a layout, here are some descriptions of general layouts, their common uses, and examples.
+</p>
+<p>
+<table border=".5" cellpadding="2" cellspacing="0">
+
+<tr valign="top">
+<th width=22% bgcolor=#D3D3D3><font size="2">Layout Type</font></th>
+<th width=44% bgcolor=#D3D3D3><font size="2">Description</font></th>
+<th width=34% bgcolor=#D3D3D3><font size="2">Examples</font></th>
+</tr>
+
+<tr valign="top">
+<td width=22%><font size="2">Column</font></td>
+<td width=44%><font size="2">One record per row with <a href="JavaScript:POPUP.TextPopup(Text1,popfont,9,9,-1,-1)" title="field">field</a>s placed horizontally across the page</font></td>
+<td width=34%><font size="2">Group/Total report<sup><b>1</b></sup><br>
+Financial reports<br>
+Inventory<br>
+Sales summary</font></td>
+</tr>
+
+<tr valign="top">
+<td width=22%><font size="2">Row</font></td>
+<td width=44%><font size="2">One column of records with fields placed vertically down the side</font></td>
+<td width=34%><font size="2">Lists</font></td>
+</tr>
+
+<tr valign="top">
+<td width=22%><font size="2">One-to-many<sup><b>1</b></sup></font></td>
+<td width=44%><font size="2">One record or one-to-many relationship</font></td>
+<td width=34%><font size="2">Invoices<br>
+Account statements</font></td>
+</tr>
+
+<tr valign="top">
+<td width=22%><font size="2">Multi-column</font></td>
+<td width=44%><font size="2">More than one column of records with fields placed vertically down the left margin</font></td>
+<td width=34%><font size="2">Telephone directory<br>
+Business cards</font></td>
+</tr>
+
+<tr valign="top">
+<td width=22%><font size="2">Label</font></td>
+<td width=44%><font size="2">More than one column of records with fields placed vertically down the left margin; printed on special paper</font></td>
+<td width=34%><font size="2">Mailing labels<sup><b>1</b></sup><br>
+Name tags</font></td>
+</tr>
+</table>
+</p>
+<p>
+<sup><b>1</b></sup> = Layouts that have an associated report wizard
+</p>
+<p>
+After you select the general report layout that meets your needs, you can create the report layout file with the Report Designer.
+</p>
+<p>
+<b>Understanding Report Layout Files</b>
+</p>
+<p>
+A report layout file, which has an <i>.frx</i> file extension, stores the specifications for the report.&nbsp;&nbsp;Each report file also has an associated file with an <i>.frt</i> file extension.&nbsp;&nbsp;The report file specifies the fields you want, the text to print, and the placement of the information on a page.&nbsp;&nbsp;To get the information from your database to the printed page, you process it by printing the report file.&nbsp;&nbsp;The file does not store the values for each of the data fields, only placement and format information for that particular report.&nbsp;&nbsp;The values can change each time you run the report, depending on the changes that have occurred in the fields of the data source used by the report file.
+</p>
+<p>
+<br><br><br>
+<center><font size="3"><a name="Report"><b><u>Creating a Report Layout</u></b></a></font></center>
+</p>
+<p>
+You can create report layouts three ways in Visual FoxPro:
+<ul>
+	<li>Create simple single or multiple table reports with a Report Wizard.</li>
+	<li>Create a simple report from a single table with Quick Report.</li>
+	<li>Modify existing reports or create your own report with the Report Designer.</li>
+</ul>
+</p>
+<p>
+With each of these methods, you create a report layout file you can modify using the Report Designer.&nbsp;&nbsp;The Report Wizard is the easiest way to start a report and automatically offers many of the Report Designer's customization features.&nbsp;&nbsp;The Quick Report is the fastest way to create a simple layout.&nbsp;&nbsp;If you create a report directly in the Report Designer, the Report Designer presents you with a blank layout.
+</p>
+<p>
+<b>Using a Report Wizard</b>
+</p>
+<p>
+Whenever you want to create a report, you can use a report wizard to help you set it up.&nbsp;&nbsp;The wizard asks you a series of questions and creates a report layout for you based on your answers.
+</p>
+<p>
+Visual FoxPro provides these report and label layout wizards:
+<ul>
+	<li>Report</li>
+	<li>One-to-Many</li>
+	<li>Label</li>
+	<li>Mail Merge</li>
+</ul>
+</p>
+<p>
+The wizard you choose depends on the general layout and complexity of your report.
+</p>
+<p>
+<font color=#191970><b>To use a report wizard</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select <b>Reports</b>.
+	<li> Choose <b>New</b>.
+	<li> Choose <b>Report Wizard</b>.
+	<li> Select the type of report you want to create.
+	<li> Follow the instructions on the wizard screens.
+</ol>
+</p>
+<p>
+You can also access the report wizards from the menu by choosing Wizards from the Tools menu, and selecting Report.&nbsp;&nbsp;Once you use a wizard, you can use the Report Designer to add controls and customize your report.&nbsp;&nbsp;For more information, see <i>Customizing Your Layout</i> later in this chapter.
+</p>
+<p>
+<b>Starting the Report Designer</b>
+</p>
+<p>
+If you do not want to use a report wizard, you can begin with a blank report layout and add controls yourself.
+</p>
+<p>
+<font color=#191970><b>To create a blank report</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select <b>Reports</b>.
+	<li> Choose <b>New</b>.
+	<li> Choose <b>New Report</b>.
+</ol>
+</p>
+<p>
+The Report Designer appears.&nbsp;&nbsp;You can use any of the Report Designer features to add controls and customize your report.
+</p>
+<p>
+<br><br><br>
+<center><font size="3"><a name="Label"><b><u>Creating a Mailing Label Layout</u></b></a></font></center>
+</p>
+<p>
+A label is a multicolumn report layout that has special column settings that match a particular label paper.&nbsp;&nbsp;In Visual FoxPro, you can create labels quickly with the Label Wizard or the Label Designer.
+</p>
+<p>
+<b>Using the Label Wizard</b>
+</p>
+<p>
+The Label Wizard is an easy method for creating labels.&nbsp;&nbsp;Once you create the label file with the wizard, you can use the Report Designer to customize it.
+</p>
+<p>
+<font color=#191970><b>To create labels with the Label Wizard</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select <b>Labels</b>.
+	<li> Choose <b>New</b>.
+	<li> Choose <b>Label Wizard</b>.
+	<li> Follow the instructions on the wizard screens.
+</ol>
+</p>
+<p>
+You can use the label layout as it is or customize it using any of the features described for reports.&nbsp;&nbsp;You can also launch the Add Label wizard by clicking the New Label button of Step 2 of the Label Wizard.
+</p>
+<p>
+<b>Starting the Label Designer</b>
+</p>
+<p>
+If you do not want to use the wizard to create your labels, you can create a layout with the Label Designer.&nbsp;&nbsp;The Label Designer is like the Report Designer and uses the same menus and toolbars.&nbsp;&nbsp;The two designers are different in the default page and paper they use.&nbsp;&nbsp;The Report Designer uses a full page of standard paper.&nbsp;&nbsp;The Label Designer set its default page and paper to match standard label paper.
+</p>
+<p>
+<font color=#191970><b>To create a label with the Label Designer</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select <b>Labels</b>.
+	<li> Choose <b>New</b>.
+	<li> Choose <b>New Label</b> to display the <b>New Label</b> dialog box.<br>
+	Standard label paper choices appear in the <b>New Label</b> dialog box
+	<li> From the <b>New Label</b> dialog box, select a label layout and choose <b>OK</b>.
+</ol>
+</p>
+<p>
+The Label Designer displays a page definition for the label layout you selected.&nbsp;&nbsp;You can specify a data source and insert controls just as you would for a report.&nbsp;&nbsp;For more information, see <i>Customizing Your Layout</i> later in this chapter.
+</p>
+<p><br><br><br>
+<center><font size="3"><a name="Modifying"><b><u>Modifying Your Layout</u></b></a></font></center>
+</p>
+<p>
+If you have a blank report or label, or the wizard or Quick Report generates a report that does not quite fit your needs, you can modify it in the Report Designer.&nbsp;&nbsp;In the bands of the Report Designer, you can insert a variety of controls that hold the labels, fields, variables, and expressions that you want in the printed report.&nbsp;&nbsp;For example, in a phone list layout, you would place the field controls for the names and phone numbers as well as label controls and column headings at the top of the list.&nbsp;&nbsp;To enhance your report's visual appeal and readability, you can add line, rectangle, and rounded rectangle controls.&nbsp;&nbsp;You can also include picture controls.
+</p>
+<p>
+You can open your report or label in the Report Designer to modify and customize the layout.
+</p>
+<p>
+<font color=#191970><b>To modify a generated report or label</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select a report or label.
+	<li> Choose <b>Modify</b>.
+</ol>
+</p>
+<p>
+You use the bands of the report to determine what each page, group, and the beginning and end of your report looks like.&nbsp;&nbsp;Report bands can be resized. In the report bands, you add report controls, then move, copy, resize, align, and adjust them to arrange the text and fields in your report.
+</p>
+<p>
+<b>Planning Data Placement</b>
+</p>
+<p>
+Once you have a report layout, you can modify the placement of the data on the report page.&nbsp;&nbsp;Using the bands in the Report Designer, you can control where data is printed on the page.&nbsp;&nbsp;Your report layout can have several bands.
+</p>
+<p>
+A report can also have multiple group bands or bands for a column header and footer.&nbsp;&nbsp;You can add these bands using the procedures in Defining the Report Page and Grouping Data in Your Layouts later in this chapter.&nbsp;&nbsp;You can use the table below to determine which bands you want to use.
+</p>
+    <p align="center">
+    &nbsp;
+    &nbsp;
+    <table border=".5" cellpadding="2" cellspacing="0">
+      <tr valign="top">
+        <th width="25%" height="19" bgcolor=#D3D3D3><font size="2">Use this band</font></th>
+        <th width="25%" height="19" bgcolor=#D3D3D3><font size="2">To print</font></th>
+        <th width="50%" height="19" bgcolor=#D3D3D3><font size="2">Use this command</font></th>
+      </tr>
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Title</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per report</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Title/Summary from the Report Menu</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Page Header</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per page</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Available by default</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Column Header</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per column</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Page Setup from the File Menu and set Column Number greater than 1.</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Group Header</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per group</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Data Grouping from the Report Menu.</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Detail Band </font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per record</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Available by default.</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Group Footer</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per group</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Data Grouping from the Report Menu.</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Column Footer</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per column</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Page Setup from the File Menu and set Column Number greater than 1.</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Page Footer</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per page</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Available by default</font></td>
+      </tr>	   
+      <tr valign="top">	
+        <td width="25%" height="15" valign="top"><font size="2">Summary</font></td>
+        <td width="25%" height="15" valign="top"><font size="2">Once per report</font></td>
+        <td width="50%" height="15" valign="top"><font size="2">Choose Title/Summary from the Report Menu.</font></td>
+      </tr>	   
+    </table>
+    </p>
+<p>
+You can place any of the report controls in any of the bands.&nbsp;&nbsp;You can also add user-defined functions that are processed when the report is run.&nbsp;&nbsp;For more information about user-defined functions in reports and labels, see Chapter 12, <i>Adding Queries and Reports</i>, in the Programmer's Guide.
+</p>
+<p>
+<b>Resizing Bands</b>
+</p>
+<p>
+You can modify the size and characteristics of each band.
+</p>
+<p>
+<font color=#191970><b>To resize a band</b></font>
+<ul>
+	<li>Drag the band's bar to the appropriate height.&nbsp;&nbsp;Use the ruler to the left as a guide.&nbsp;&nbsp;The ruler's measurement is specific to the height of the band and does not include the page margins.<br>
+</ul>
+<b>Tip:</b>&nbsp;&nbsp;You cannot make a band shorter than the height of the controls in the layout.&nbsp;Move the controls within the band first, and then reduce the height.
+</p>
+<p><br><br><br>
+<center><font size="3"><a name="Controls"><b><u>Adding Report Controls</u></b> </font></center>
+</p>
+<p>
+You can insert the following types of report controls in your report and label layouts.
+</p>
+<p>
+<ul>
+<li>To display Table fields, variables, and other expressions, choose <b>Field</b>
+<li>To display Literal text choose <b>Label</b>
+<li>To display Straight lines choose <b>Line</b>
+<li>To display Boxes and borders choose <b>Rectangle</b>
+<li>To display Circles, ovals, boxes with rounded corners, and borders choose <b>Rounded Rectangle</b>
+<li>To display Bitmaps or general fields choose <b>Picture/OLE Bound</b>
+</ul>
+</p>
+<p>
+After placing the controls, you can change their format, size, color, position, and print options.&nbsp;&nbsp;You can also add a comment to each control for your reference only; it does not actually print in the report.
+</p>
+<p>
+<b>Adding Controls with Quick Report</b>
+</p>
+<p>
+Quick Report is a timesaving feature that automatically creates a simple report layout for you.&nbsp;&nbsp;You select basic report components, then Visual FoxPro creates the layout using your selections.
+</p>
+<p>
+<b>Tip:</b>&nbsp;&nbsp;You can use Quick Report in existing report files if the Detail band is empty.&nbsp;&nbsp;If the Page Header band contains controls already, Quick Report preserves them.
+</p>
+<p>
+<font color=#191970><b>To create a Quick Report</b></font>
+<ol>
+	<li> In the <b>Project Manager</b>, select <b>Reports</b>.
+	<li> Choose <b>New</b>.
+	<li> Choose <b>New Report</b>.
+	<li> From the <b>Report</b> menu, choose <b>Quick Report</b>.
+	<li> Select the table you want to use, and then choose <b>OK</b>.
+	<li> Select the field layout, title, and alias options you want.
+	<li> If you want to select fields for the report, choose <b>Field</b> and complete the <b>Field Picker</b> dialog box.
+	<li> Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+The options you choose are reflected in the report layout.
+</p>
+<p>
+You can save, preview, and run the report as it is.
+</p>
+<p>
+<b>Note:</b>&nbsp;&nbsp;Quick Reports do not add general fields to the report layout.
+</p>
+<p>
+<b>Setting Report Data Sources.</b>
+</p>
+<p>
+Report data sources are set before entering the report writer from the <b>Modify Reports Menu</b> screen.
+</p>
+<p>
+<font color=#191970><b>Adding Label Controls</b></font>
+</p>
+<p>
+Label controls are the literal text characters that you want to appear on the report.&nbsp;&nbsp;For example, the label &quot;Grand Total&quot; identifies the contents of a field control containing a total expression.
+</p>
+<p>
+<font color=#191970><b>To add a label control</b></font>
+<ol>
+	<li> From the <b>Report Controls</b> toolbar, choose the <b>Label</b> button.
+	<li> In the <b>Report Designer</b>, click to place the control.
+	<li> Type the characters for the label.
+</ol>
+</p>
+<p>
+You can edit as you would in a text editor:&nbsp;&nbsp;Use the <b>ENTER</b> key to adds lines or the Edit menu to cut, copy, and paste text.
+</p>
+<p>
+<font color=#191970><b>To edit a label control</b></font>
+<ol>
+	<li> In the <b>Report Designer</b>, choose the <b>Label</b> button, and then click the label you want to edit.
+	<li> Type the changes.
+</ol>
+</p>
+<p>
+After placing the text, you can change its font and colors.&nbsp;&nbsp;For more information, see the sections Changing Fonts and Changing Control Colors later in this chapter.
+</p>
+<p>
+<b><font size="3"></font>Adding a General Field</b>
+</p>
+<p>
+You can insert a General field containing OLE objects into your report.
+</p>
+<p>
+<font color=#191970><b>To insert a General field</b></font>
+<ol>
+	<li> In the <b>Report Designer</b>, add a <b>Picture/OLE Bound</b> control.
+	<li> In the <b>Picture</b> From area, select <b>Field</b>.
+	 <li>In the <b>Field</b> box, type a field name.<br>
+ <b>-or-</b><br>
+	Choose the dialog button to select a field or variable.
+	<li> Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+The placeholder for the General field appears in the frame you defined.&nbsp;&nbsp;By default, the picture retains its original size.
+</p>
+<p>
+<b>Selecting, Moving, and Resizing Report Controls</b>
+</p>
+<p>
+If you created a report layout that already has controls on it, you can change their placement and size on the report.&nbsp;&nbsp;You can change each control individually or you can select a group of them and treat them as one unit.
+</p>
+<p>
+<font color=#191970><b>To move a control</b></font>
+</p>
+<p>
+<ul>
+<li> Select the control and drag it to a new position in a report band.
+</ul>
+</p>
+<p>
+The control moves by increments into position within the layout.&nbsp;&nbsp;The increments are based on the grid settings.&nbsp;&nbsp;To override the grid, press the <b>CTRL</b> key while you drag the control.
+</p>
+<p>
+<font color=#191970><b>To select multiple controls</b></font>
+</p>
+<p>
+<ul>
+<li> Drag to draw a selection box around the controls.
+</ul>
+</p>
+<p>
+Selection handles appear around each control.&nbsp;&nbsp;While they are selected, you can move, copy, or delete them as a group.
+</p>
+<p>
+You can associate a group of controls together for more than just the current task by identifying them as a group.&nbsp;&nbsp;For example, you might want to associate a label control and a field control with each other so you can move them without selecting them separately.&nbsp;&nbsp;This feature is also useful after you have formatted and aligned the controls because it preserves their positions with respect to one another.
+</p>
+<p>
+<font color=#191970><b>To group controls together</b></font>
+<ol>
+	<li> Select the controls you want to treat as a group.
+	<li> From the <b>Format</b> menu, choose <b>Group</b>.
+</ol>
+</p>
+<p>
+The selection handles move to the outside of the entire group.&nbsp;&nbsp;You can treat the group of controls as a single unit.
+</p>
+<p>
+<font color=#191970><b>To ungroup a group of controls</b></font>
+<ol>
+	<li> Select the group of controls.
+	<li> From the <b>Format</b> menu, choose <b>Ungroup</b>.
+</ol>
+</p>
+<p>
+The selection handles appear around each of the controls that were in the group.&nbsp;&nbsp;Once a control is on your layout, you can change its size individually or you can resize a group of controls to match each other.&nbsp;&nbsp;You can resize any report control except labels; their size is determined by the text, font, and point size.
+</p>
+<p>
+<font color=#191970><b>To resize a control</b></font>
+</p>
+<p>
+<ul>
+<li>  Select the control, then drag one of the selection handles to the desired size.
+</ul>
+</p>
+<p>
+<font color=#191970><b>To match the size of multiple controls</b></font>
+</p>
+<p>
+<ol>
+	<li> Select the controls you want to have the same size.
+	<li> From the <b>Format</b> menu, choose <b>Size</b>.
+	<li> Choose the appropriate option to match the width, height, or size.
+</ol>
+</p>
+<p>
+The controls resize to match the option you selected.
+</p>
+<p>
+<br><br>
+<b>Copying and Deleting Report Controls</b>
+</p>
+<p>
+You can copy and delete any of the controls on the layout individually or as a group.
+</p>
+<p>
+<font color=#191970><b>To copy controls</b></font>
+<ol>
+	<li> Select the controls.
+	<li> From the <b>Edit</b> menu, choose <b>Copy</b> then <b>Paste</b>.<br>
+	 A copy of the controls appears below the original set.
+	<li> Drag the copy into position on the layout.
+</ol>
+</p>
+<p>
+<font color=#191970><b>To delete controls</b></font>
+<ol>
+	<li> Select the controls.
+	<li> From the <b>Edit</b> menu, choose <b>Cut</b> or press the <b>DELETE</b> key.
+</ol>
+</p>
+<p>
+<b><font size="3">Aligning Controls</font></b>
+</p>
+<p>
+You can align controls in relationship to each other or you can place them according to the grid provided by the Report Designer.&nbsp;&nbsp;You can align the controls with a particular side or with the center.
+</p>
+<p>
+<font color=#191970><b>To align controls with each other</b></font>
+<ol>
+	<li> Select the controls you want to align.
+	<li> From the <b>Format</b> menu, choose <b>Align</b>.
+	<li> From the submenu, choose the appropriate alignment option.&nbsp;&nbsp;Visual FoxPro uses the control whose edge is the closest to the direction you selected to align as the anchor.
+</ol>
+</p>
+<p>
+You can also use the Layout toolbar.&nbsp;&nbsp;Using the toolbar, you can align with the control farthest from the side you select by holding the <b>CTRL</b> key down while clicking the alignment button.
+</p>
+<p>
+Align the controls with an edge that all of the selected controls have open and away from each other.&nbsp;&nbsp;Controls that are in a row and are selected to align with their right side, or left side, will pile on top of each other.&nbsp;&nbsp;Likewise, controls that are in a vertical line and selected to align with their top, bottom, will overlap.&nbsp;&nbsp;For more information about the toolbars, search for a specific toolbar name in Help.
+</p>
+<p>
+<font color=#191970><b>To center controls within a band</b></font>
+<ol>
+<li> Select the controls you want to align.
+<li> From the <b>Format</b> menu, choose <b>Align</b>.
+<li> From the submenu, choose <b>Center Vertically</b> or <b>Center Horizontally</b>.
+</ol>
+</p>
+<p>
+The controls move to the vertical or horizontal center of their respective band.
+</p>
+<p>
+<b>Adjusting Control Placement</b>
+</p>
+<p>
+You can place a control in a specific position on the report page by using the status bar or the grid.&nbsp;&nbsp;By default, controls snap into position according to the grid.&nbsp;&nbsp;You can choose to turn off the snap feature and to show or hide the grid lines.&nbsp;&nbsp;Grid lines can help you in positioning controls on the layout.
+</p>
+<p>
+<font color=#191970><b>To place a control at a specific position</b></font>
+<ol>
+<li> From the <b>View</b> menu, choose <b>Show Position</b>.
+<li> Select the control, then move the control into place using the position information on the status bar.
+</ol>
+</p>
+<p>
+<font color=#191970><b>To align controls manually</b></font>
+</p>
+<p>
+</p>
+<ul>
+<li> From the <b>Format</b> menu, clear <b>Snap to Grid</b>.
+</ul>
+ </p>
+<p>
+<font color=#191970><b>To display grid lines</b></font>
+</p>
+<p>
+<ul>
+<li> From the <b>View</b> menu, choose <b>Grid Lines</b>.
+</ul>
+</p>
+<p>
+A grid appears in the report bands.
+</p>
+<p>
+<font color=#191970><b>To change the measurements of the grid</b></font>
+<ol> 
+<li>  From the <b>Format</b> menu, choose <b>Set Grid Scale</b>.
+<li>  In the <b>Set Grid Scale</b> dialog box, enter the number of pixels for the horizontal width and vertical height of each square in the grid.
+</ol>
+</p>
+<p><br><br><br>
+<center><font size="3"><a name="Grouping"><b><u>Grouping Data on Your Layout</u></b></a></font></center>
+</p>
+<p>
+After designing the basic layout, you may decide that grouping the records by certain fields or other criteria would make the report easier to read.&nbsp;&nbsp;Grouping allows you to separate groups of records visually and display introductory and summary data for each group.&nbsp;&nbsp;The group break is based on a grouping expression.&nbsp;&nbsp;This expression is usually based on one or more table fields but it can be as complex as you like.&nbsp;&nbsp;When you have groups, your report layout has Group Header and Footer bands, to which you can then add controls.&nbsp;&nbsp;Typically, Group Header bands contain the Field control for the field used for the group.&nbsp;&nbsp;You may add lines, rectangles, rounded rectangles, or any label you want to appear before the first record in a group.&nbsp;&nbsp;Group Footers often contain group totals and other summary information for the group.
+</p>
+<p>
+<font color=#191970><b>You can also specify other options for the groups:</b></font>
+<ul> 
+<li> Printing text in headers and footers to identify specific groups
+<li> Printing each group on a new page
+<li> Resetting page numbers when groups are printed on a new page
+</ul> 
+</p>
+<p>
+If the data source is a table, the records are probably not in the appropriate order for grouping.&nbsp;&nbsp;You can sort and order the data appropriately by setting an index on the table, using an ordered view in the data environment, or using a query as the data source to display the records in groups.&nbsp;&nbsp;The report layout does not actually sort and order your data but processes the records in the same order that they exist in the data source.&nbsp;&nbsp;Sorting and ordering must be done with a view, index, or other form of data manipulation outside the layout.
+</p>
+<p>
+For example, if a group breaks at the Region field, each time the report processes a different region value, it produces a group.&nbsp;&nbsp;It does not recognize that a country at the beginning of the table should be sorted to group with the same country at the end of the table.&nbsp;&nbsp;For information on sorting and indexing, see Chapter 2, Creating Tables and Indexes, Chapter 4, Retrieving Data, or Chapter 5, Updating Data with Views, For more information about data sources, see Chapter 12, Adding Queries and Reports, in the Programmer's Guide.
+</p>
+<p>
+<b>Adding a Single Group</b>
+</p>
+<p>
+A single group report has one level of data grouping based on an expression you enter.&nbsp;&nbsp;For example, you can base a group on the field Country to print all records for the same country together.&nbsp;&nbsp;The data source must be ordered by that field.
+</p>
+<p>
+<font color=#191970><b>To add a group</b></font>
+<ol> 
+<li>  From the <b>Report</b> menu, choose <b>Data Grouping</b>.
+<li>  In the first <b>Group</b> box, type the group expression.<br>
+  <b>-or-</b><br> 
+Choose the dialog button to create an expression in the <b>Expression Builder</b>.
+<li>  In the <b>Group</b> properties area, select the properties you want.
+<li>  Choose <b>OK</b>.
+</ol> 
+</p>
+<p>
+After adding the expression, you can place any controls you want in the bands.&nbsp;&nbsp;Usually, the Fieldcontrol used for grouping is moved from the Detail band to the Group Header band.
+</p>
+<p>
+<b>Adding Multiple Data Groupings</b>
+</p>
+<p>
+You can define up to 20 levels of data grouping within a report.&nbsp;&nbsp;Nested groups are helpful for organizing data and totaling expressions for different levels.
+</p>
+<p>
+To choose a level for a grouping, estimate how often the value might change, then define the group that will change most often first.&nbsp;&nbsp;For example, your report might need a grouping by region and a grouping by city.&nbsp;&nbsp;The value of a city field changes more than the value of a region field; therefore, the city should be the first of the two groups and the region should be the second.&nbsp;&nbsp;In this multiple group report, the table must be sorted or indexed on a key expression such as Region+City.
+</p>
+<p>
+<font color=#191970><b>To add multiple groups</b></font>
+<ol> 
+<li>  From the <b>Report</b> menu, choose <b>Data Grouping</b>.
+<li>  In the first <b>Group</b> box, type the group expression.<br>  
+  <b>-or-</b><br> 
+ Choose the dialog button to create an expression in the <b>Expression Builder</b>.
+<li>  In the <b>Group</b> properties area, choose the properties you want.
+<li>  Choose <b>Insert</b> and repeat steps 2 and 3 for each grouping expression.
+<li>  Choose <b>OK</b>.
+</ol> 
+</p>
+<p>
+Groups are numbered in the Data Grouping list in the order they are created. In the Report Designer, the names of the group bands contain the number of the group and a truncated group expression.&nbsp;&nbsp;The group headers and footers with the lowest number appear closest to the Detail band.
+</p>
+<p>
+<b>Changing a Group Band</b>
+</p>
+<p>
+You can change the group's expression and group printing options.
+</p>
+<p>
+<font color=#191970><b>To modify a group band</b></font>
+<ol>
+<li>  From the <b>Report</b> menu, choose <b>Data Grouping</b>.
+<li>  In the <b>Data Grouping</b> dialog box, select a group expression to change.
+<li>  Enter the new expression. <br>
+  <b>-or-</b><br> 
+ Choose the dialog button to change the expression in the <b>Expression Builder</b>.
+<li>  Change the grouping options as necessary.
+<li>  Choose <b>OK</b>.
+<li>  In the <b>Data Grouping</b> dialog box, choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<b>Deleting a Group Band</b>
+</p>
+<p>
+If you no longer need a particular group on your report layout, you can remove it.
+</p>
+<p>
+<font color=#191970><b>To delete a group band</b></font>
+<ol>
+<li>  From the <b>Report</b> menu, choose <b>Data Grouping</b>.
+<li>  Select the group you want to delete.
+<li>  Choose <b>Delete</b>.
+</ol>
+</p>
+<p>
+The group band is removed from the layout. If the group band contains controls, you are prompted to delete the controls as well.
+</p>
+<p>
+<b>Changing the Grouping Order</b>
+</p>
+<p>
+You can change the order of groups in a report after they have been defined.&nbsp;&nbsp;When groups are reordered, all controls defined in a group band are moved to the new location.&nbsp;&nbsp;Reordering groups does not change any previously defined controls.&nbsp;&nbsp;If boxes or lines have been positioned relative to the top or bottom of a group band, they will remain anchored in that band.
+</p>
+<p>
+<font color=#191970><b>To change the order of the groups</b></font>
+<ol>
+<li>  From the <b>Report</b> menu, choose <b>Data Grouping</b>.
+<li>  Select the mover button to the left of the group you want to move and drag it to its new position.
+</ol>
+</p>
+<p><br><br><br>
+<center><font size="3"><a name="Customizing"><b><u>Customizing Your Layout</u></b></a></font></center>
+</p>
+<p>
+Once you create a report layout, you can customize it.&nbsp;&nbsp;Layouts created with the report wizards and Quick Report are already customized based on the choices you made while creating the layout.&nbsp;&nbsp;For example, the Mailing Label Wizard customized the page setup by adding columns and setting the paper size.&nbsp;&nbsp;You can further customize the layout and change the current settings with the Report Designer.
+</p>
+<p>
+You can change the data environment, page setup, or report controls.&nbsp;&nbsp;The data environment defines the source for the data to include in the report, the page setup defines the overall look of the report page and report bands, and the report controls define items that appear on the page.
+</p>
+<p>
+<b>Defining the Report Page</b>
+</p>
+<p>
+When you plan a report, you usually have an idea of what the page will look like.&nbsp;&nbsp;For example, you know the margins, the type of paper, and the layout you want.&nbsp;&nbsp;This section describes setting the margins, the page orientation, and the height for the bands of  the report page.&nbsp;&nbsp;For information about adding columns to your report page, see Chapter 12, Adding Queries and Reports, in the Programmer's Guide.
+</p>
+<p>
+<b>Setting the Margin, Paper Size, and Orientation</b>
+</p>
+<p>
+You can set the left margin, paper size, and orientation for your report, as well as, the column widths and space between columns for a multi-column report. In this context, the word &quot;columns&quot; refers to the number of records that print across the page, not the number of fields from a single record.&nbsp;&nbsp;The Report Designer does not display these settings.&nbsp;&nbsp;It shows only the area within the margins that contains one record in a column on the page.&nbsp;&nbsp;Also, if your report has columns and you change the left margin, the width for the column will automatically change to accommodate the new margin.&nbsp;&nbsp;If you change the paper size and orientation settings, make sure that the orientation is correct for the paper size you select.&nbsp;&nbsp;For example, if you select an envelope, the orientation should be set to Landscape.
+</p>
+<p>
+<font color=#191970><b>To set the left margin</b></font>
+<ol>
+<li>  From the <b>File</b> menu, choose <b>Page Setup</b>.
+<li>  To set the margin, enter a number for the margin in the <b>Left</b> margin box.&nbsp;&nbsp;The page image changes to display the new margin.
+<li>  To select a paper size, choose <b>Print Setup</b>.
+<li>  In the <b>Print Setup</b> dialog box, select a paper size from the <b>Size</b> list.
+<li>  To select paper orientation, choose an orientation in the <i>Orientation</i> area, and then choose <b>OK</b>
+.
+<li>   In the <b>Page Setup</b> dialog box, choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<b>Defining the Page Header and Footer</b>
+</p>
+<p>
+The controls placed in the Page Header or Page Footer bands appear once on each page of the report.&nbsp;&nbsp;A report that has many pages should include the report name, page number, date, and labels (if appropriate) in a header or footer.
+</p>
+<p>
+<b>Defining the Detail Band</b>
+</p>
+<p>
+Typically, the controls placed in the Detail band print once for each record.&nbsp;&nbsp;For information about how to change the print options for each individual control, see Chapter 12, Adding Queries and Reports, in the Programmer's Guide.
+</p>
+<p>
+<b>Adding Title and Summary Bands</b>
+</p>
+<p>
+The Title band holds information that prints once at the beginning of the report and the Summary band holds information that prints once at the end of the report. Both the title and the summary can be on their own page. Fields with totaling expressions become grand totals when placed
+in the Summary band. 
+</p>
+<p>
+<font color=#191970><b>To add a title or summary band</b></font>
+<ol>
+<li>  From the <b>Report</b> menu, choose <b>Title/Summary</b>.
+<li>  Select the bands you want.
+<li>  If you want the band to appear on its own page, select <b>New Page</b>.
+<li>  Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+The Report Designer shows the new bands.
+</p>
+<p>
+<b>Formatting Field Controls</b>
+</p>
+<p>
+After inserting a field control, you can change the control's data type and print format.&nbsp;&nbsp;Data types can be Character, Numeric, or Date.&nbsp;&nbsp;Each of these data types has its own format options, including the option to create your own format template.&nbsp;&nbsp;The format determines how the field is displayed when the report or label is printed.&nbsp;&nbsp;Typically, you might convert all alphabetical output to uppercase, insert commas or decimal points in numeric output, display numeric output in currency format, or convert one date format to another.
+</p>
+<p>
+<b>Defining Field Control Formats</b>
+</p>
+<p>
+You can set a variety of format options for each data type.
+</p>
+<p>
+<font color=#191970><b>To format a field control</b></font>
+<ol>
+<li>  Double-click the <b>Field</b> control.
+<li>  In the <b>Report Expression</b> dialog box, choose the dialog button after the Format box.
+<li>  In the <b>Format</b> dialog box, select the data type for the field: <b>Character</b>, <b>Numeric</b>, or <b>Date</b>.&nbsp;&nbsp;The Editing area displays the formatting options available for that data type.<br>  
+<b>Note:</b> This data type applies only to the report control.&nbsp;&nbsp;It reflects the data type of the expression and does not change the data type of the field in the table.
+<li>   Select the justification and format options you want.
+</ol>
+The Format dialog box displays different options depending on the data type you choose.&nbsp;&nbsp;You can also create a format template by entering characters in the Format dialog box.&nbsp;&nbsp;For more information, search for &quot;Format Template.&quot;
+</p>
+<p>
+<b>Justifying Text in a Field</b>
+</p>
+<p>
+You can justify field contents within the control in two ways.&nbsp;&nbsp;This setting does not change the position of the control on the report, only the contents within the space of the control. 
+</p>
+<p>
+<font color=#191970><b>To justify text in a field control</b></font>
+<ol>
+<li>  Select the controls you want to change.
+<li>  From the <b>Format</b> menu, choose <b>Text Alignment</b>.
+<li>  From the submenu, choose the appropriate command.
+</ol>
+</p>
+<p>
+<font color=#191970><b>To justify text in a field</b></font>
+<ol>
+	<li>Choose the <b>Field</b> control.</li>
+	<li>In the <b>Report Expression</b> dialog box, choose the dialog button after the <b>Format</b> box.</li>
+	<li>In the <b>Format</b> dialog box, select the data type for the field: <b>Character</b>, <b>Numeric</b>, or <b>Date</b>.</li>
+	<li>Select the justification and format options you want.</li>
+</ol>
+</p>
+<p>
+<b>Changing Fonts</b>
+</p>
+<p>
+You can change the font and size of text for each field or label control or you can change the default font for the report.
+</p>
+<p>
+<font color=#191970><b>To change fonts and size in a report</b></font>
+<ol>
+<li>  Select the control.
+<li>  From the <b>Format</b> menu, select <b>Font</b>.&nbsp;&nbsp;The <b>Font</b> dialog box appears.
+<li>  Select the appropriate font and point size, and then choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<font color=#191970><b>To change the default font</b></font>
+<ol>
+<li>  From the <b>Report</b> menu, choose <b>Default Font</b>.
+<li>  In the <b>Font</b> dialog box, select the appropriate font and point size you want as the default, and then choose <b>OK</b>.
+</ol>
+</p>
+<p>
+Only the controls inserted after you changed the default font will reflect the new font settings.
+</p>
+<p>
+<b>Adding Lines, Rectangles, and Circles</b>
+</p>
+<p>
+Lines, rectangles, and circles add visual interest to the layout of your report.&nbsp;&nbsp;You can use them to separate or emphasize parts of your report.
+</p>
+<p>
+<b>Drawing Lines</b>
+</p>
+<p>
+You can add vertical and horizontal lines to your report layout with the Line control.&nbsp;&nbsp;Often, you might want lines between the details contained in the body of the report and the information in the header and the footer.
+</p>
+<p>
+<font color=#191970><b>To draw a line</b></font>
+<ol>
+<li>  From the <b>Report Controls</b> toolbar, choose the <b>Line</b> button.
+<li>  In the <b>Report Designer</b>, drag to size the line.
+</ol> 
+</p>
+<p>
+After drawing the line, you can move or resize it, or change its thickness and color.&nbsp;&nbsp;For more information, see the section Changing Line Thickness or Style later in this chapter.
+</p>
+<p>
+<b>Drawing Rectangles</b>
+</p>
+<p>
+You can draw rectangles on your layout to visually organize the information that prints on the page.&nbsp;&nbsp;You can use them as borders around report controls, report bands, or the entire page.
+</p>
+<p>
+<font color=#191970><b>To draw a rectangle</b></font>
+<ol>
+<li>  From the <b>Report Controls</b> toolbar, choose the <b>Rectangle</b> button.
+<li>  In the <b>Report Designer</b>, drag to size the rectangle.
+</ol>
+</p>
+<p>
+<b>Drawing Rounded Rectangles and Circles</b>
+</p>
+<p>
+You can draw circles or rectangles with a variety of rounded corners.
+</p>
+<p>
+<font color=#191970><b>To draw a rectangle or circle</b></font>
+<ol>
+<li>  From the <b>Report Controls</b> toolbar, choose the <b>Rounded Rectangle</b> button.
+<li>  In the <b>Report Designer</b>, drag to size the control.
+<li>  Double-click the control.
+<li>  In the <b>Style</b> area, select the corner style you want.
+<li>  If appropriate, set position options.
+<li>  Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<b>Changing Line Thickness or Style</b>
+</p>
+<p>
+You can change the thickness of lines used for vertical and horizontal lines, rectangles, and rounded rectangles from a hairline to 6 points wide.&nbsp;&nbsp;You can also change the style of the line from dotted to a combination of dots and dashes.
+</p>
+<p>
+<font color=#191970><b>To change line size or style</b></font>
+<ol>
+<li>  Select the line, rectangle, or rounded rectangle controls you want to change.
+<li>  From the <b>Format</b> menu, choose <b>Pen</b>.
+<li>  From the submenu, select the appropriate size or style.
+</ol>
+</p>
+<p>
+<b>Adding a Picture</b>
+</p>
+<p>
+You can insert a picture as part of the report.&nbsp;&nbsp;For example, a company logo can appear in the page header of an invoice. Pictures from a file are static; they do not change with each record or group of records.&nbsp;&nbsp;If you want to change the display depending on the record, insert a General field instead.
+</p>
+<p>
+<font color=#191970><b>To add a picture</b></font>
+<ol>
+<li>  From the <b>Report Controls</b> toolbar, choose the <b>Picture/OLE Bound Control</b> button.
+<li>  In the <b>Report Designer</b>, drag to size the picture.
+<li>  In the <b>Picture</b> from area, select <b>File</b>.
+<li>  In the <b>File</b> box, type a file location.  <br>  
+  <b>-or-</b><br> 
+Choose the dialog button to select a graphic file.
+<li>  If appropriate, set the size, position, or print options.
+<li>  Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<b>Changing Colors of Report Controls</b>
+</p>
+<p>
+You can change the color of a field, label, line, or rectangle.
+</p>
+<p>
+<font color=#191970><b>To change colors</b></font>
+<ol>
+<li>  Select the controls to change.
+<li>  In the <b>Color Palette</b> toolbar, choose <b>Foreground Color</b> or <b>Background Color</b>.
+<li>  Select the color you want.
+</ol>
+</p>
+<p>
+<b>Adding a Comment to a Control</b>
+</p>
+<p>
+While creating or changing a control, you might want to include a description.&nbsp;&nbsp;The dialog box for each control offers a comment box.&nbsp;&nbsp;These comments are saved with the layout file but do not appear in the printed report or label.
+</p>
+<p>
+<font color=#191970><b>To add a comment to a control</b></font>
+<ol>
+<li>  Double-click the control.
+<li>  In the control's dialog box, enter your comment in the <b>Comment</b> box.
+<li>  Choose <b>OK</b>.
+</ol>
+</p>
+<p><br><br><br>
+<center><font size="3"><a name="Printing"><b><u>Previewing and Printing Your Report or Label</u></b></a></font></center>
+</p>
+<p>
+After starting your report or label layout, you can preview the results of your work or print a report or label.&nbsp;&nbsp;You can preview at any time while you are customizing it.&nbsp;&nbsp;For more information about setting a control's print options or setting page breaks, see Chapter 12, Adding Queries and Reports, in the Programmer's Guide.
+</p>
+<p>
+<b>Previewing Your Results</b>
+</p>
+<p>
+By previewing a report, you can see how it looks on the page without printing it.&nbsp;&nbsp;For example, you can check the alignment and spacing of the columns of data, or see if the report is returning the data you want.&nbsp;&nbsp;You have two choices: view an entire page or zoom in on a portion of a page.&nbsp;&nbsp;The Preview window has its own toolbar with buttons that move you from page to page in the report.
+</p>
+<p>
+<b>Caution:</b>.&nbsp;&nbsp;If you get the prompt, <i>&quot;Do you want to save changes to your file?&quot;</i>, you have selected to close not just the Preview window, but also the layout file.&nbsp;&nbsp;You can select Cancel to return to Preview mode or Save to save your changes and close the file.&nbsp;&nbsp;If you select No, any changes you made to the layout will not be saved.
+</p>
+<p>
+<font color=#191970><b>To preview your layout</b></font>
+<ol>
+<li>  From the <b>View</b> menu, choose <b>Preview</b>.
+<li>  In the <b>Print Preview</b> toolbar, choose <b>Previous Page</b> or <b>Next Page</b> to switch pages.
+<li>  To change the size of the report's image, choose <b>Zoom</b>.
+<li>  To print the report, choose <b>Print</b>.
+<li>  To return to design mode, choose <b>Close Preview</b>.
+</ol>
+</p>
+<p>
+<b>Printing Reports</b>
+</p>
+<p>
+The report or label layout file you create using the Report Designer is a shell that formats the data into a pleasing display for printing.&nbsp;&nbsp;It processes the records in the order they appear in the data source. If you use data directly from a table, the data is not sorted and ordered for any groups that may be in the layout.&nbsp;&nbsp;Before printing a report file, you should verify that the data source will sort and order the data appropriately.&nbsp;&nbsp;If the table is part of a database, you create a view and add it to the report's data environment. The view sorts and orders the data for you.&nbsp;&nbsp;If the data source is a free table, you can create and run a query that uses the report as its destination.&nbsp;&nbsp;For more information about views, see Chapter 5, Updating Data with Views.&nbsp;&nbsp;For more information about queries, see Chapter 4, Retrieving Data.&nbsp;&nbsp;For more information about controlling the records that print in your report, see Chapter 12, Adding Queries and Reports, in the Programmer's Guide.&nbsp;&nbsp;If you do not need to sort or order the data, you can print the report from the Report Designer.
+</p>
+<p>
+<font color=#191970><b>To print a report</b></font>
+<ol>
+<li>  From the <b>File</b> menu, choose <b>Print</b>.
+<li>  Choose <b>OK</b>.
+</ol>
+</p>
+<p>
+<b>Note:</b>&nbsp;&nbsp;If the data environment is not set, the Open dialog box appears with a list of tables from which you can select.&nbsp;Visual FoxPro sends the report to the printer.
+</p>
+</font>
+</body>
+</html>

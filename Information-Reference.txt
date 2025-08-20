@@ -1,0 +1,120 @@
+Datatype Enum:
+http://msdn.microsoft.com/library/default.asp?url=/library/en-us/ado270/htm/mdcstdatatypeenum.asp
+
+To get temp directory:
+The System.IO.Path class provides two methods for working with temporary files. The GetTempPath method returns the directory that is used for temporary files. 
+
+To delete files:
+Kill(c:\filename.ext)
+
+ASCII:
+    ' = 39
+    " = 34
+
+You might be able to use the XmlTextReader.ReadBase64 method, which reads a base64 encoding stream and fills a byte array buffer.  It returns the number of bytes written to the buffer.
+
+Public Function ReadBase64( _
+   ByVal array() As Byte, _
+   ByVal offset As Integer, _
+   ByVal len As Integer _
+) As Integer
+
+Parameters
+
+  array 
+    The array of characters that serves as the buffer to which the text contents are written. 
+  offset 
+    The zero-based index into the array specifying where the method can begin to write to the buffer. 
+  len 
+    The number of bytes to write into the buffer. 
+  Return Value
+    The number of bytes written to the buffer.
+
+Remarks
+
+Like ReadChars, this method can be called successively to read large streams of embedded text. It decodes Base64 content and returns the decoded binary bytes (for example, an inline Base64 encoded GIF image) into the buffer. See RFC 1521. (You can obtain RFCs from the Request for Comments Web site at http://www.rfc-editor.org)
+
+
+
+
+Here's a C# example that does basically the same thing:
+
+
+XmlTextReader reader = new XmlTextReader(filename);
+while(reader.Read()) {
+  if (reader.LocalName == "element") {
+    byte[] bytes = new byte[1000];
+    int n = reader.ReadBase64(bytes, 0, 1000);
+    string buf = Encoding.Unicode.GetString(bytes);
+    Console.WriteLine(buf.Substring(0,n));
+  }
+}
+reader.Close();
+
+And, a VB.NET example from MSDN:
+
+[Visual Basic, C#, C++] The following example reads a file containing Base64 and BinHex data.
+
+[Visual Basic] 
+Option Explicit
+Option Strict
+
+Imports System
+Imports System.IO
+Imports System.Xml
+Imports Microsoft.VisualBasic
+
+Public Class Sample
+   Private Const filename As String = "binary.xml"
+   
+   
+   Public Shared Sub Main()
+      Dim reader As XmlTextReader = Nothing
+      Dim i As Integer
+
+      Try
+         reader = New XmlTextReader(filename)
+         reader.WhitespaceHandling = WhitespaceHandling.None         
+
+         ' Read the file. Stop at the Base64 element.         
+         While reader.Read()
+            If "Base64" = reader.Name Then
+               Exit While
+            End If
+         End While 
+
+         ' Read the Base64 data. Write the decoded 
+         ' bytes to the console.
+         Console.WriteLine("Reading base64... ")
+         Dim base64len As Integer = 0
+         Dim base64(1000) As Byte
+         Do
+            base64len = reader.ReadBase64(base64, 0, 50)
+            For i = 0 To base64len - 1
+               Console.Write(base64(i))
+            Next i
+         Loop While (reader.Name = "Base64")
+
+         ' Read the BinHex data. Write the decoded 
+         ' bytes to the console.
+         Console.WriteLine(ControlChars.CrLf & "Reading binhex....")
+         Dim binhexlen As Integer = 0
+         Dim binhex(1000) As Byte
+         binhexlen = reader.ReadBinHex(binhex, 0, 50)
+         Do
+            binhexlen = reader.ReadBinHex(binhex, 0, 50)
+            For i = 0 To binhexlen - 1
+               Console.Write(binhex(i))
+            Next i
+         Loop While (reader.Name = "BinHex") 
+      
+      Finally
+         Console.WriteLine()
+         Console.WriteLine("Processing of the file {0} complete.", filename)
+         If Not (reader Is Nothing) Then
+            reader.Close()
+         End If
+      End Try
+   End Sub 'Main 
+End Class 'Sample
+

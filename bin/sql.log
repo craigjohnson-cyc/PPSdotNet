@@ -1,0 +1,1 @@
+select objno, progtitle, obj_key from objectiv where objectiv.is_current=1 and objectiv.client_key = 11 order by objectiv.objno,objectiv.progtitle

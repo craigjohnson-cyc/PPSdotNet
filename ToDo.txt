@@ -1,0 +1,63 @@
+
+BhvPlan is the model for cusBehavior refactoring
+
+ServObjSign was the last form refactored
+_____________________________________________________________
+
+
+- BhvPlan does not seem to have form Ok, Cancel and Apply button code
+
+- BillGroups needs to use the generic method for initializing a new dataset row
+
+- Census has a good example of sizing gsel buttons based on "Has" flags - need to make generic
+
+- Census - take a look at datagrid selected index changed and figure out what you were doing with the method info
+
+- Census does not seem to have for ok, cancel and apply button code
+
+- ChangePW does not seem complete
+
+- Cliscres needs subforms created:
+	- WeightHist
+	- gaf
+	- sofa
+
+- DataEnt is incomplete
+
+- DupLearn is incomplete (gformMW) 
+
+- EventLog gCustom button is not codded
+
+- EventLog seems to be missing delete from picture gsel
+
+- ExportBillClients is incomplete (gformMW)
+
+- ExportBillingP1 is incomplete (gformMW)
+
+- ExportBillingP2 is incomplete (gformMW)
+
+- FedRegs is incomplete (gformMW)
+
+- What is form File2Binary ????
+
+- GlobalSked is incomplete (gformMW)
+
+- Goals - Gsel2 Options button not working
+
+- NCareObj does not seem to have form ok, cancel and apply button code
+
+- RepoImpExp does not exist, empty form
+
+- ReportGraphForm is an empty form
+
+- ReStaff is incomplete
+
+- Reviews does not appear to have form ok, cancel, apply button code
+   Or gsel Cancel, Edit or Delete button code
+
+- ServObjSign command2 Click is not coded
+
+- ShowPPT is incomplete
+
+- SQLCommand Button2 is not implemented
+

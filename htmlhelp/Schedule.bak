@@ -1,0 +1,77 @@
+<html>
+
+<head>
+<title>Schedule</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Schedule</b></font></p>
+ Schedules are always presented in
+chronological order.  You may add a  schedule
+item, edit an existing scheduled item, or delete
+an item. To get into Scehdule, click on People,
+Open Chart, and then select the person whose
+schedule you want. Click on the person's
+Supports, and then Schedule. Five basic
+commands are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you to add a schedule.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete the current schedule,
+that is, the one that is highlighted.
+ &lt;ENTER&gt;       The &lt;ENTER&gt; key will
+allow you to edit information about the current
+schedule.
+ <PREVIOUS>  The previous button allows you
+to go back to the previous screen.
+ &lt;DONE&gt;         The [DONE] or  button will
+return you to the HDS Main Menu.
+ To add a schedule item select the consumer by
+typing the first few letters of  the last name,
+clicking on the his name with a mouse, or using
+the up and  down [Arrow] keys to move the
+highlight  bar.  This will bring you to the
+schedule screen where you will click on the
+[INSERT] button.  The data entry  boxes are
+located on  the lower half of the screen.  After
+you have filled out  the lower half of the screen,
+the information will automatically be placed in
+the top portion of the screen.
+ If you have just added this person, you will not
+see any items on the schedule.  This is one
+data entry screen in the PPS that does not
+require pressing the &lt;ENTER&gt; key at the
+end of each field if that field has been
+completely filled.  Be sure to watch where the
+cursor is positioned and press the
+&lt;ENTER&gt; key as need.
+ You may choose to leave the time, duration,
+location and days on which  training is to occur,
+blank.  By doing so, you will be given the option
+of  training the schedule item the number of
+times per week specified by you.   You may also
+choose to record data a certain number of times
+per week.
+ Otherwise, enter the Time, Duration in hours
+and minutes followed by an  &quot;a&quot; or
+&quot;p&quot; for a.m. or p.m., Location, and
+the Days on which the activity will  take place.
+Approve the purpose field.  Schedule the days
+on which sessions are to occur by entering a
+&quot;Y&quot; under each day the event will
+occur.  Accept  the objective number for this
+schedule item and the person responsible for
+carrying out the schedule item.
+ The [DELETE] button applies only to the
+schedule item in the top part of the  screen.
+Use the up and down arrow keys to move the
+highlight bar if you  want to edit or delete a
+different scheduled item.  Press the
+&lt;ENTER&gt; key or  click to edit the
+highlighted item, or click [DELETE] to delete the
+item.   Deletions must be confirmed by clicking
+[OK] to the question &quot;Delete this
+Item?&quot;
+</body>
+</html>

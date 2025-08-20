@@ -1,0 +1,64 @@
+<html>
+                                                                                                                                                                                                                                                                
+<head>
+<title>Master Plan Folders</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Master Plan Folders</b></font></p>
+ Master Plan Folders are lists of staff
+assignments which are provided for  many or all
+consumers which a facility serves. This screen
+allows an agency to establish default ISP items.
+This is a quick way of assigning an entire group
+of staff assignments to a consumer.
+ By using the ISP Items master plan folder, the
+PPS is able to initiate at one  time all of the
+staff assignments necessary to produce a
+consumer's Individualized Support Plan.  This is
+accomplished by customizing your ISP Checklist
+so that it includes all the desired Individualized
+Support Plan items, and then making
+corresponding changes in the ISP template file.
+This file is  called HABPLAN4.MRG for Word or
+HABPLAN4.PRI for WordPerfect. Changes
+made to the ISP Items master plan folder may
+require  corresponding changes to be made in
+the ISP template file.
+ Press the <Ins> key to add an element to the
+ISP Items master plan folder.   Type in the
+number which will be assigned to the new staff
+assignments  associated with the ISP process,
+and then the title of the element.  You may elect
+to attach a PPS Assessment, and if so, a
+picklist of available  assessments will appear.
+Move the highlight to the assessment you wish
+to  attach and press the &lt;Enter&gt; key.
+ Now enter the number of days which will be
+allowed to lapse before the  staff assignments
+must be completed.  Answer the question
+&quot;Should be  done&quot; by choosing from
+the available options.  Make sure you fill in the
+number of months or days.  You should now
+choose a responsible person for this
+assignment by clicking beside of the word
+&quot;by&quot; and choosing from the  list of
+current staff members.
+ This instruction statement tells staff what
+information should be included when the notes
+section is filled out.  You can now tab to the
+notes box.  If you have an assessment
+attached, you can now fill it out by clicking on
+the  various circles for your answers.  Click
+[OK] when finished and the notes  will
+automatically calculate your answers.  If you do
+not have an assessment attached, type in any
+note that you think is appropiate.  Any notes
+entered  here will be the default note in the
+client's ISP items.  In general, each  master plan
+folder element in the ISP Items master plan
+folder produces its  own paragraph in the client's
+Individualized Support Plan.
+</body>
+</html>

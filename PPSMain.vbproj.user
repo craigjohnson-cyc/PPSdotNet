@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <LastOpenVersion>8.0.50215</LastOpenVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ReferencePath>C:\dotnet\PPSGlobal\bin\;C:\dotnet\gForm\bin\;C:\dotnet\AssessLib\bin\;C:\dotnet\CliScres\bin\;C:\dotnet\WindowsControlLibrary1\bin\;C:\dotnet\Goals\bin\;C:\dotnet\findcli\bin\;C:\dotnet\ODBCLogIn\bin\;C:\dotnet\ReportScreen\bin\;C:\dotnet\Vision\bin\;C:\dotnet\Providers\bin\;C:\dotnet\Staff\bin\;C:\dotnet\TrainObj\bin\;C:\dotnet\ServObj\bin\;C:\dotnet\EventLog\bin\;C:\dotnet\Plans\bin\;C:\dotnet\AI\bin\;C:\dotnet\ShowPPT\bin\;C:\dotnet\ChangePassWord\bin\;C:\dotnet\AboutPPS\bin\;C:\dotnet\RevealIP\bin\;C:\dotnet\PPSHelp\bin\;C:\dotnet\FedRegs\bin\;C:\dotnet\DataBrow\bin\;C:\dotnet\ModiRepo\bin\;C:\dotnet\Purgery\bin\;C:\dotnet\SQLCommand\bin\;C:\dotnet\ToExcel\bin\;C:\dotnet\Transporter\bin\;C:\dotnet\DupLearn\bin\;C:\dotnet\AI_Graph\bin\;C:\dotnet\AdminTask\bin\;C:\dotnet\Fnotes\bin\;C:\dotnet\CaptureAuditTrail\bin\;C:\dotnet\Census\bin\;C:\dotnet\ExportBillingP1\bin\;C:\dotnet\ExportBillingP2\bin\;C:\dotnet\BillDefault\bin\;C:\dotnet\BillGroups\bin\;C:\dotnet\Attend\bin\;C:\dotnet\PickLister\bin\;C:\dotnet\GlobalSked\bin\;C:\dotnet\TemplateScreen\bin\;C:\dotnet\AgencySet\bin\;C:\dotnet\AdminUnit\bin\;C:\dotnet\UnitEval\bin\;C:\dotnet\StaffEval\bin\;C:\dotnet\Secur\bin\;C:\dotnet\ExportBillClients\bin\;C:\dotnet\StartEZClaimServer\bin\;C:\dotnet\MasterPlanFolder\bin\;C:\dotnet\ProgLib\bin\;C:\dotnet\BehavLib\bin\;C:\dotnet\NurseingCarePlanLib\bin\;C:\dotnet\NCPComponentLib\bin\;C:\dotnet\AboutPPS\bin\;C:\dotnet\NCPComponentLib\bin\;C:\dotnet\BehavLib\bin\</ReferencePath>
+    <CopyProjectDestinationFolder>
+    </CopyProjectDestinationFolder>
+    <CopyProjectUncPath>
+    </CopyProjectUncPath>
+    <CopyProjectOption>0</CopyProjectOption>
+    <ProjectView>ShowAllFiles</ProjectView>
+    <ProjectTrust>0</ProjectTrust>
+    <PublishUrlHistory>publish\</PublishUrlHistory>
+    <InstallUrlHistory>
+    </InstallUrlHistory>
+    <SupportUrlHistory>
+    </SupportUrlHistory>
+    <UpdateUrlHistory>
+    </UpdateUrlHistory>
+    <BootstrapperUrlHistory>
+    </BootstrapperUrlHistory>
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <EnableASPDebugging>false</EnableASPDebugging>
+    <EnableASPXDebugging>false</EnableASPXDebugging>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+    <EnableSQLServerDebugging>false</EnableSQLServerDebugging>
+    <RemoteDebugEnabled>false</RemoteDebugEnabled>
+    <RemoteDebugMachine>
+    </RemoteDebugMachine>
+    <StartAction>Project</StartAction>
+    <StartArguments>
+    </StartArguments>
+    <StartPage>
+    </StartPage>
+    <StartProgram>
+    </StartProgram>
+    <StartURL>
+    </StartURL>
+    <StartWorkingDirectory>
+    </StartWorkingDirectory>
+    <StartWithIE>false</StartWithIE>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <EnableASPDebugging>false</EnableASPDebugging>
+    <EnableASPXDebugging>false</EnableASPXDebugging>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+    <EnableSQLServerDebugging>false</EnableSQLServerDebugging>
+    <RemoteDebugEnabled>false</RemoteDebugEnabled>
+    <RemoteDebugMachine>
+    </RemoteDebugMachine>
+    <StartAction>Project</StartAction>
+    <StartArguments>
+    </StartArguments>
+    <StartPage>
+    </StartPage>
+    <StartProgram>
+    </StartProgram>
+    <StartURL>
+    </StartURL>
+    <StartWorkingDirectory>
+    </StartWorkingDirectory>
+    <StartWithIE>true</StartWithIE>
+  </PropertyGroup>
+</Project>

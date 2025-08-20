@@ -1,0 +1,31 @@
+<html>
+
+<head>
+<title>Importing Consumers</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Importing Consumers</b></font></p>
+ This will allow you to import consumers who
+have been exported from other  PPS programs.
+You must enter the drive and directory which
+were specified at the time of the export (usually
+A:\consumer's last name.cli). Choose the
+correct subdirectory from which to import
+(usually the person's last name) and select [OK].
+Click [OK] on consumer number, then select the
+Reviewer who will be responsible for this
+person.  You will be asked to reassign the
+responsible person for training objectives,
+service objectives,  etc. You can  also choose
+[Skip], without reassigning the responsible
+person. You can  browse the objectives before
+you reassign or skip by clicking on the buttons
+under the word &quot;Browse&quot;.  Answer
+&quot;Yes&quot; to the question &quot;Import
+Schedule?&quot; (if desired).  Select [Done]
+when finished. The Browse option allows you to
+browse directories for any *.cli file.
+</body>
+</html>

@@ -1,0 +1,46 @@
+<html>
+
+<head>
+<title>Reports Menu</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Reports Menu</b></font></p>
+ Reports are printed whenever desired simply by
+going to the Reports  pulldown menu.  Move the
+highlight bar with your up and down arrow keys
+or  by using your mouse and clicking on the
+group of reports you want to view or  print.
+Under each group, there are many individual
+reports.  Most reports  may be viewed on the
+screen, sent to the printer or sent to a file.
+ For many reports you will be given the
+opportunity to select who you would like the
+report to be printed for: One consumer or All
+consumers, destination  of the report (screen,
+printer, or file), number of copies and additional
+conditions.  Use your mouse to arrow to and
+select the menu option you  would like to
+access.  Once you have clicked on the menu
+you need, a drop  down menu will appear
+offering selection of options available.  You
+should  click on the desired option, or use your
+up and down arrow keys to move the  highlight
+bar to your choice and press the &lt;ENTER&gt;
+key.
+ Printer options are available:  Printer (Network
+or Local), Screen, or File. If  you choose to
+send the report to the screen, you can use the
+<PgDn> and <PgUp> keys to move through the
+report.
+ When sending a report to a file, the file name
+will default to &quot;Report.txt&quot;, but by
+clicking on the box holding this title and typing
+a new name, you can type  in a new file name.
+ You can print a report for all applicable records
+or select subset through the  Additional
+Conditions section.  By selecting subset, you
+are allowed to set  conditions on the report.
+</body>
+</html>

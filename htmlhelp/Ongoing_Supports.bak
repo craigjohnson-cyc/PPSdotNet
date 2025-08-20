@@ -1,0 +1,45 @@
+<html>
+
+<head>
+<title>Ongoing Supports</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Ongoing Supports</b></font></p>
+ In the Ongoing Supports area you will enter the
+title of the service, provider, start date, end
+date, county, location, reason for termination
+(when completed) status, type, contact, phone,
+and other information.  The final  area is for
+notes.
+ The area for notes is a memo field that allows
+you to type as much information as needed (up
+to 256 characters).  To expand the memo to full
+view press the &lt;F8&gt; key.  When finished
+entering the information, press the &lt;F8&gt;
+key again to return to normal size and then
+press the &lt;Tab&gt; key to  move to the next
+field.
+ Four basic commands are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you toadd an enrollment.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete thecurrent enrollment,
+that is, the one while is highlighted.
+ &lt;ENTER&gt;      The &lt;ENTER&gt; key will
+allow you to edit information aboutthe current
+enrollment.
+ &lt;DONE&gt;        The &lt;DONE&gt; button will
+take you to the next screen.
+ On the left side of the screen are a list of
+buttons with a name on each button.  By
+choosing a button, you will be taken to that
+screen.  At the bottom of the screen are three
+buttons.  The [Next] button will take you to the
+Income/Financial Information screen.  The
+[Previous] button will take you  back to the Key
+Information screen, and the [OK] button will take
+you to the  consumer's chart.
+</body>
+</html>

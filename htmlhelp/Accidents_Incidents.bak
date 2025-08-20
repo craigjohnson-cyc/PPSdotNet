@@ -1,0 +1,81 @@
+<html>
+                                                  
+<head>
+<title>Accidents/Incidents</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Accidents/Incidents</b></font></p>
+ The purpose of the Accidents and Incidents
+screen is to allow the recording  of
+accidents/incidents and injuries that may occur
+to a consumer.
+ Four basic commands are available when
+working with accidents/incidents:
+ &lt;INS&gt;           The &lt;Insert&gt; key or
+the [Insert] button allows you to addan
+accident/incident.
+ &lt;DEL&gt;          The &lt;Delete&gt; key or
+the [Delete] button will delete thecurrent
+accident/incident, that is, the
+accident/incidentwhich is highlighted.
+ &lt;ENTER&gt;     The &lt;Enter&gt; key will
+allow you to edit information aboutthe current
+accident/incident.
+ [SELECT]      The [Select] button allows you to
+select the item you want after you have
+highlighted it.
+
+ [DONE]         Select the [Done] button when
+finished.
+
+ To add an accident, click the [Insert] button.
+An information block will open at the top of your
+screen.  Enter the date of the occurrence, the
+time of the occurrence including an a or p (for
+am or pm), the living unit of the person to  whom
+the accident occurred (if different than the
+default), and the nature of  the accident.  The
+last two of these are drop down picklists.  Press
+Enter and then move the highlight to the desired
+choice and press Enter again.  Enter  all
+information pressing the &lt;Enter&gt; key after
+each field.  The bottom left  window is where
+you enter the place of the accident, the
+aggressor's first and last name (if there was
+one).  A witness' first and last name (if
+applicable),  the nurse and the doctor involved
+(from a picklist), and any additional
+information.
+ To edit an existing accident/incident, move the
+highlight bar to the accident you wish to make
+changes in and press the &lt;ENTER&gt; key to
+select the accident/incident, then make any
+changes desired.
+ An Account block and a Response block are
+available for information.  To expand the blocks
+to full view press the &lt;F8&gt; key.  When
+finished entering the information, press the
+&lt;F8&gt; key again to return to normal size and
+then  press the &lt;Tab&gt; key to move to the
+next field.  After completing this section  press
+the &lt;Tab&gt; key and then &lt;Enter&gt;.  This
+will activate the bottom right  window which is
+where you enter information about the injuries
+caused by the accident or incident.  Click on the
+[Insert] button or press the &lt;Insert&gt; key to
+be able to enter Body Part, Injury, and Severity
+from picklists.  You can enter as many of these
+as you need to fully describe injuries resulting
+from one  accident/incident.
+ To delete an existing accident/incident, move
+the highlight bar to the desired accident/incident
+and press the &lt;DEL&gt; key.  You will be
+asked &quot;Delete this item?&quot;.  Press the
+[OK] button to delete the item, or press the
+[Cancel] button if you decide not to delete the
+accident/incident.
+</body>
+</html>
+

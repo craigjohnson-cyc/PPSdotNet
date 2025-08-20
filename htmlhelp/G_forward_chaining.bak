@@ -1,0 +1,9 @@
+<html>
+<HEAD>
+<title>forward chaining</title>
+</head>
+<body>
+<p align="center"><font size="3"><b>forward chaining</b></font></p>
+a method of training in which each part of the task is learned, starting at the beginning, before the next one is attempted. First we do part one. When that is learned we do steps one and two. When that is learned we do steps one, two and three.
+</body>
+</html>

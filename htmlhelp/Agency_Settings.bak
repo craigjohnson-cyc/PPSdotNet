@@ -1,0 +1,104 @@
+<html>
+
+<head>
+<title>Agency Settings</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Agency Settings</b></font></p>
+ After choosing Agency Settings from the
+Utilities Menu, you will be allowed  to customize
+settings that are specific to your agency.  The
+first thing you  should do is change the Agency
+Name.  Type in your agency's name and  press
+the &lt;ENTER&gt; key or click your mouse
+pointer in another field to  continue.  The next
+section covers how progress notes will be
+handled at your agency  and what information
+will be included in the progress notes.  There
+are three  questions to answer:  &quot;All
+Periods Graph?&quot;, &quot;Daily/Trials
+Graph?&quot; and  &quot;Narrative
+Note?&quot;.  You may choose to include all
+three options for your  progress notes or any
+combination of these three.  To do so press
+&lt;TAB&gt;  until the field you desire is
+selected or simply place the mouse pointer on
+the text or the box that corresponds to the
+desired option.  Once the field is  selected,
+pressing &lt;ENTER&gt; or a click of the mouse
+button will place an  &quot;x&quot; in the box
+that corresponds to the given option.  If any box
+has an &quot;x&quot;  inside, then that option
+has been activated.    The next question is
+about the number of progress notes you want to
+print  per page.  You may choose to print only
+one progress note per page or have  continuous
+printing with more than one progress note per
+page. An &quot;x&quot; in this field selects the
+option to print just one progress note per page;
+leaving the  box blank allows more than one per
+page.  Now you must designate the amount of
+time, in days, allowed before  Progress Notes
+are considered to be overdue.  In order to
+manipulate this  field the user can either use the
+mouse to click the on-screen arrow buttons  up
+or down, press the up and down arrows on the
+keyboard, or actually type  the desired number
+into the field.  The same procedure is used to
+designate  the amount of time you will allow
+before Reviews are considered to be  overdue.
+The typical setting for the two items mentioned
+above is 30 days.   Next, you need to decide
+the number of periods which must elapse with
+no  progress before a consumer's review
+becomes mandatory. The user can select these
+periods in the same manner as above. The
+typical setting is  &quot;3&quot; progress
+periods.    You are given the option to set the
+PPS to avoid the use of the word client in  all
+written documentation.  To do so place an
+&quot;x&quot; in the box that corresponds to
+this option. Type the preferred word in the blank
+space.
+ If your agency's progress notes are due the
+last day of each month, you  should place an
+&quot;x&quot; in the box that corresponds to the
+&quot;Periods end last day  of month&quot;
+field.  When you leave the box empty,  you are
+setting progress  notes to be due thirty days
+from the start date of the objective or thirty
+days  from the last note date.  You may also
+forbid automatic advance of Target Date from
+the Progress  Information Section by placing an
+&quot;x&quot; in this field's box.   Place an
+&quot;x&quot; in the  next field to enable
+indicators of direction of step change on detail
+graphs.    The most common title of the person
+who is responsible for consumer  reviews is
+QMRP (Qualified Mental Retardation
+Professional). However some  agencies use
+other titles such as Reviewer or Key Worker.
+You are given the option to type in another title
+or leave the default (QMRP).  You are given the
+choice of what number of strengths and needs
+are   listed in the notes section.  The most
+common are 3 strengths and 3 needs  but as
+many as 9 can be listed.
+ You are given the choice of using the
+individual's first name or use the pronoun,
+&quot;I&quot;.  Simply click on the radio button
+of your choice.
+ The Date Format function allows you to change
+the format in which dates  will be shown.  The
+default is American; however, you may choose
+to change the date format to British, German or
+Italian.  To do so select the field by  pressing
+&lt;TAB&gt; until it is highlighted or moving the
+mouse pointer to the field and either click on it
+or press &lt;Enter&gt; if highlighted.  A picklist
+will drop  down with choices you can select
+from.
+</body>
+</html>

@@ -1,0 +1,38 @@
+<html>
+
+<head>
+<title>Implementation</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Implementation</b></font></p>
+ In the Implementation screen for the objective,
+you must determine whether  the objective will
+be evaluated every so many months or days,
+but not both.   A picklist will appear for the
+months or days. Highlight your choice and press
+the &lt;ENTER&gt; key.  Enter the start date and
+the target date by which the  objective is to be
+met.  Answer &quot;Y&quot; or &quot;N&quot; to
+the &quot;Priority&quot; question.  If you
+answer no, the objective will be put on hold until
+changed to &quot;Y&quot;.  If you want  to use
+a baseline with your objective you must click on
+the baseline box, this will be used to help
+determine the first month's progress note.  If you
+click on  the box, you must enter the base step
+at which the program is to be started.
+ Click on the arrow next to Responsible Person
+and a picklist will come up  with the names of
+the staff members.  Highlight your choice by
+using the  arrow keys and press &lt;Enter&gt;.
+Next choose the &quot;Type&quot; of program
+this will  be.  You do this by clicking or not
+clicking on the box that says Observation  only.
+If you click on the box, it represents
+Observation Only.  If you don't  click on the box,
+it represents Training Objective.  This means
+data will be  taken.
+</body>
+</html>

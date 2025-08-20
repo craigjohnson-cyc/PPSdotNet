@@ -1,0 +1,42 @@
+<html>
+
+<head>
+<title>Medications</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Medications</b></font></p>
+ This screen provides areas to enter each
+medication, its dosage, frequency,  route, dates
+the medication was started and stopped,
+quantity prescribed,  remaining and a field called
+&quot;As of&quot; (the date the medication was
+last  counted).  There is a check box to be
+marked if the medication is  psychotropic.  A
+field for notes is also provided.  The area for
+notes is a memo field that  allows you to type as
+much information as needed (up to 256
+characters).  To expand the memo to full view
+press the &lt;F8&gt; key.  When finished
+entering  the information, press the &lt;F8&gt;
+key again to return to normal size.  Then  press
+the &lt;Tab&gt; key to move to the next field or
+click on the [OK] button.  Four basic commands
+are available.
+ &lt;INSERT&gt;      The &lt;INSERT&gt; key or
+[Insert] button allows you to add medication.
+ &lt;DELETE&gt;     The &lt;DELETE&gt; key or
+[Delete] button will delete the current
+medication, that is, the one that is highlighted.
+ &lt;ENTER&gt;      The &lt;ENTER&gt; key will
+allow you to edit information about the current
+medication.
+ &lt;DONE&gt;        The [DONE] button will return
+you to the Skills screen.
+ The [Next] button will take you to the Skills
+screen.  The [Previous] button  will take you
+back to the Health screen.  The [Exit] button will
+take you back  to the consumer's chart.
+</body>
+</html>

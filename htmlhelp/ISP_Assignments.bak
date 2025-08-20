@@ -1,0 +1,71 @@
+<html>
+
+<head>
+<title>ISP Assignments</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>ISP Assignments</b></font></p>
+ The ISP Assignments Menu allows you to add,
+edit and delete ISP  Assignments attached to a
+specific consumer's record.  You must first pick
+the person by highlighting the consumer's name
+and pressing the &lt;Enter&gt;  key or click on
+the [Select] button.  Next, you will either choose
+a Plan  Folder from the list of dates provided, or
+click &lt;Insert&gt; for a new one.
+ The next screen provides a list of the ISP
+Assignments associated with the  specific
+consumer and plan folder you have chosen.
+Here Assessments and  ISP Elements may be
+added, edited, or deleted.  When working with a
+new consumer, all ISP Assignment elements can
+automatically be assigned to  the consumer.  If
+you are working with a new consumer and want
+to add an  ISP assignment, you will be given the
+option of adding a blank element or  assigning all
+unassigned Master Plan elements.
+ When entering a blank element, you must give
+the new element a number and title.  Next, enter
+a start and target date.  Now if you want to
+include the  new element in your consumer
+review, click on the review box for yes
+otherwise leave it blank for no.
+ Indicate how often this element should be
+performed by clicking on the down  arrow beside
+the words 'Should be done.'  Three options are
+given.  They are:  &quot;one time only&quot;,
+&quot;every ___ months&quot;, &quot;or every
+___ days&quot;.  Move the highlight to the
+appropriate choice and press &lt;ENTER&gt;.  If
+you choose months or  days you must enter the
+number of months or days you will allow to lapse
+before this element is overdue.
+ Now choose a responsible person for this
+assignment by clicking on the  down arrow by
+'Resp.'  A picklist of staff members will appear.
+Move the  highlight to the one of your choice
+and press &lt;Enter&gt;.  If you want to attach
+an assessment to this assignment, click on the
+arrow box next to ISP  Assessment.  A picklist
+will drop down and you may choose the
+assessment you want by clicking on it.  There
+are two sections below the ISP Assessment,
+one for Instructions and  one for notes.  Type in
+instructions necessary and press
+&lt;CTRL-W&gt; or the  &lt;Tab&gt; keys when
+finished.  The notes section is to be used when
+the ISP  Assignment is completed.
+ To edit an ISP Assignment move the highlight to
+the element you wish to  work with and press
+&lt;ENTER&gt;.  You may now make changes.
+You will be  given the option of leaving the
+existing ISP Assessment attached, having no
+ISP Assessment attached or attaching a
+different ISP Assessment.
+ To delete an ISP Assignment move the highlight
+to the assignment and press the &lt;DEL&gt;
+key.
+</body>
+</html>

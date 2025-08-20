@@ -1,0 +1,49 @@
+<html>
+
+<head>
+<title>Libraries Menu</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Libraries Menu</b></font></p>
+ The options available from this pulldown menu
+selection are listed below along with a brief
+description of each.
+ ASSESSMENT LIBRARY This option allows
+users to enter, edit or delete assessment library
+items.  Assessments are used to help determine
+which programs a consumer needs. MASTER
+PLAN FOLDERS Master Plan Folders are lists
+of staff assignments which are provided for
+many or all consumers served by a facility, such
+as Individual Support Plan
+        items. This screen allows an agency to
+establish default Master Plan  Folders.
+ PROGRAM LIBRARY This item allows you to
+modify the objectives library.  You may add new
+items and edit or delete existing items.
+ STEPS This option allows the user to add, edit
+or delete steps which are part of the objectives
+library.  All programs, except Total Task
+Programs, must have associated progress
+steps.   TASK ANALYSES This option allows the
+user to add, edit or delete task  analyses
+elements which are attached to total task
+programs and Environmental Factors.
+ PERFORMANCE LEVELS This option allows
+the user to add, edit or delete performance
+levels which are attached to total task
+programs.
+ ENVIRONMENTAL FACTORS Environmental
+factors are only used with decrease objectives,
+and are such things as time, location, and other
+people being present or not. To use a set of
+these factors, you must answer
+&quot;yes&quot; to the environmental question
+when assigning an objective to an individual.
+nce you have attached a set of  factors, the
+set will appear when entering data for the
+objective.
+</body>
+</html>

@@ -1,0 +1,81 @@
+<html>
+
+<head>
+<title>DSM-IV Diagnoses</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>DSM-IV Diagnoses</b></font></p>
+ This screen allows for the choice from a list of
+diagnoses for an individual's  condition.  The
+five axes are:  Clinical Disorders, Personality
+Disorders and  Mental Retardation, General
+Medical Condition, Psychosocial and
+Environmental Problems.  In each of the first
+four areas you can insert one or  more
+diagnoses from a picklist or type in the findings
+for that axis.
+ To choose an item from a picklist click on the
+arrow box to the right of the  desired axis,
+highlight the item and press &lt;Enter&gt;.  To
+type in the findings,  click inside the box and
+begin typing.  To delete an item that has been
+entered in error, highlight the item with the
+mouse and press the &lt;DEL&gt; key.
+ Axis V guides the user through selecting a
+number between one and one  hundred to
+represent functioning level.  Axis V is for
+reporting the clinician's  judgment of the
+individual's overall level of functioning.  The
+Global  Assessment of Functioning (GAF) Scale
+may be particularly useful in  tracking the
+clinical progress of individuals in global terms,
+using a single  measure.  The GAF Scale is to
+be rated with respect only to psychological,
+social, and occupational functioning.  The
+instructions specify, &quot;Do not  include
+impairment in functioning due to physical (or
+environmental)  limitations.&quot;  In most
+instances, ratings on the GAF Scale should be
+for the  current period (i.e., the level of
+functioning at the time of the evaluation)
+because ratings of current functioning will
+generally reflect the need for  treatment or care.
+The report of overall functioning is done using
+the (GAF)  Scale.  When you click on the arrow
+box a small window will appear.  There  are two
+buttons labeled &quot;Higher Function&quot;
+and &quot;Lower Function&quot;.  When you
+click on either of these function buttons the text
+in the box changes and the  numbers on the
+right of the box also change.  The lower function
+button  decreases the numbers while the higher
+function button increases the  numbers.  The
+numbers are codes for the text in the box which
+is a  description of ability to function.
+ Under these two function buttons is a prompt to
+select a number from 1 to  10 which rates the
+level of function that you have chosen.  For
+example:  If  the range on the right of the box is
+41-50 and you chose 6 the GAF would  be 46.
+When you have established the GAF, click OK,
+then on &quot;Done&quot;.
+ SOFAS stands for Social and Occupational
+Functioning Assessment Scale. It is a new scale
+that differs form the Global Assessment of
+Functioning  (GAF) in that it focuses exclusively
+on the individual's level of social and
+occupational functioning and is not directly
+influenced by the overall severity of the
+individual's psychological symptoms.  The Sofas
+is usually used to  rate functioning for the
+current period (i.e., the level of functioning at
+the time  of the evaluation).  The Sofas may
+also be used to rate functioning for other  time
+periods.  For example, for some purposes it may
+be useful to evaluate functioning for the past
+year (i.e., the highest level of functioning for
+at least  a few months during the past year.
+</body>
+</html>

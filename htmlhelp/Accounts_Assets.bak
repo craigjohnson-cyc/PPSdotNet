@@ -1,0 +1,35 @@
+<html>
+
+<head>
+<title>Accounts/Assets</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Accounts/Assets</b></font></p>
+ This screen will allow you to enter the Savings
+and Checking information  which is:  Bank
+Name, Account Number, Co-Signer, M/Q,
+Balance, Other  Liquid Assets, Value of the
+Assets, Patient Trust, Value of Patient Trust,
+Property Value, Vehicle(s) Value, Burial Plot
+Value, Insurance Cash Value,  and Total Assets.
+There will be a drop down box with a listing of
+the months.  Select the desired month by
+clicking on the arrow and clicking on the month
+for which this data is accurate.  Type the
+appropriate year in the box beside  the month.
+When finished, click on the next button to take
+you to the Family/Contacts screen.  On the left
+side of the screen are a list of buttons with a
+name on each button.  By choosing a button,
+you will be taken to that screen.  At the bottom
+of the screen are three buttons.  The [Next]
+button will take you to the Family/Contacts
+screen.  The [Previous] button will take you
+back to the Income/Financial Information
+screen, and the [OK]  button will take you to the
+client's list window where you can choose the
+[Exit] button to return to the consumer's chart.
+</body>
+</html>

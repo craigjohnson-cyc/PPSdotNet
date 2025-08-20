@@ -1,0 +1,40 @@
+<html>
+
+<head>
+<title>Picklists</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Picklists</b></font></p>
+ This option allows you to customize almost any
+picklist used by the PPS for your own agency.
+For example you can modify the 'Counties'
+picklist found on the Key Information screen to
+list all of the counties in your area.   You could
+do this by selecting Modify Picklists from the
+Utilities menu.   Choose the Location of the
+picklist by clicking on it with the mouse.  Then
+click [OK].  Then choose the actual picklist,
+again by clicking on it with the  mouse and
+clicking [OK] or click on the [Previous] button to
+go back to the  location dialog box if you have
+mistakenly picked the wrong location and  would
+like to try again.  If you change your mind you
+can click on the   [Cancel] button.  Next, to add
+an item to the picklist, press <Ctrl-Y>.  The
+ORDER  field allows you the option to select the
+order that the items in a  picklist will be
+listed.  If a 0 is in this field, items will be
+listed in the order  they actually appear in the
+database.
+ Press the &lt;Enter&gt; key to edit an item after
+moving the highlight to the    desired item by
+using the arrow keys on your keyboard, To
+delete an item  from a picklist press <Ctrl-T> or
+choose the word &quot;Delete&quot; from the
+menu.   Press &lt;Ctrl-W&gt; or click on the word
+&quot;Done&quot; from the menu when finished
+editing.
+</body>
+</html>

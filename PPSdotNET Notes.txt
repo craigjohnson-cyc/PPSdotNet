@@ -1,0 +1,67 @@
+1)  A new field has been added to the Schedule table, t_time of data type SmallDateTime.  When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  ttime = '8:30am'  and sched_key = 1    
+    update schedule set t_time='1900-01-01 08:30:00.00' where  sched_key = 1
+    
+2)  A new table has been added to support multiple pictures for an event (EventLog).  Table name "pictures"
+    columns:
+        picture      image  16  ('')
+        description  char   50  ('')
+        eventlog_key int        0
+        picture_key  int        0    
+        
+3)  A new field has been added to the EventLog table, t_time of data type SmallDateTime.  When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  ttime = '8:30am'  and eventlog_key = 1    
+    update eventlog set t_time='1900-01-01 08:30:00.00' where  eventlog_key = 1
+        
+4)  A new field has been added to the EventLog table, t_time_out of data type SmallDateTime.  When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  time_out = '8:30am'  and eventlog_key = 1    
+    update eventlog set t_time_out='1900-01-01 08:30:00.00' where  eventlog_key = 1
+
+5)  A new field has been added to the ToDoListTimeSlip table, t_timein of data type SmallDateTime.  When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  timein = '8:30am'  and timeslip_key = 1    
+    update todolisttimeslip set t_timein='1900-01-01 08:30:00.00' where  timeslip_key = 1
+
+6)  A new field has been added to the ToDoListTimeSlip table, t_timeout of data type SmallDateTime.  When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  timeout = '8:30am'  and timeslip_key = 1    
+    update todolisttimeslip set t_timeout='1900-01-01 08:30:00.00' where  timeslip_key = 1
+    
+7)  The datetime column in AI, ddate,  will now be used to contain both the date and the time of the AI.  To merge the dates in 
+    column ddate and the times held in the text column ttime, execute the following query:
+    
+    update ai set ddate = cast(case len(ltrim(str(datepart(mm,ddate)))) when 1 then '0' + ltrim(str(datepart(mm,ddate)))
+else ltrim(str(datepart(mm,ddate))) end + '/' + case len(ltrim(str(datepart(dd,ddate)))) when 1 then '0' + ltrim(str(datepart(dd,ddate)))
+else ltrim(str(datepart(dd,ddate))) end + '/' + ltrim(str(datepart(yyyy,ddate))) + ' ' + ltrim(str(case substring(ttime,6,1) when 'p' 
+then case substring(ttime,1,1) when ' ' then cast(substring(ttime,2,1)as int)+12 else case cast(substring(ttime,1,2) as int) when 12 then cast(substring(ttime,1,2) as int) else cast(substring(ttime,1,2)as int)+12 end 
+end else case substring(ttime,1,1) when ' ' then cast(substring(ttime,2,1)as int) else case cast(substring(ttime,1,2) as int) when 12 then '0' else cast(substring(ttime,1,2)as int) end end end)) + ':' + 
+substring(ttime,4,2) + ':00.000' as datetime)
+
+
+
+SELECT SYSINFO.AGENCYNAME, CLIENTS.FNAME, CLIENTS.MNAME, CLIENTS.LNAME, CLIENTS.LOCATION, CLIENTS.BIRTHDAY FROM SYSINFO, CLIENTS WHERE CLIENTS.IS_CURRENT=1
+
+8)  To find the temp directory:  Dim path As String = Environment.GetEnvironmentVariable("Temp") 
+
+9)  Simple file I/O  (save word document from dataset to disk, read disk file into dataset) see Template Screen
+
+10) Sample of launching Word and driving it around, see Template Screen
+
+11)  A new field has been added to the Plans table, meettime of data type SmallDateTime.   When PPSEE is upgraded to 
+    PPSdotNet this field will need to be added to the table and the values found in the field ttime will need to be
+    converted from text to datetime.  
+    Ex:  meettime = '8:30am'  and timeslip_key = 1    
+    update plans set meettime='1900-01-01 08:30:00.00' where  timeslip_key = 1
+    
+12) Use ToExcel as a guide and add code to all others to handle empty datasets.
+
+13) Use cusBehaviorBhvPlan for example of initing new row in dataset
+

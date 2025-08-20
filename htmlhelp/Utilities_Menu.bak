@@ -1,0 +1,117 @@
+<html>
+
+<head>
+<title>Utilities Menu</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Utilities Menu</b></font></p>
+This Menu has three major components: Tools,
+Information, and Data Management. Each
+component has a number of sub-menus.
+
+TOOLS:
+ LOG IN/OUT The Log In/Out function allows
+users to log in and out of the program without
+leaving the PPS.
+ CHANGE YOUR PASSWORD This option
+allows the user to change his or her own
+password. You must type in your password two
+times to make this change. The password is a
+key to the entire PPS system, so guard it
+carefully.  IT IS A GOOD PRACTICE TO
+CHANGE YOUR PASSWORD SEVERAL TIMES
+A YEAR IN ORDER TO MAINTAIN PROPER
+SECURITY.  Passwords must be at least 3
+letters long.
+ UPDATE UR INFORMATION This option
+searches for eleven significant events. based
+on this information, it rebuilds the UR
+information which is revealed in Utilization.
+ REPRINT NOTES This option allows you to
+reprint notes that have already been printed.
+ CHANGE DATA DIRECTORY This option
+allows for multiple data directories. It also
+allows you to change to a different data
+directory without having to exit the PPS.
+
+INFORMATION:
+ PPS INFORMATION This feature shows the
+user who is logged in, as well as status report
+on objectives, notes, Total Service Objectives
+Due, Total Notes, Due, and Total Reviews Due,
+for the user.
+ WHO'S IN PPS This notes the users currently
+logged into PPS.
+ ABOUT PPS This provides information about
+PPS.
+ ACTIVITY LOG This provides an overview of
+how well PPS has been utilitzed for a specified
+period of time and by whom.
+ DATA MANAGEMENT:
+ DATA BROWSER The Data browser may be
+used only by the System Manager to manipulate
+data already stored in the databases, and even
+then, should  be used with caution.
+ MODIFY REPORTS MENU The Modify Reports
+Menu may be used to create, delete and modify
+reports.  This feature should be used with
+CAUTION. You will need dBase III plus or a
+similar report form generator if you intend to
+design a new report and add it to the list of
+available reports.
+ REINDEX DATA FILES This option will
+automatically re-create the existing index files.
+This should be done if something appears to be
+wrong with your files.  Use this option to fix
+your PPS any time your computer is
+accidentally powered off while someone is still
+in the PPS.  When you select reindex, you will
+be asked if you want to &quot;pack&quot;.  If
+you say yes to the pack question, the procedure
+will take longer, but will actually recover
+additional hard disk drive space.
+ BACKUP DATA FILES This option allows you to
+copy your data (the data you have entered into
+the PPS program itself) onto floppy disks for
+backup protection.
+ RESTORE FILES This option allows the user to
+restore files from backup floppy disks to your
+hard disk.  This will be used only if you have
+experienced a data problem that cannot be fixed
+by reindexing your data.
+ HOUSEKEEPING The Housekeeping function
+allows you to purge unwanted records and
+unneeded data from your system. You have the
+option of purging Progress Notes, Sessions,
+Service Objectives, Staff Assignements and
+reviews. You do this by selecting how many
+months back to KEEP data. A zero will not purge
+any records for that particular section.
+ GLOBAL REPLACE This option allows for the
+ability to replace, delete, copy to, and append
+from all of the databases of PPS.
+ CHECK DATA INTEGRITY This option will run
+an integrity check on all PPS databases located
+in the current data directory. At times, different
+events can cause a loss of data integrity (e.g.,
+electrical storms, power failures, excessive
+static electricity). By closely monitoring data
+integrity, you can decrease the probability of
+excessive data loss. The PPS will automatically
+perform a  data integrity check of all its
+databases once a day, at start up. This option is
+especially recommended before any major data
+entry, before backing up your PPS, or before
+updating to a newer version of the PPS.
+ DATA SNAPSHOTS This menu option will save
+the current state of your PPS data at any given
+time to another location on your hard drive. This
+is useful if you don't have time to do a full
+back-up and you have a lot of new data to enter.
+Data Snapshot will save your current PPS data
+in a directory called  SNAPSHOT, which will be
+located under your current DATA directory.
+</body>
+</html>

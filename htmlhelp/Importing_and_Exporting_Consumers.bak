@@ -1,0 +1,42 @@
+<html>
+
+<head>
+<title>Importing & Exporting Consumers</title>
+</head>
+
+<body>
+
+<p align="center"><font size="3"><b>Importing & Exporting Consumers</b></font></p>
+ To import a consumer, select [Options]. This
+will allow you to import persons who have been
+exported from other PPS programs. You must
+enter the drive  and directory which were
+specified at the time of the export (usually
+A:\consumer's last name.cli). Choose the
+correct subdirectory from which to import
+(usually the person's last name) and select [OK].
+Click [OK] on  consumer number, then select the
+Reviewer who will be responsible for this
+consumer.  You will be asked to reassign the
+responsible person for training objectives,
+service objective, etc.  You can choose skip
+without reassigning the responsible person. You
+can browse the objectives before you reassign
+or skip by clicking on the buttons under the word
+&quot;Browse&quot;.  Answer &quot;Yes&quot;
+to the question &quot;Import Schedule?&quot; (if
+desired). Select [Done] when finished. The
+Browse option allows you to browse directories
+for any *.cli file.
+ To export a consumer, click [Options] then click
+on [Export]. This option allows  you to export a
+client's files to a floppy disk. The client may
+then be imported  into another HDS. You must
+enter the drive to export to, usually the A Drive.
+Next type in the export subdirectory, usually the
+client's last name. Make  sure you have a
+formatted floppy disk in your floppy disk drive
+and the drive  door is closed. Select [Done]
+when finished.
+</body>
+</html>

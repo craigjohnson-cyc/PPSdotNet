@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="PPSDotNet">
+</Property><Property Name="Solution File" Value="Q:\dotnet\PPSDotNet\PPSDotNet.sln">
+</Property><Property Name="Date" Value="Thursday, April 21, 2005">
+</Property><Property Name="Time" Value="10:46 AM">
+</Property></Properties><Event ErrorLevel="0" Project="PPSMain" Source="PPSMain.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSMain" Source="PPSMain.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="PPSGlobal" Source="..\PPSGlobal\PPSGlobal.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="PPSGlobal" Source="..\PPSGlobal\PPSGlobal.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="findcli" Source="..\findcli\findcli.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="findcli" Source="..\findcli\findcli.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="CliScres" Source="..\CliScres\CliScres.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="CliScres" Source="..\CliScres\CliScres.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="ODBCLogIn" Source="..\ODBCLogIn\ODBCLogIn.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="ODBCLogIn" Source="..\ODBCLogIn\ODBCLogIn.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Providers" Source="..\Providers\Providers.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Providers" Source="..\Providers\Providers.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Staff" Source="..\Staff\Staff.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Staff" Source="..\Staff\Staff.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Vision" Source="..\Vision\Vision.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Vision" Source="..\Vision\Vision.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="Goals" Source="..\Goals\Goals.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="Goals" Source="..\Goals\Goals.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="TrainObj" Source="..\TrainObj\TrainObj.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="TrainObj" Source="..\TrainObj\TrainObj.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="PPSDotNet.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="PPSDotNet.sln" Description="Converted">
+</Event><Event ErrorLevel="2" Project="ODBCLogIn" Source="..\ODBCLogIn\app.config" Description="A parse error has been encountered at line 6. Invalid unicode character.&#xA;">
+</Event><Event ErrorLevel="3" Project="ODBCLogIn" Source="..\ODBCLogIn\app.config" Description="Not Converted">
+</Event></UpgradeLog>

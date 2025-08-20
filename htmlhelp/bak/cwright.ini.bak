@@ -1,0 +1,501 @@
+
+[DefaultKeymap]
+DefaultKeymap=brief
+
+[KmapAssign]
+KmapAssign='<f12>' 'SlideIn'
+KmapAssign='<f11>' 'SlideOut'
+;KmapAssign=')' 'ExtExpandTemplate ")%ml1%xBraceFind=TRUE$%mr1"'
+;KmapAssign='}' 'ExtExpandTemplate "}%ml1%xBraceFind=TRUE$%mr1"'
+;KmapAssign=']' 'ExtExpandTemplate "]%ml1%xBraceFind=TRUE$%mr1"'
+
+[LibPreLoad]
+;LibPreload=cwdosbox.dll
+;LibPreload=cwctl3d.dll
+;LibPreload=cwdde.dll
+LibPreload="prg.dll"
+;LibPreload=sc.dll
+;LibPreload=cwldraw.dll
+;LibPreload=cob.dll
+;LibPreload=bas.dll
+LibPreLoad="cwbasic.dll"
+LibPreLoad="cwperli.dll"
+
+[Editor]
+_OutputFont=11,'',0,0,0,400,0
+_FontDefault=11,'',0,0,0,400,0
+SysSetDefault=DEFAULT_WINDOW_SYSFLAGS,0x1c
+SysSetDefault=DEFAULT_WINDOW_VIS_EOF,32
+SysSetDefault=DEFAULT_WINDOW_VIS_EOL,32
+SysSetDefault=DEFAULT_WINDOW_VIS_SPACES,32
+SysSetDefault=DEFAULT_WINDOW_VIS_TABS,32
+SysSetDefault=DEFAULT_WINDOW_VIS_VIRTLINES,32
+SysSetDefault=DEFAULT_WINDOW_VIS_VIRTSPACES,32
+SysSetDefault=DEFAULT_WINDOW_VIS_FORMFEED,12
+SysSetDefault=DEFAULT_WINDOW_HINC,8
+SysSetDefault=DEFAULT_WINDOW_VIS_MARGIN_COL,0
+SysSetDefault=DEFAULT_WINDOW_LEFT_MARGIN,8
+SysSetDefault=DEFAULT_WINDOW_LINE_NUM_WIDTH,6
+SysSetDefault=DEFAULT_WINDOW_WRAP_COL,80
+AutosaveDir='c:\cw32\backup'
+Autosave=60,0
+ConfigSetLinkDBFilename='C:\cw32\cwright.ldb'
+ConfigSetSymbolDBFilename='C:\CW32\cwright.sbl'
+ConfigSetUserMakefile=''
+ConfigSetUserMakefileParser=''
+ConfigSetUserMakefileTimeStamp=0
+ConfigSetUserMakefileAutoSync=0
+EditSetPath=''
+ConfigSetBtnIniFilename='C:\cw32\cwright.btn'
+ConfigSetMacroFilename='C:\cw32\cwright.mac'
+ConfigSetMarkDBFilename='C:\cw32\cwright.mrk'
+BufSetGlobalBackupSpec='bak\%f.bak'
+KeyRepeat=350
+KeyDelay=250
+ExtCommentSearchLimit=200
+ExtDelayedColoring=1
+ExtSetUpdateDelay=0
+BookmarkAttr=0x0c33
+NameMarkFlags=0x0022
+NameMarkThreshold=5
+_RestoreSysFlags=0x62693dfe, 0xfffffffc, 0
+_RestoreSysFlags=0x00000000, 0xffffffff, 1
+CollapseMode=0x13080610
+FontSelectMsg=0,13
+VCSFlags=0x00000227, 1
+ExtIndentEnableAssoc='.*',3
+ExtSetDelimiters=.*,
+ExtColorsAssoc='.prg',1
+ExtIndentEnableAssoc='.prg',3
+ExtSetDelimiters=.prg,
+SysSetDefault=DEFAULT_BUFFER_AUTOINDENT_MODE,0x1
+SysSetDefault=DEFAULT_BUFFER_BACKUP_SPEC,''
+SysSetDefault=DEFAULT_BUFFER_TABS,'9 17'
+SysSetDefault=DEFAULT_BUFFER_MAX_TAB,200
+SysSetDefault=DEFAULT_BUFFER_MAX_VLINES,25
+SysSetDefault=DEFAULT_BUFFER_SYSFLAGS,0xcc00048f
+ClipboardSetTermStr='\r\n',0
+ClipboardEnableTermStr=1
+ClipboardSetSepStr='\r\n',0
+ClipboardEnableSepStr=1
+ScrapSetCount=1
+FilterDeleteList 
+FilterAdd='Program Files','*.prg',-1
+FilterAdd='Databases','*.dbf',-1
+FilterAdd='Text files','*.txt',-1
+FilterAdd='All Files','*.*',-1
+StateSetMarkLevel=0
+ExtAlias=rc,c
+;VCSUseVDOS=TRUE
+
+[Colors]
+ColorSetColor=COLOR_MESSAGE,0xf0
+ColorSetColor=COLOR_WARNING,0xf4
+ColorSetColor=COLOR_ERROR,0x4f
+ColorSetColor=COLOR_COMMAND_LINE,0xf0
+ColorSetColor=COLOR_BUTTON,0xd0
+ColorSetColor=COLOR_OUTPUT_TEXT,0xf0
+ColorSetColor=COLOR_OUTPUT_HIGHLIGHT,0x9f
+ColorSetColor=COLOR_OUTPUT_FILENAME,0xd1
+ColorSetColor=COLOR_DIF_ADD,0xe
+ColorSetColor=COLOR_DIF_DEL,0xf
+ColorSetColor=COLOR_INS_LINES_DIFF,0xdc
+ColorSetColor=COLOR_MOD_LINES_DIFF,0xd9
+ColorSetColor=COLOR_DEL_LINES_DIFF,0x70
+SysSetDefault=DEFAULT_COLOR_SELECTION,0xf
+SysSetDefault=DEFAULT_COLOR_TEXT,0xf0
+SysSetDefault=DEFAULT_COLOR_COMMENTS,0xf3
+SysSetDefault=DEFAULT_COLOR_KEYWORDS,0xf1
+SysSetDefault=DEFAULT_COLOR_LINENUMBERS,0xf0
+SysSetDefault=DEFAULT_COLOR_VISIBLES,0xfd
+SysSetDefault=DEFAULT_COLOR_INS_LINES,0x7c
+SysSetDefault=DEFAULT_COLOR_MOD_LINES,0x70
+SysSetDefault=DEFAULT_COLOR_CURLINE,0xe0
+SysSetDefault=DEFAULT_COLOR_BOOKMARK,0xe
+SysSetDefault=DEFAULT_COLOR_RULER,0xd0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_1,0xf4
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_2,0xf5
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_3,0xa0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_4,0x70
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_5,0x0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_6,0x0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_7,0x0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_8,0x0
+SysSetDefault=DEFAULT_COLOR_ALTERNATE_9,0x0
+
+[Printer]
+PrintPaper=265,1,0,0,2
+PrintDevice='winspool','HP LaserJet 4 Plus','\\\Crystal\hp'
+PrintFlags=0x1000000
+PrintFont=0,'Courier New',10,0,49,400,0,-13
+PrintLineInc=5
+PrintFooter=""
+PrintHeader=""
+PrintRange=1,1
+PrintScaleFactor=0
+PrintMarginBottom=50
+PrintMarginRight=50
+PrintMarginLeft=50
+PrintMarginTop=50
+
+[Helper]
+ExactMatch=0
+Browse=0
+Use_MSVC_Help=0
+
+[Definitions]
+
+[Compiler]
+CompilerNewExt=.htm
+CompilerNewExt=.bas
+CompilerAssign='Microsoft C(NT-i386)','.c'
+CompilerNewExt=.prg
+CompilerNewExt=.pas
+CompilerAssign='Microsoft C(NT-i386)','.h'
+CompilerNewExt=.asp
+CompilerNewExt=.ini
+CompilerNewExt=.html
+CompilerAssign='Microsoft C(NT-i386)','.cpp'
+CompilerAssign='Default Compiler Settings','.*'
+CompilerAssign='Microsoft C(NT-i386)','.cxx'
+CompilerNewExt=.txt
+CompilerAssign='Microsoft Assembler','.asm'
+CompilerAssign='Microsoft C(NT-i386)','.hpp'
+CompilerNewExt=.cwb
+TagSetCmd='${HOME}${WTAGS} -oc -d -t${TAGFILE}.tag -p${TAGFILE}.ptg',0x8000060
+BrowseSetFile='tagfile.ptg'
+TagSetFile='tagfile.tag'
+CompilerAddCmd='Microsoft Assembler','',16,'',16,'',16,'',16,'',0,'',0,'','','','',''
+CompilerAddResponse='Microsoft Assembler',
+CompilerAddCmd='Default Compiler Settings','',16,'',16,'',16,'',16,'',0,'',0,'','','','',''
+CompilerAddResponse='Default Compiler Settings',
+CompilerAddCmd='$_cw_proj_hash_$','',0,'',0,'ftee nmake -f %y.mak',16,'ftee nmake -f %y.mak',16,'',0,'',0,'_ErrorInfoDefault','','','proj.err','h:\foxprow\cms'
+CompilerAddResponse='$_cw_proj_hash_$',
+CompilerAddCmd='Microsoft C(NT-i386)','${FTEE} cl -DSTRICT -c -W3 -G3 -D_X86_=1 -DWIN32 %r%e',112,'${FTEE} cl -DSTRICT -c -W3 -G3 -D_X86_=1 -DWIN32 %r%e',112,'',144,'',144,'',0,'',0,'_MicrosoftErrorInfo','','','',''
+CompilerAddResponse='Microsoft C(NT-i386)',
+
+[VersionControl]
+CheckInSetCmd='put -n -T@%Q -M@%Q %b%e'
+CheckOutSetCmd=0,''
+CheckOutSetCmd=1,''
+;ProjectAddFile='All','*.*','%b%{??V|___}e'
+
+[Extension.prg]
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0x0000
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23 25'
+BufSetBackupSpec=''
+ExtSetBorderElements='.prg','*','-','*','*','*','*','-','*','*','',1
+ExtSetTemplateMacro=0,"\n"
+ExtSetStyle=.prg,1
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetTemplateMacro=4,"Declare &[50]\ng_dbfinit(&)\n"
+ExtSetTemplateMacro=3,""
+
+[Extension.Default]
+ExtSetBufFlags=0x8800048e,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.*','/*','-','**','**','**','**','-','*/','/*','*/',1
+ExtSetTemplateMacro=2,'@'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=0,'\n'
+ExtSetStyle=.*,1
+
+[Template]
+ExtAssignTemplate='.prg','IF',"if &\n\nendif"
+ExtAssignTemplate='.prg','if ',"if &\nendif"
+ExtAssignTemplate='.prg','WHILE',"while &\n\nenddo"
+ExtAssignTemplate='.prg','DOC',"do case\ncase&\notherwise\nendcase\n"
+ExtAssignTemplate='.prg','DO CASE',"do case\ncase&\notherwise\nendcase\n"
+ExtAssignTemplate='.prg','DO WHILE',"WHILE &\n\nENDDO"
+ExtAssignTemplate='.prg','dec',"Declare &[50]\ng_dbfinit(&)\n"
+ExtAssignTemplate='.prg','FOR',"FOR z = 1 TO &\n\nNEXT"
+
+[fmatch]
+FGrepFile='i:\dev\pps6\concord.fin'
+FFindFile='cwffind.___'
+FGrepPattern=payee
+FFindPattern=
+FGrepScope='*.prg'
+FGrepFlags=0x16
+FGrepOutputFlags=0xc
+
+[Ribbon]
+StateToolbarCreateTool="Standard",0x404d2f,0x404d2f,20,0,0,2,1,51,64,"",1
+StateBtnPositions=0,201,202,203,204,501,205,206,207,502,208,209,503,500,504,210,211,505,212,213,214,215,216,506,219
+StateToolbarCreateTool="Edit",0x10f,0x0,64,0,0,0,0,78,83,"",1
+StateBtnPositions=1,241,240,511,239,238,512,237,235,234,513,229,228,227,226,514,225,224,515,223,222,221,220
+StateToolbarCreateTool="Tools",0x10f,0x0,64,0,0,0,0,78,83,"",1
+StateBtnPositions=2,333,334,336,337,338,311,236
+StateToolbarCreateTool="VCS",0x10f,0x0,64,0,0,0,0,78,83,"",1
+StateBtnPositions=3,351,313,312,308,309,352,353,342,341,354,310,343,355
+StateToolbarCreateTool="HTML",0x820404,0x0,36,1,1,44,100,78,83,"HTMLHelp",1
+StateToolbarCreateTool="AppBasic",0x10f,0x0,64,0,0,0,0,78,83,"",1
+StateBtnPositions=5,430,431,450,516,441,442,443,517,440,447,444,446,445,518,448,449,519,451
+StateToolbarCreateTool="Project",0xce000f,0x10,208,208,370,1,-1,78,47,"ProjectToolbar",1
+StateToolbarCreateTool="Output",0xce088f,0xce088f,810,810,226,-1,6,78,143,"",1
+OutputWindowFlags=0,0x00000008,WRITE_FLAGS
+OutputWindowFlags=1,0x00000008,WRITE_FLAGS
+OutputWindowFlags=2,0x00000008,WRITE_FLAGS
+OutputWindowFlags=3,0x00000008,WRITE_FLAGS
+OutputWindowFlags=4,0x00000008,WRITE_FLAGS
+OutputWindowFlags=5,0x00000008,WRITE_FLAGS
+OutputWindowFlags=6,0x00000008,WRITE_FLAGS
+OutputWindowFlags=7,0x00000008,WRITE_FLAGS
+OutputWindowFlags=8,0x00000008,WRITE_FLAGS
+OutputSetActiveID=4,TRUE
+FldrSetCurrent=0
+FldrFlags=0x00000003
+
+[Diff]
+DiffFlags=0x2000070
+MergeFlags=0x101
+
+[FileOpen]
+CWFOpenFlags=0x80000000
+CWFOpenTools=525316,525317,525318,525319,525320,525321,525322,525323,525324,525325,525326,525327,525328,656401,656402,525331,525332,525333,525334,525335,525336
+CWFOColumnInfo="Name",0,8,0x0000000c
+CWFOColumnInfo="Ext",1,8,0x0000000c
+CWFOColumnInfo="Size",2,6,0x0000000d
+CWFOColumnInfo="Modified",3,8,0x0000000d
+CWFOColumnInfo="Attr",4,8,0x0000000d
+CWFOpenDirHeight=116
+
+[Extension]
+ExtColorsAssoc='.cxx',0
+ExtIndentEnableAssoc='.cxx',3
+ExtSetDelimiters=.cxx,
+ExtColorsAssoc='.asp',1
+ExtSetDelimiters=.asp,^A-Za-z0-9_
+ExtColorsAssoc='.asm',0
+ExtIndentEnableAssoc='.asm',3
+ExtSetDelimiters=.asm,
+ExtColorsAssoc='.bas',1
+ExtSetDelimiters=.bas,^A-Za-z0-9_
+ExtColorsAssoc='.h',0
+ExtIndentEnableAssoc='.h',3
+ExtSetDelimiters=.h,
+ExtColorsAssoc='.cpp',0
+ExtIndentEnableAssoc='.cpp',3
+ExtSetDelimiters=.cpp,
+ExtColorsAssoc='.htm',1
+ExtSetDelimiters=.htm,^A-Za-z0-9_
+ExtColorsAssoc='.html',1
+ExtSetDelimiters=.html,^A-Za-z0-9_
+ExtColorsAssoc='.hpp',0
+ExtIndentEnableAssoc='.hpp',3
+ExtSetDelimiters=.hpp,
+ExtColorsAssoc='.c',0
+ExtIndentEnableAssoc='.c',3
+ExtSetDelimiters=.c,
+ExtColorsAssoc='.cwb',1
+ExtSetDelimiters=.cwb,^A-Za-z0-9_
+ExtColorsAssoc='.txt',1
+ExtSetDelimiters=.txt,^A-Za-z0-9_
+ExtColorsAssoc='.pas',1
+ExtSetDelimiters=.pas,^A-Za-z0-9_
+ExtColorsAssoc='.ini',1
+ExtSetDelimiters=.ini,^A-Za-z0-9_
+ExtColorsAssoc='.*',0
+ExtIndentEnableAssoc='.*',3
+ExtSetDelimiters=.*,
+ExtColorsAssoc='.prg',1
+ExtIndentEnableAssoc='.prg',3
+ExtSetDelimiters=.prg,
+ExtAlias=.asp,.html
+ExtAlias=.htm,.html
+ExtAlias=.jav,.java
+ExtAlias=.cwb,.bas
+ExtAlias=.rc,.c
+
+[Key Templates]
+ExactMatch=0
+Browse=0
+
+[AppBasic AutoRun Macros]
+cwbLoadFile="C:\cw32\concord.cwb"
+
+[AppBasic Setup]
+cwbShowProcDisplay=1
+cwbShowToolbar=1
+cwbSetMacroDirectory="E:\CW32\MACROS\\"
+
+
+[Extension.asm]
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.asm',';','-',';',';',';',';','-',';',';','',1
+ExtSetStyle=.asm,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+
+[Extension.html]
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.html','<!--','-','>','<','>','<','-','-->','<!--','-->',1
+ExtSetTemplateMacro=0,"\n"
+ExtSetTemplateMacro=2,'@'
+ExtSetTemplateMacro=1,'\t'
+ExtSetStyle=.html,1
+
+
+
+
+[Extension.txt]
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.txt','/*','-','**','**','**','**','-','*/','/*','*/',1
+ExtSetTemplateMacro=2,'@'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=0,'\n'
+ExtSetStyle=.txt,1
+
+
+[Extension.bas]
+ExtSetStyle=.bas,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.bas','\'','*','\'','\'','\'','\'','*','\'','\'','',1
+
+[Extension.c]
+ExtSetStyle=.c,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetFormatIndentation='.c',1,1,1,0,0,0
+ExtSetFormatAlignment='.c',0,1,0,0,0,0
+ExtSetFormatSpacing='.c',0,0,0,0,0,0,0,0,0,0
+ExtSetBorderElements='.c','/*','-','**','**','**','**','-','*/','/*','*/',1
+
+[Extension.cpp]
+ExtSetStyle=.cpp,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetFormatIndentation='.cpp',1,1,1,0,0,0
+ExtSetFormatAlignment='.cpp',0,1,0,0,0,0
+ExtSetFormatSpacing='.cpp',0,0,0,0,0,0,0,0,0,0
+ExtSetBorderElements='.cpp','//','/','//','//','//','//','/','//','//','',1
+
+
+[Extension.cxx]
+ExtSetStyle=.cxx,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetFormatIndentation='.cxx',1,1,1,0,0,0
+ExtSetFormatAlignment='.cxx',0,1,0,0,0,0
+ExtSetFormatSpacing='.cxx',0,0,0,0,0,0,0,0,0,0
+ExtSetBorderElements='.cxx','//','/','//','//','//','//','/','//','//','',1
+
+[Extension.h]
+ExtSetStyle=.h,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.h','/*','-','**','**','**','**','-','*/','/*','*/',1
+
+[Extension.hpp]
+ExtSetStyle=.hpp,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.hpp','//','/','//','//','//','//','/','//','//','',1
+
+
+[Extension.ini]
+ExtSetStyle=.ini,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.ini',';','-',';',';',';',';','-',';',';','',1
+
+[Extension.pas]
+ExtSetStyle=.pas,1
+ExtSetTemplateMacro=0,'\n'
+ExtSetTemplateMacro=1,'\t'
+ExtSetTemplateMacro=2,'@'
+ExtSetBufFlags=0x8800048a,0x301cff
+BufSetMaxVirtualLines=0x0019
+BufSetMaxTabCol=0x00c8
+BufSetAutoIndentMode=0xfe01
+BufSetMarginColumns=1,72
+BufSetTabStr='3 5 7 9 11 13 15 17 19 21 23'
+BufSetBackupSpec=''
+ExtSetBorderElements='.pas','{','*','*','*','*','*','*','}','{','}',1
+

@@ -1,0 +1,21 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=kill.chm
+Contents file=i:\DEV\pps6\htmlhelp\Kill.hhc
+Default Window=PPS Help
+Default topic=PPS_Info.htm
+Display compile progress=No
+Full-text search=Yes
+Language=0x409 English (United States)
+Title=PPS Help
+
+[WINDOWS]
+PPS Help=,,,"PPS_Info.html",,,,,,0x63420,,0x3006,[0,0,640,480],,,,,,,0
+
+
+[FILES]
+I:\DEV\pps6\htmlhelp\pps_info.htm
+I:\DEV\pps6\htmlhelp\Terminated_Objective_History.htm
+
+[INFOTYPES]
+
